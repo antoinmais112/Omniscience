@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Omniscience · Eyes of the Fallen God</title>
-<meta name="description" content="Omniscience, an interactive action-adventure story with a system. Read anyone, copy their skills, combine them, and rise from a collar to a guild of your own. Play on OoC and Unplot.">
+<meta name="description" content="Omniscience, an interactive action-adventure story with a system. Read anyone, copy their skills, combine them, and rise from a collar to a guild of your own. The world, the cast, the ranks and the realms of Solmara. Play on OoC and Unplot.">
 <meta property="og:title" content="Omniscience · Eyes of the Fallen God">
 <meta property="og:description" content="Seen. Taken. Kept. Every secret, every skill.">
 <meta property="og:image" content="img/p_mc.webp">
@@ -12,96 +12,141 @@
 <meta name="color-scheme" content="only light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 <style>
 :root{
  color-scheme:only light;
- --paper:#efe5cf;--paper2:#f7f0e0;--ink:#3a2e22;--rust:#8a4b32;--teal:#2f5a5e;--teal2:#3f7378;--muted:#7a6146;
- --rule:#b89e72;--rule2:#d8c6a0;--gold:#b8924f;--night:#10131f;--night2:#171b2c;
+ --paper:#efe5cf;--paper2:#f7f0e0;--ink:#3a2e22;--rust:#8a4b32;--teal:#2f5a5e;--muted:#7a6146;
+ --rule:#b89e72;--rule2:#d8c6a0;--gold:#b8924f;
+ --nv:#090c18;--nv2:#10152b;--nv3:#161c38;--nink:#dadde9;--nmute:#a3a8c2;--ngold:#c9a85c;--ngold2:#e7cf8f;--rose:#d23a6a;--vio:#3b4178;--vio2:#6a70b8;--nline:rgba(106,112,184,.45);
  --cap:Cinzel,"Trajan Pro","Palatino Linotype",Georgia,serif;
  --ser:"EB Garamond",Georgia,"Times New Roman",serif;
+ --frak:UnifrakturMaguntia,"Old English Text MT",Cinzel,serif;
  --hand:"Segoe Print","Bradley Hand","Snell Roundhand",cursive;
  --grid:linear-gradient(rgba(74,58,40,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(74,58,40,.07) 1px,transparent 1px);
+ --lancet:polygon(0.00% 42.44%,0.41% 37.49%,1.62% 32.60%,3.63% 27.85%,6.41% 23.29%,9.91% 18.97%,14.10% 14.97%,18.92% 11.33%,24.31% 8.09%,30.19% 5.31%,36.49% 3.01%,43.12% 1.24%,50.00% -0.00%,56.88% 1.24%,63.51% 3.01%,69.81% 5.31%,75.69% 8.09%,81.08% 11.33%,85.90% 14.97%,90.09% 18.97%,93.59% 23.29%,96.37% 27.85%,98.38% 32.60%,99.59% 37.49%,100.00% 42.44%,100.00% 100.00%,0.00% 100.00%);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{scroll-behavior:smooth;scroll-padding-top:62px}
 body{margin:0;background:var(--paper);background-image:var(--grid);background-size:22px 22px;color:var(--ink);font-family:var(--ser);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased}
 body.locked{overflow:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--cap);font-weight:400;color:var(--teal);margin:0;letter-spacing:.12em}
-h2{font-size:clamp(28px,4.2vw,44px)}
+button{font:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--cap);font-weight:400;color:var(--teal);margin:0;letter-spacing:.1em}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.15}
 p{margin:0 0 14px}
-.kick{font-style:italic;color:var(--rust);font-size:17px;display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.fk{font-family:var(--frak);color:var(--rust);font-size:1.22em;letter-spacing:0;margin-right:.02em;line-height:.8}
+.kick{font-style:italic;color:var(--rust);font-size:17px;display:flex;align-items:center;gap:10px;margin-bottom:8px}
 .kick::before{content:"";width:34px;height:1px;background:var(--rust);opacity:.6}
-.lead{color:var(--muted);font-size:19px;max-width:620px}
+.kick b{font-style:normal;font-weight:400;font-size:13px}
+.lead{color:var(--muted);font-size:19px;max-width:660px}
 .hand{font-family:var(--hand);color:var(--rust);font-size:15px;line-height:1.55}
-section{padding:96px 0}
-.sec-head{margin-bottom:36px}
+.note{font-style:italic;font-size:15px;color:var(--muted)}
+section{padding:92px 0;position:relative}
+.sec-head{margin-bottom:38px}
 .center{text-align:center}.center .kick{justify-content:center}.center .kick::after{content:"";width:34px;height:1px;background:var(--rust);opacity:.6}.center .lead{margin:0 auto}
-.divider{display:flex;justify-content:center;align-items:center;gap:14px;color:var(--rule);margin:0 auto}
+.divider{display:flex;justify-content:center;align-items:center;gap:14px;color:var(--rule);margin:0 auto;font-size:14px}
 .divider::before,.divider::after{content:"";width:min(30vw,260px);height:1px;background:linear-gradient(90deg,transparent,var(--rule))}
 .divider::after{transform:scaleX(-1)}
-.divider i{width:9px;height:9px;border:1px solid var(--rule);transform:rotate(45deg)}
+
+/* night sections: the Unplot gothic UI */
+.night{overflow:hidden;background:var(--nv);background-image:radial-gradient(ellipse at 50% -10%,rgba(59,65,120,.55),transparent 60%),radial-gradient(ellipse at 100% 110%,rgba(210,58,106,.10),transparent 50%);color:var(--nink);border-top:3px double var(--ngold);border-bottom:3px double var(--ngold)}
+.night h2,.night h3{color:#eee9f3}
+.night .fk{color:var(--rose)}
+.night .kick{font-style:normal;font-family:var(--cap);font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--rose)}
+.night .kick::before,.night .kick::after{display:none}
+.night .kick b{font-size:14px}
+.night .lead{color:var(--nmute)}
+.night .note{color:var(--nmute)}
+.night a{color:var(--ngold2)}
+
+/* frames with corner bosses */
+.pf,.gf{position:relative}
+.pf{background:var(--paper2);border:1px solid var(--rule);box-shadow:0 10px 28px rgba(58,46,34,.16)}
+.pf::before{content:"";position:absolute;inset:5px;border:1px solid var(--rule2);pointer-events:none}
+.gf{background:linear-gradient(180deg,var(--nv3),var(--nv2));border:1px solid var(--nline);box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.gf::before{content:"";position:absolute;inset:5px;border:1px solid rgba(106,112,184,.22);pointer-events:none}
+.bz{position:absolute;width:9px;height:9px;transform:rotate(45deg);background:var(--rust);border:2px solid var(--paper2);z-index:2;pointer-events:none}
+.gf>.bz{background:var(--rose);border-color:var(--nv)}
+.bz.tl{top:-6px;left:-6px}.bz.tr{top:-6px;right:-6px}.bz.bl{bottom:-6px;left:-6px}.bz.br{bottom:-6px;right:-6px}
+
+/* shields */
+.sh{display:inline-grid;place-items:center;width:34px;height:40px;padding-bottom:8px;clip-path:polygon(0 0,100% 0,100% 60%,50% 100%,0 60%);background:linear-gradient(180deg,#e0507c,#9e2450);color:#fff;font-family:var(--cap);font-size:12px;letter-spacing:.04em;flex:none}
+.sh.p{background:linear-gradient(180deg,#4a7f84,#2f5a5e)}
+.sh.r{background:linear-gradient(180deg,#a9603f,#7a3a22)}
 
 /* reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.spin,.spin2{animation:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.spin,.spin2,.rose-win{animation:none!important}}
 
 /* gate */
 #gate{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:24px;
- background:radial-gradient(ellipse at 50% 45%,rgba(255,250,238,.85),rgba(239,229,207,0) 60%),var(--paper);background-image:radial-gradient(ellipse at 50% 45%,rgba(255,250,238,.85),rgba(239,229,207,0) 60%),var(--grid);background-size:auto,22px 22px;
- transition:opacity 1s ease,transform 1.2s ease}
+ background-color:var(--paper);background-image:radial-gradient(ellipse at 50% 45%,rgba(255,250,238,.85),rgba(239,229,207,0) 60%),var(--grid);background-size:auto,22px 22px;transition:opacity 1s ease,transform 1.2s ease}
 #gate.open{opacity:0;transform:scale(1.06);pointer-events:none}
-#gate.gone{display:none}
+.gone{display:none!important}
 #gate .frame-l{position:absolute;inset:14px;border:1px solid var(--rule);pointer-events:none}
 #gate .frame-l::after{content:"";position:absolute;inset:6px;border:1px solid var(--rule2)}
 .g-top{font-family:var(--cap);font-size:12px;letter-spacing:.38em;color:var(--muted)}
-.g-title{font-size:clamp(34px,6vw,62px);letter-spacing:.22em;margin-top:2px}
+.g-title{font-size:clamp(34px,6vw,62px);letter-spacing:.2em;margin-top:2px}
 .g-sub{font-style:italic;color:var(--rust);font-size:18px}
-.sigil{width:min(52vh,78vw);height:min(52vh,78vw);margin:6px 0;cursor:pointer;border-radius:50%}
+.sigil{width:min(50vh,78vw);height:min(50vh,78vw);margin:6px 0;cursor:pointer;border-radius:50%}
 .sigil:focus-visible{outline:2px solid var(--teal);outline-offset:6px}
 .spin{transform-origin:200px 200px;animation:spin 90s linear infinite}
 .spin2{transform-origin:200px 200px;animation:spin 60s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 .lid{transform-origin:200px 200px;transition:transform .9s cubic-bezier(.6,0,.2,1)}
 #gate:not(.open) .lid{transform:scaleY(.12)}
-.iris{transition:r .8s ease}
 .g-hint{font-size:16px;color:var(--muted)}
-.g-btns{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:center}
-.skip{position:absolute;top:26px;right:30px;background:none;border:0;font:inherit;font-size:15px;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:10px}
+.skip{position:absolute;top:26px;right:30px;background:none;border:0;font-size:15px;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:10px}
+
+/* the last will: a letter over the night */
+#letter{position:fixed;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;padding:20px;background:var(--nv);background-image:radial-gradient(ellipse at 50% 40%,rgba(59,65,120,.6),transparent 65%);cursor:pointer;transition:opacity .9s ease}
+#letter.out{opacity:0;pointer-events:none}
+.will{position:relative;max-width:560px;width:100%;padding:40px 40px 34px;text-align:center;background:var(--paper2);background-image:var(--grid);background-size:22px 22px;border:1px solid var(--rule);box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 0 40px rgba(120,90,50,.18);animation:unfold 1s ease both}
+@keyframes unfold{from{opacity:0;transform:translateY(24px) scaleY(.92)}to{opacity:1;transform:none}}
+.will::before{content:"";position:absolute;inset:7px;border:1px solid var(--rule2);pointer-events:none}
+.will .wt{font-family:var(--cap);font-size:12px;letter-spacing:.34em;color:var(--muted)}
+.will h2{font-size:clamp(24px,3.6vw,32px);margin:6px 0 4px}
+.will .to{font-style:italic;color:var(--rust);margin-bottom:16px}
+.will p{font-size:18px;text-align:left}
+.will .sig{text-align:right;font-family:var(--hand);color:var(--rust);margin-top:6px}
+.will .wax{position:absolute;left:50%;bottom:-30px;margin-left:-34px;transform:rotate(-6deg)}
+.will-hint{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-family:var(--cap);font-size:11px;letter-spacing:.34em;color:var(--nmute)}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 26px;font-family:var(--cap);font-size:14px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;
  border:1px solid var(--teal);background:transparent;color:var(--teal);outline:1px solid currentColor;outline-offset:3px;transition:background .25s,color .25s}
-.btn.solid{clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%);outline:0}
+.btn.solid{clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%);outline:0;background:var(--teal);color:var(--paper2)}
 .btn:hover,.btn:focus-visible{background:var(--teal);color:var(--paper2)}
-.btn.solid{background:var(--teal);color:var(--paper2)}
 .btn.solid:hover,.btn.solid:focus-visible{background:#234548}
 .btn.rust{border-color:var(--rust);color:var(--rust)}
 .btn.rust.solid,.btn.rust:hover,.btn.rust:focus-visible{background:var(--rust);color:var(--paper2)}
-.btn small{font-family:var(--ser);text-transform:none;letter-spacing:.02em;font-size:13px;opacity:.85}
+.night .btn{border-color:var(--ngold);color:var(--ngold2)}
+.night .btn:hover,.night .btn:focus-visible{background:var(--ngold);color:var(--nv)}
+.night .btn.rose.solid{background:var(--rose);color:#fff}
 
 /* nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(239,229,207,.9);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--rule2)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--cap);letter-spacing:.2em;text-decoration:none;color:var(--teal);font-size:15px}
+nav{position:sticky;top:0;z-index:50;background:rgba(239,229,207,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--rule2)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--cap);letter-spacing:.2em;text-decoration:none;color:var(--teal);font-size:15px;flex:none}
 .logo svg{width:30px;height:30px}
-.links{display:flex;gap:4px}
-.links a{position:relative;font-family:var(--cap);font-size:13px;letter-spacing:.14em;text-decoration:none;color:var(--muted);padding:10px 12px}
+.links{display:flex;gap:0}
+.links a{position:relative;font-family:var(--cap);font-size:12px;letter-spacing:.1em;text-decoration:none;color:var(--muted);padding:10px 9px}
 .links a:hover,.links a.on{color:var(--teal)}
-.links a.on::after{content:"";position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--rust)}
+.links a.on::after{content:"";position:absolute;left:50%;bottom:3px;width:5px;height:5px;margin-left:-2.5px;transform:rotate(45deg);background:var(--rust)}
+.menu{display:none;appearance:none;border:1px solid var(--rule);background:transparent;color:var(--teal);font-family:var(--cap);font-size:12px;letter-spacing:.2em;min-height:40px;padding:6px 14px;cursor:pointer}
 .prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--rust)}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:70px 0 84px;border-bottom:1px solid var(--rule2)}
 .hero::before{content:"";position:absolute;inset:0;background:url(img/map.webp) center/cover;opacity:.13;filter:sepia(.6) saturate(.7);-webkit-mask-image:radial-gradient(ellipse at 70% 50%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 70% 50%,#000 20%,transparent 75%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,58px);letter-spacing:.12em;line-height:1.05}
+.hero h1{font-size:clamp(34px,4.6vw,58px);letter-spacing:.1em;line-height:1.05}
 .hero .sub{font-family:var(--cap);letter-spacing:.32em;color:var(--rust);font-size:clamp(12px,1.6vw,15px);margin:14px 0 18px;text-transform:uppercase}
-.hero .tag{font-style:italic;font-size:22px;color:var(--ink);margin-bottom:10px}
+.hero .tag{font-style:italic;font-size:22px;margin-bottom:10px}
 .hero .lede{color:var(--muted);max-width:520px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .arch{position:relative;padding:8px;background:var(--paper2);border:1px solid var(--rule);border-radius:50% 50% 6px 6px/26% 26% 6px 6px;box-shadow:0 10px 30px rgba(58,46,34,.25)}
@@ -111,100 +156,272 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .gem{position:absolute;top:-7px;left:50%;width:14px;height:14px;margin-left:-7px;transform:rotate(45deg);background:var(--teal);border:2px solid var(--paper2);box-shadow:0 0 0 1px var(--rule);z-index:2}
 .hero .arch{max-width:420px;margin-left:auto}
 .hero .arch .im{aspect-ratio:3/4}
-.readcard{position:absolute;left:-36px;bottom:34px;z-index:3;background:rgba(16,19,31,.9);color:#e8e2d2;border:1px solid var(--gold);padding:10px 14px;font-size:14px;line-height:1.5;min-width:210px}
-.readcard b{display:block;font-family:var(--cap);font-weight:400;font-size:11px;letter-spacing:.24em;color:var(--gold);margin-bottom:2px}
-
-/* eyes */
-.eyes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
-.sight{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start;padding:14px 0;border-top:1px solid var(--rule2)}
-.sight:last-child{border-bottom:1px solid var(--rule2)}
-.sic{width:46px;height:46px;border:1px solid var(--rust);border-radius:50%;display:grid;place-items:center;color:var(--rust);font-size:18px;background:var(--paper2)}
-.sight h3{font-size:17px;letter-spacing:.24em}
-.sight p{margin:2px 0 0;font-size:17px;color:var(--ink)}
-.charta{position:relative;background:var(--paper2);border:1px solid var(--rule);padding:22px 24px 26px;box-shadow:0 10px 28px rgba(58,46,34,.18);transform:rotate(-1deg)}
-.charta::before{content:"";position:absolute;inset:6px;border:1px solid var(--rule2);pointer-events:none}
-.charta .ct{font-style:italic;color:var(--rust);display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.charta .ct::after{content:"";flex:1;height:1px;background:var(--rule2)}
-.chead{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;margin-bottom:12px}
-.chead img{width:84px;height:84px;object-fit:cover;border:1px solid var(--rule)}
-.chead .nm{font-family:var(--cap);color:var(--teal);letter-spacing:.2em;font-size:20px}
-.chead .rl{font-style:italic;color:var(--muted);font-size:15px}
-.crow{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:7px 0;border-top:1px dotted var(--rule);font-size:16px}
-.crow span:first-child{font-family:var(--cap);font-size:11px;letter-spacing:.2em;color:var(--muted);padding-top:3px}
-.crow .lock{color:var(--muted);font-style:italic}
-.wax{position:absolute;right:-18px;bottom:-18px;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b0573c,#7a2e1d 70%);box-shadow:0 3px 8px rgba(0,0,0,.35),inset 0 0 0 4px rgba(0,0,0,.12);display:grid;place-items:center;transform:rotate(8deg)}
-.wax svg{width:44px;height:44px}
-.ranks{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:44px}
-.ranks span{min-width:38px;padding:5px 8px;text-align:center;font-family:var(--cap);font-size:13px;border:1px solid var(--rule)}
-.rk-note{text-align:center;font-style:italic;font-size:15px;color:var(--muted);margin-top:8px}
+.readcard{position:absolute;left:-40px;bottom:34px;z-index:3;background:rgba(13,17,36,.94);color:var(--nink);border:1px solid var(--nline);padding:11px 15px;font-size:14px;line-height:1.5;min-width:220px}
+.readcard::before{content:"";position:absolute;inset:3px;border:1px solid rgba(106,112,184,.22);pointer-events:none}
+.readcard b{display:block;font-family:var(--cap);font-weight:400;font-size:11px;letter-spacing:.24em;color:var(--rose);margin-bottom:2px}
 
 /* world */
-.mapframe{position:relative;padding:10px;background:var(--paper2);border:1px solid var(--rule);box-shadow:0 10px 30px rgba(58,46,34,.2)}
-.mapframe::before{content:"";position:absolute;inset:5px;border:1px solid var(--rule2);pointer-events:none}
-.world2{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:30px;margin-top:22px;align-items:start}
-.world2 .hand{border-left:1px solid var(--rule);padding-left:16px}
+.world{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:start}
+.charta{padding:22px 24px 26px}
+.charta .ct{font-style:italic;color:var(--rust);display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.charta .ct::after{content:"";flex:1;height:1px;background:var(--rule2)}
+.crow{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:7px 0;border-top:1px dotted var(--rule);font-size:16.5px}
+.crow>span:first-child{font-family:var(--cap);font-size:11px;letter-spacing:.18em;color:var(--muted);padding-top:3px}
+.crow small{display:block;color:var(--muted);font-style:italic;font-size:14px}
+.wax{position:absolute;right:-18px;bottom:-18px;width:68px;height:68px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b0573c,#7a2e1d 70%);box-shadow:0 3px 8px rgba(0,0,0,.35),inset 0 0 0 4px rgba(0,0,0,.12);display:grid;place-items:center;transform:rotate(8deg);z-index:3}
+.wax svg{width:42px;height:42px}
+.powers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:46px}
+.pw{padding:18px 16px 16px;text-align:center}
+.pw .pg{font-size:26px;line-height:1;color:var(--c)}
+.pw h3{font-size:16px;letter-spacing:.22em;margin:8px 0 4px}
+.pw p{font-size:16px;margin:0 0 8px}
+.pw small{font-family:var(--cap);font-size:11px;letter-spacing:.14em;color:var(--rust)}
+.myth{max-width:760px;margin:34px auto 0;text-align:center;font-style:italic;color:var(--muted)}
+
+/* eyes (night) */
+.rose-win{position:absolute;right:-180px;top:40px;width:560px;height:560px;opacity:.22;animation:spin 160s linear infinite;pointer-events:none}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 30px}
+.flow span{font-family:var(--cap);font-size:11.5px;letter-spacing:.12em;border:1px solid var(--nline);padding:7px 11px;color:var(--nink);background:rgba(16,21,43,.6)}
+.flow span.hot{border-color:var(--rose)}
+.flow i{color:var(--rose);font-style:normal;font-size:13px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:44px}
+.tri{padding:26px 20px 20px;text-align:center}
+.tri .num{font-family:var(--frak);color:var(--rose);font-size:40px;line-height:1}
+.tri h3{font-size:20px;letter-spacing:.26em;margin:8px 0 2px}
+.tri .cmd{font-family:var(--cap);font-size:12px;letter-spacing:.2em;color:var(--ngold)}
+.tri p{font-size:16.5px;color:var(--nink);margin:10px 0 0}
+.eyes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.depth h3{font-size:18px;letter-spacing:.16em;margin-bottom:12px}
+.dp{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:center;padding:5px 0}
+.dp p{margin:0;font-size:16.5px}
+.dp b{font-weight:500;color:#fff}
+.veil{margin-top:16px;font-style:italic;font-size:15.5px;color:var(--nmute);border-left:2px solid var(--rose);padding-left:12px}
+.rc{padding:20px 22px 22px}
+.rc .rt{font-family:var(--cap);font-size:11px;letter-spacing:.28em;color:var(--rose);margin-bottom:14px}
+.rch{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--nline)}
+.rch img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--rose)}
+.rch .nm{font-family:var(--cap);font-size:22px;color:#fff;letter-spacing:.08em}
+.rch .rl{font-style:italic;font-size:14px;color:var(--nmute)}
+.rrow{display:grid;grid-template-columns:94px 1fr;gap:12px;padding:7px 0;border-bottom:1px solid rgba(106,112,184,.2);font-size:15.5px}
+.rrow span:first-child{font-family:var(--cap);font-size:10.5px;letter-spacing:.2em;color:var(--nmute);padding-top:3px}
+.beneath{margin-top:14px;background:rgba(210,58,106,.12);border:1px solid rgba(210,58,106,.45);padding:10px 12px;font-size:15px}
+.beneath b{display:block;font-family:var(--cap);font-weight:400;font-size:10.5px;letter-spacing:.24em;color:var(--rose)}
+
+/* guide booklet */
+.book{max-width:940px;margin:0 auto}
+.tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:-1px;position:relative;z-index:1}
+.tab{appearance:none;cursor:pointer;border:1px solid var(--rule);border-bottom:0;background:#e6d9bb;color:var(--muted);padding:9px 16px 8px;min-height:44px;font-family:var(--cap);font-size:12px;letter-spacing:.14em;display:flex;gap:8px;align-items:baseline}
+.tab b{font-family:var(--frak);font-weight:400;color:var(--rust);font-size:17px;letter-spacing:0}
+.tab[aria-selected="true"]{background:var(--paper2);color:var(--teal)}
+.pages{padding:34px 40px 26px;min-height:420px}
+.page[hidden]{display:none}
+.page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start}
+.page .pn{font-family:var(--cap);font-size:11px;letter-spacing:.3em;color:var(--muted)}
+.page h3{font-size:24px;letter-spacing:.14em;margin:4px 0 12px}
+.page p{font-size:17.5px}
+.page .ph{aspect-ratio:4/3;background-size:cover;background-position:center;border:1px solid var(--rule)}
+.ledger{border:1px solid var(--rule);background:#fbf6ea;padding:14px 16px;margin-top:6px}
+.ledger .lt{font-family:var(--cap);font-size:11px;letter-spacing:.26em;color:var(--rust);margin-bottom:6px}
+.ledger>div:not(.lt){display:grid;grid-template-columns:70px 1fr;gap:10px;border-bottom:1px solid var(--rule2);padding:7px 0;font-size:15.5px}
+.ledger>div:not(.lt) span:first-child{font-family:var(--cap);font-size:11px;letter-spacing:.14em;color:var(--muted);padding-top:3px}
+.ledger>div:not(.lt) span:last-child{font-family:var(--hand);color:var(--muted);font-size:14px}
+.ex{border:1px solid var(--rule2);background:#fbf6ea;padding:12px 14px;font-size:15.5px;margin-bottom:10px}
+.ex b{display:block;font-family:var(--cap);font-weight:400;font-size:10.5px;letter-spacing:.24em;color:var(--rust);margin-bottom:4px}
+.ex .who{color:var(--teal);font-family:var(--cap);font-size:13px;letter-spacing:.06em}
+.cmds{display:grid;grid-template-columns:auto 1fr;gap:7px 14px;font-size:16px;margin:0}
+.cmds dt{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:var(--rust);background:#fbf6ea;border:1px solid var(--rule2);padding:1px 8px;justify-self:start}
+.cmds dd{margin:0;padding-top:1px}
+.outc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:14px 0 6px}
+.outc span{text-align:center;padding:9px 2px;font-family:var(--cap);font-size:11px;letter-spacing:.1em;color:#fff}
+.status{margin:0;background:#141a30;color:#d6dcef;border:1px solid var(--vio2);padding:14px 16px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.65;white-space:pre-wrap;overflow-x:auto}
+.pager{display:flex;align-items:center;justify-content:space-between;margin-top:20px;padding-top:14px;border-top:1px solid var(--rule2)}
+.pager button{appearance:none;border:0;background:none;color:var(--teal);font-family:var(--cap);font-size:12px;letter-spacing:.2em;cursor:pointer;padding:10px 4px;min-height:44px}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager span{font-family:var(--cap);font-size:12px;letter-spacing:.2em;color:var(--muted)}
 
 /* cast */
 .chips{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 0 34px}
-.chip{appearance:none;font-family:var(--cap);font-size:12px;letter-spacing:.16em;padding:10px 16px;min-height:42px;border:1px solid var(--rule);background:transparent;color:var(--muted);cursor:pointer}
+.chip{appearance:none;font-family:var(--cap);font-size:12px;letter-spacing:.16em;padding:10px 16px;min-height:44px;border:1px solid var(--rule);background:transparent;color:var(--muted);cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--teal);color:var(--paper2);border-color:var(--teal)}
 .cast{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 22px}
-.cw{appearance:none;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center}
+.cw{appearance:none;background:none;border:0;padding:0;color:inherit;cursor:pointer;text-align:center}
 .cw .arch{transition:transform .35s ease,box-shadow .35s ease}
 .cw:hover .arch,.cw:focus-visible .arch{transform:translateY(-6px);box-shadow:0 16px 34px rgba(58,46,34,.32)}
 .cw:focus-visible{outline:none}
 .cw .arch .im{aspect-ratio:3/4.1}
 .cw .arch .im img{object-position:50% 15%;transition:transform .6s ease}
 .cw:hover .im img{transform:scale(1.04)}
-.cw.myst .gem{background:var(--rust)}
 .cw .it{font-style:italic;color:var(--rust);font-size:14px;margin-top:14px}
-.cw .nm{font-family:var(--cap);color:var(--teal);letter-spacing:.22em;font-size:18px}
+.cw .nm{font-family:var(--cap);color:var(--teal);letter-spacing:.2em;font-size:18px}
 .cw .bar{width:22px;height:1px;background:var(--gold);margin:6px auto}
-.cw .rl{font-size:14.5px;color:var(--ink);line-height:1.35;min-height:2.7em}
+.cw .rl{font-size:14.5px;line-height:1.35;min-height:2.7em}
 .cw .rk{display:inline-block;margin-top:6px;font-family:var(--cap);font-size:11px;letter-spacing:.14em;color:var(--rust);border:1px solid rgba(138,75,50,.45);padding:2px 8px}
 .cw .rk::before{content:"◆ ";font-size:9px}
 .cw[hidden]{display:none}
 
-/* adults */
-.adult{background:var(--night);background-image:radial-gradient(ellipse at 50% 0,#22284a,transparent 60%);color:#e8e2d2}
-.adult h2,.adult h3{color:#e9dcc0}
-.adult .kick{color:#d9a58a}.adult .kick::before,.adult .kick::after{background:#d9a58a}
-.adult .lead{color:#b9b3a6}
-.seal{max-width:560px;margin:34px auto 0;text-align:center;border:1px solid rgba(184,146,79,.6);padding:34px 24px;position:relative;background:rgba(255,255,255,.03)}
-.seal::before{content:"";position:absolute;inset:6px;border:1px solid rgba(184,146,79,.25);pointer-events:none}
-.seal .wax{position:static;margin:0 auto 14px;transform:none}
-.seal p{color:#cfc8b8;font-size:17px}
-.r18{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 16px;margin-top:34px}
-.r18 .cw .arch{background:#1d2236;border-color:rgba(184,146,79,.7)}
-.r18 .cw .arch::before{border-color:rgba(184,146,79,.3)}
-.r18 .cw .gem{background:var(--rust);border-color:#1d2236}
-.r18 .cw .nm{color:#e9dcc0;font-size:15px;margin-top:10px}
+/* legends (night, lancet arches) */
+.legends{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.lc{appearance:none;background:none;border:0;padding:0;color:inherit;cursor:pointer;text-align:center}
+.lw{aspect-ratio:3/4.3;padding:3px;clip-path:var(--lancet);background:linear-gradient(180deg,var(--ngold2),var(--vio2) 60%,var(--rose));transition:transform .35s ease,filter .35s ease}
+.li{width:100%;height:100%;clip-path:var(--lancet);background:#0d1124;overflow:hidden}
+.li img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transition:transform .6s ease}
+.lc:hover .lw,.lc:focus-visible .lw{transform:translateY(-6px);filter:drop-shadow(0 0 14px rgba(210,58,106,.45))}
+.lc:hover .li img{transform:scale(1.05)}
+.lc:focus-visible{outline:none}
+.lc .ttl{font-family:var(--cap);font-size:11px;letter-spacing:.2em;color:var(--rose);margin-top:14px}
+.lc .nm{font-family:var(--cap);font-size:20px;letter-spacing:.16em;color:#f3eef8;line-height:1.2;margin:2px 0 4px}
+.lc .rl{font-size:14.5px;color:var(--nmute);line-height:1.35;min-height:2.7em}
+.lc .os{display:inline-block;margin-top:8px;font-family:var(--cap);font-size:10.5px;letter-spacing:.22em;color:var(--ngold2);border:1px solid rgba(201,168,92,.5);padding:4px 10px}
 
-/* play */
+/* bonds */
+.bonds{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:center}
+.ties{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 16px}
+.ties span{font-family:var(--cap);font-size:11.5px;letter-spacing:.12em;border:1px solid var(--rule);padding:5px 10px;background:var(--paper2);color:var(--teal)}
+.trust{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;margin:8px 0 4px}
+.trust span{text-align:center;font-family:var(--cap);font-size:10.5px;letter-spacing:.06em;padding:7px 2px;color:var(--paper2)}
+.chart{padding:10px}
+.chart svg{width:100%;height:auto;display:block;font-family:var(--cap)}
+.chart .node{cursor:pointer}
+.chart .node:focus{outline:none}
+.chart .node:hover circle.ring,.chart .node:focus-visible circle.ring{stroke-width:4}
+.legend-l{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;font-size:14px;color:var(--muted);margin-top:8px}
+.legend-l i{display:inline-block;width:26px;border-top:2px dashed var(--teal);vertical-align:middle;margin-right:6px}
+.legend-l i.m{border-top:2px dotted var(--rust)}
+
+/* ranks (night) */
+.path{position:relative;display:flex;justify-content:space-between;gap:4px;margin:10px auto 0;max-width:900px}
+.path::before{content:"";position:absolute;left:3%;right:3%;top:21px;height:1px;background:linear-gradient(90deg,var(--vio2),var(--rose),var(--ngold2))}
+.step{appearance:none;background:none;border:0;padding:0;cursor:pointer;position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:44px}
+.step .sh{width:38px;height:46px;font-size:12px;background:linear-gradient(180deg,#2a3160,#1a1f40);color:var(--nmute);transition:background .25s,transform .25s}
+.step[aria-pressed="true"] .sh{background:linear-gradient(180deg,#e0507c,#9e2450);color:#fff;transform:scale(1.15)}
+.step small{font-family:var(--cap);font-size:10px;letter-spacing:.1em;color:var(--nmute)}
+.rpanel{max-width:900px;margin:30px auto 0;padding:24px 28px 22px}
+.rpanel .rh{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.rpanel .rh .sh{width:52px;height:62px;font-size:18px}
+.rpanel .rh h3{font-size:26px}
+.rpanel .rh .rs{font-style:italic;color:var(--nmute);font-size:16px}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 30px}
+.rgrid div{padding:8px 0;border-top:1px solid rgba(106,112,184,.25)}
+.rgrid b{display:block;font-family:var(--cap);font-weight:400;font-size:10.5px;letter-spacing:.22em;color:var(--rose)}
+.rgrid span{font-size:16.5px}
+.rhint{text-align:center;font-size:14px;color:var(--nmute);margin-top:12px;font-style:italic}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:900px;margin:30px auto 0}
+.slot{padding:16px 16px 14px;text-align:center}
+.slot .n{font-family:var(--frak);font-size:38px;color:var(--rose);line-height:1}
+.slot h3{font-size:14px;letter-spacing:.24em;margin-top:4px}
+.slot p{font-size:15px;color:var(--nmute);margin:6px 0 0}
+
+/* factions */
+.facs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.fac{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:20px 18px 16px;align-items:start}
+.crest{width:60px;height:72px;padding:2px;clip-path:polygon(0 0,100% 0,100% 55%,92% 76%,50% 100%,8% 76%,0 55%);background:linear-gradient(180deg,#d8bb7a,#8a6a2a)}
+.crest i{display:grid;place-items:center;width:100%;height:100%;clip-path:inherit;font-style:normal;font-size:26px;padding-bottom:8px;color:#2a1f14}
+.crest .or{background:#ead39a radial-gradient(rgba(110,80,30,.6) 1px,transparent 1.5px) 0 0/6px 6px}
+.crest .gules{background:#b8434d repeating-linear-gradient(90deg,rgba(50,8,12,.5) 0 1px,transparent 1px 4px);color:#f3d98f}
+.crest .azure{background:#46659c repeating-linear-gradient(0deg,rgba(8,16,40,.55) 0 1px,transparent 1px 4px);color:#f3d98f}
+.crest .vert{background:#4f8257 repeating-linear-gradient(45deg,rgba(8,30,12,.5) 0 1px,transparent 1px 5px);color:#f3e6c0}
+.crest .purpure{background:#6f4b86 repeating-linear-gradient(-45deg,rgba(20,8,30,.55) 0 1px,transparent 1px 5px);color:#f3d98f}
+.crest .sable{background:#26242c repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 1px,transparent 1px 5px),repeating-linear-gradient(-45deg,rgba(255,255,255,.12) 0 1px,transparent 1px 5px);color:#e0414f}
+.crest .tenne{background:#b0703c repeating-linear-gradient(-45deg,rgba(50,20,5,.5) 0 1px,transparent 1px 5px),repeating-linear-gradient(0deg,rgba(50,20,5,.35) 0 1px,transparent 1px 5px);color:#2a1f14}
+.crest .argent{background:#f6f1e7;color:#8a6a2a}
+.fac h3{font-size:17px;letter-spacing:.12em;line-height:1.25}
+.fac .where{font-style:italic;color:var(--rust);font-size:14.5px;margin:2px 0 6px}
+.fac p{font-size:16px;margin:0 0 8px}
+.fac .who{font-family:var(--cap);font-size:11.5px;letter-spacing:.1em;color:var(--teal);border-top:1px dotted var(--rule);padding-top:6px}
+.hatch{text-align:center;margin-top:22px}
+
+/* map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:26px;align-items:start}
+.mapframe{padding:10px}
+.mapbox{position:relative}
+.pin{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;transform:rotate(45deg);background:var(--rose);border:2px solid #fff6e4;box-shadow:0 2px 6px rgba(0,0,0,.5);cursor:pointer;padding:0;transition:transform .2s,background .2s}
+.pin::after{content:"";position:absolute;inset:-12px}
+.pin:hover,.pin:focus-visible{transform:rotate(45deg) scale(1.25);outline:none}
+.pin[aria-pressed="true"]{background:var(--teal);transform:rotate(45deg) scale(1.35)}
+.realm{padding:12px 12px 18px}
+.realm .ph{aspect-ratio:16/10;background-size:cover;background-position:center;border:1px solid var(--rule)}
+.realm .tg{font-family:var(--cap);font-size:10.5px;letter-spacing:.3em;color:var(--rust);margin:14px 6px 2px}
+.realm h3{font-size:22px;margin:0 6px}
+.realm .cap{font-style:italic;color:var(--muted);margin:0 6px 8px;font-size:15.5px}
+.realm p{font-size:16px;margin:0 6px 8px}
+.realm dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 6px;font-size:15.5px}
+.realm dt{font-family:var(--cap);font-size:10.5px;letter-spacing:.16em;color:var(--muted);padding-top:4px}
+.realm dd{margin:0}
+
+/* gods (night) */
+.gods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.god{padding:28px 22px 22px;text-align:center}
+.god.mid{transform:translateY(-14px)}
+.medal{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:40px;color:#fff;
+ background:radial-gradient(circle,rgba(255,255,255,.08) 0 30%,transparent 31%),conic-gradient(from 0deg,var(--a) 0 10%,var(--b) 10% 20%,var(--a) 20% 30%,var(--b) 30% 40%,var(--a) 40% 50%,var(--b) 50% 60%,var(--a) 60% 70%,var(--b) 70% 80%,var(--a) 80% 90%,var(--b) 90%);box-shadow:0 0 0 2px var(--ngold),0 0 0 6px var(--nv),0 0 0 7px var(--nline),0 0 30px var(--a)}
+.medal span{width:62px;height:62px;border-radius:50%;background:var(--nv);display:grid;place-items:center;box-shadow:inset 0 0 0 1px var(--ngold)}
+.medal svg{width:44px;height:44px}
+.god .gt{font-family:var(--cap);font-size:11px;letter-spacing:.26em;color:var(--rose)}
+.god h3{font-size:24px;margin:4px 0}
+.god .gs{font-style:italic;color:var(--nmute);font-size:15.5px;margin-bottom:12px}
+.god p{font-size:16.5px;color:var(--nink);margin:0 0 10px}
+.god .traits{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.god .traits span{font-family:var(--cap);font-size:10.5px;letter-spacing:.14em;border:1px solid var(--nline);padding:4px 9px;color:var(--ngold2)}
+
+/* road */
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:a}
+.arc{padding:22px 18px 18px}
+.arc .an{font-family:var(--frak);font-size:40px;color:var(--rust);line-height:1}
+.arc h3{font-size:19px;letter-spacing:.22em;margin:6px 0 8px}
+.arc p{font-size:16px;margin:0 0 10px}
+.arc .sa{font-family:var(--cap);font-size:11px;letter-spacing:.16em;color:var(--rust);border-top:1px dotted var(--rule);padding-top:8px}
+
+/* adults (night) */
+.seal{max-width:560px;margin:34px auto 0;text-align:center;padding:34px 24px}
+.seal .wax{position:static;margin:0 auto 14px;transform:none}
+.seal p{color:#cfd2e2;font-size:17px}
+.romance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
+.romance div{padding:18px 18px 14px}
+.romance h3{font-size:14px;letter-spacing:.22em;margin-bottom:6px}
+.romance p{font-size:16px;color:var(--nink);margin:0}
+.r18{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 16px;margin-top:34px}
+.r18 .cw .arch{background:#1d2236;border-color:rgba(201,168,92,.7)}
+.r18 .cw .arch::before{border-color:rgba(201,168,92,.3)}
+.r18 .cw .gem{background:var(--rose);border-color:#1d2236}
+.r18 .cw .nm{color:#eee9f3;font-size:15px;margin-top:10px}
+
+/* play + end */
 .plays{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:760px;margin:0 auto}
-.pcard{position:relative;background:var(--paper2);border:1px solid var(--rule);padding:24px 20px 22px;text-align:center}
-.pcard::before{content:"";position:absolute;inset:5px;border:1px solid var(--rule2);pointer-events:none}
+.pcard{padding:24px 20px 22px;text-align:center}
 .pcard h3{font-size:22px;letter-spacing:.26em;margin-bottom:4px}
 .pcard .pd{font-style:italic;color:var(--muted);font-size:15px;margin-bottom:16px}
-.pcard .pbs{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.pcard .pbs{display:flex;flex-direction:column;gap:12px;align-items:stretch}
 .pcard .btn{width:100%}
+.endbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.endbar button,.endbar a{appearance:none;background:none;border:1px solid var(--rule);color:var(--muted);font-family:var(--cap);font-size:12px;letter-spacing:.18em;padding:10px 16px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 footer{text-align:center;padding:30px 0 40px;color:var(--muted);font-size:15px;border-top:1px solid var(--rule2)}
 footer .by{font-family:var(--cap);letter-spacing:.24em;font-size:12px;color:var(--teal);margin-top:6px}
 
-/* read window */
-dialog{position:fixed;border:0;padding:0;max-width:min(1040px,96vw);width:100%;background:transparent;color:var(--ink)}
-dialog::backdrop{background:rgba(16,19,31,.82)}
+/* status window */
+dialog{position:fixed;border:0;padding:0;max-width:min(1060px,96vw);width:100%;background:transparent;color:var(--ink)}
+dialog::backdrop{background:rgba(9,12,24,.85)}
 .read{position:relative;background-color:var(--paper);background-image:var(--grid);background-size:22px 22px;box-shadow:inset 0 0 50px rgba(120,90,50,.22);padding:26px 28px 28px;max-height:92vh;overflow:auto;border:1px solid var(--rule)}
-.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:1px solid var(--rule);background:var(--paper2);color:var(--rust);font-size:22px;cursor:pointer;z-index:2}
-.rtop{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:start}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:1px solid var(--rule);background:var(--paper2);color:var(--rust);font-size:22px;cursor:pointer;z-index:4}
+.rtop{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:28px;align-items:start}
 .rtop .arch .im{aspect-ratio:auto}
 .rtop .arch .im img{height:auto}
-.rmeta{display:flex;justify-content:space-between;font-family:var(--cap);font-size:11px;letter-spacing:.24em;color:var(--muted);border-bottom:1px solid var(--rule2);padding-bottom:8px;margin:0 50px 14px 0}
-.rtop h2{font-size:clamp(26px,3.6vw,38px)}
+.rtop .lw{aspect-ratio:auto;clip-path:none;padding:3px;border-radius:50% 50% 4px 4px/24% 24% 4px 4px}
+.rtop .lw .li{clip-path:none;border-radius:50% 50% 3px 3px/23% 23% 3px 3px}
+.rtop .lw img{height:auto}
+.rmeta{display:flex;justify-content:space-between;align-items:center;font-family:var(--cap);font-size:11px;letter-spacing:.24em;color:var(--muted);border-bottom:1px solid var(--rule2);padding-bottom:8px;margin:0 50px 14px 0}
+.rtop h2{font-size:clamp(28px,3.6vw,40px)}
 .rsub{font-style:italic;color:var(--rust);margin:2px 0 12px}
 .facts{margin:10px 0 0;padding:0;list-style:none;font-size:16px}
-.facts li{padding:6px 0;border-bottom:1px dotted var(--rule)}
-.facts b{font-weight:400;color:var(--muted);font-family:var(--cap);font-size:11px;letter-spacing:.2em;display:inline-block;min-width:100px}
+.facts li{padding:6px 0;border-bottom:1px dotted var(--rule);display:grid;grid-template-columns:110px 1fr;gap:10px}
+.facts b{font-weight:400;color:var(--muted);font-family:var(--cap);font-size:11px;letter-spacing:.18em;padding-top:3px}
+.kit{margin-top:18px;background:var(--nv2);color:var(--nink);border:1px solid var(--nline);padding:14px 16px;position:relative}
+.kit::before{content:"";position:absolute;inset:4px;border:1px solid rgba(106,112,184,.2);pointer-events:none}
+.kit .kt{font-family:var(--cap);font-size:10.5px;letter-spacing:.28em;color:var(--rose);margin-bottom:6px}
+.kit>div:not(.kt){display:grid;grid-template-columns:84px 1fr;gap:10px;padding:5px 0;border-top:1px solid rgba(106,112,184,.2);font-size:15px}
+.kit>div:not(.kt) span:first-child{font-family:var(--cap);font-size:10px;letter-spacing:.2em;color:var(--nmute);padding-top:3px}
+.withyou{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;margin-top:22px}
+.withyou div{border-top:1px solid var(--rule2);padding-top:8px;font-size:16px}
+.withyou b{display:block;font-family:var(--cap);font-weight:400;font-size:11px;letter-spacing:.2em;color:var(--rust)}
 .flbl{text-align:center;font-family:var(--cap);font-size:12px;letter-spacing:.3em;color:var(--muted);margin:26px 0 14px}
 .faces{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
 .faces figure{margin:0;background:var(--paper2);border:1px solid var(--rule2);padding:4px}
@@ -213,29 +430,56 @@ dialog::backdrop{background:rgba(16,19,31,.82)}
 .big img{max-height:84vh;width:auto;margin:0 auto}
 .big .nm{text-align:center;font-family:var(--cap);color:var(--teal);letter-spacing:.24em;margin-top:10px}
 
-@media (max-width:900px){
- .cast,.r18{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1060px){
  .links{display:none}
+ .menu{display:inline-flex;align-items:center}
+ nav.open .links{display:flex;flex-direction:column;position:absolute;top:58px;right:12px;background:var(--paper2);border:1px solid var(--rule);padding:8px 6px;box-shadow:0 12px 30px rgba(58,46,34,.25);min-width:200px}
+ nav.open .links a{padding:11px 14px;font-size:13px}
+}
+@media (max-width:900px){
+ .cast,.r18,.legends{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .powers{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .facs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .road{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gods{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+ .god.mid{transform:none}
+ .mapgrid,.bonds{grid-template-columns:1fr}
 }
 @media (max-width:760px){
  body{font-size:17px}
  section{padding:64px 0}
  .wrap{padding:0 18px}
  .hero{padding:40px 0 56px}
- .hero .wrap,.eyes,.world2,.rtop{grid-template-columns:1fr}
+ .hero .wrap,.eyes,.world,.rtop,.page{grid-template-columns:1fr}
  .hero .arch{max-width:300px;margin:8px auto 0}
- .readcard{left:-10px;bottom:20px;min-width:180px;font-size:13px}
- .eyes{gap:36px}
- .charta{transform:none}
- .cast,.r18{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
- .cw .nm{font-size:15px;letter-spacing:.16em}
- .cw .rl{font-size:13px}
+ .readcard{left:-10px;bottom:20px;min-width:190px;font-size:13px}
+ .trio,.romance,.slots{grid-template-columns:1fr}
+ .cast,.r18,.legends{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
+ .legends .lc:last-child{grid-column:1/-1;max-width:50%;justify-self:center}
+ .facs,.road{grid-template-columns:1fr}
+ .cw .nm{font-size:15px;letter-spacing:.14em}
+ .cw .rl,.lc .rl{font-size:13px}
+ .lc .nm{font-size:16px;letter-spacing:.12em}
+ .charta .wax{right:-4px;bottom:-24px;width:58px;height:58px}
+ .pin{width:14px;height:14px;margin:-7px 0 0 -7px;border-width:1.5px}
+ .chart svg text{font-size:26px}
+ .path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 4px;overflow:visible}
+ .step .sh{width:34px;height:42px}
  .plays{grid-template-columns:1fr}
  .faces{grid-template-columns:repeat(3,minmax(0,1fr))}
- .rtop .arch{max-width:330px;margin:0 auto}
+ .rtop .arch,.rtop .lw{max-width:320px;margin:0 auto}
  .read{padding:62px 14px 18px}
  .rmeta{margin-right:0}
+ .withyou,.rgrid{grid-template-columns:1fr}
+ .pages{padding:24px 16px 18px}
+ .tab{padding:8px 10px 7px;font-size:0;gap:0}
+ .tab b{font-size:19px}
+ .path::before{display:none}
+ .rose-win{width:380px;height:380px;right:-160px;top:10px}
  .skip{top:18px;right:16px}
+ .will{padding:30px 22px 34px}
+ .outc span{font-size:9.5px;letter-spacing:0}
+ .trust span{font-size:9px;letter-spacing:0}
 }
 </style>
 </head>
@@ -252,7 +496,7 @@ dialog::backdrop{background:rgba(16,19,31,.82)}
 
 <div id="gate" role="dialog" aria-label="Omniscience">
  <div class="frame-l"></div>
- <button class="skip" id="skip" type="button">Skip</button>
+ <button class="skip" id="skip" type="button">Skip intro</button>
  <div class="g-top">The art &amp; lore of Solmara</div>
  <h1 class="g-title">Omniscience</h1>
  <div class="g-sub">Eyes of the Fallen God</div>
@@ -282,13 +526,28 @@ dialog::backdrop{background:rgba(16,19,31,.82)}
   </g>
  </svg>
  <div class="g-hint">Touch the seal to open your Eyes</div>
- <div class="g-btns"><button class="btn rust solid" id="openEyes" type="button">✦ Open your Eyes</button></div>
+ <button class="btn rust solid" id="openEyes" type="button">✦ Open your Eyes</button>
 </div>
 
-<nav aria-label="Sections">
+<div id="letter" class="gone" role="dialog" aria-label="The Last Will of the Ancient God" tabindex="-1">
+ <div class="will">
+  <div class="wt">The Last Will of the Ancient God</div>
+  <h2>To the slave who died tonight</h2>
+  <div class="to">found below Sunspire, collar still on</div>
+  <p>I shaped three worlds: Heaven, the earth and the Abyss. Two of them turned on me and sealed me in the dark. The third forgot my name.</p>
+  <p>What strength I had left, I spent on you. You have my Eyes now. Read every soul. Take every skill worth taking. Join them into something no one has seen.</p>
+  <p>Unite the earth. Then make the other two kneel.</p>
+  <div class="sig">— the god nobody remembers</div>
+  <div class="wax" aria-hidden="true"><svg style="color:#f2d9c4"><use href="#eye"/></svg></div>
+ </div>
+ <div class="will-hint">Tap anywhere to enter</div>
+</div>
+
+<nav aria-label="Sections" id="nav">
  <div class="wrap">
   <a class="logo" href="#top"><svg style="color:var(--rust)" aria-hidden="true"><use href="#eye"/></svg>Omniscience</a>
-  <div class="links"><a href="#eyes">The Eyes</a><a href="#solmara">Solmara</a><a href="#cast">Cast</a><a href="#adults">18+</a><a href="#play">Play</a></div>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">Contents</button>
+  <div class="links" id="links"><a href="#world">World</a><a href="#eyes">Eyes</a><a href="#guide">Guide</a><a href="#cast">Cast</a><a href="#legends">Legends</a><a href="#bonds">Bonds</a><a href="#ranks">Ranks</a><a href="#factions">Factions</a><a href="#map">Map</a><a href="#gods">Gods</a><a href="#adults">18+</a><a href="#play">Play</a></div>
  </div>
  <div class="prog" id="prog"></div>
 </nav>
@@ -297,80 +556,245 @@ dialog::backdrop{background:rgba(16,19,31,.82)}
  <div class="wrap">
   <div class="rv">
    <div class="kick">An interactive story with a system</div>
-   <h1>Omniscience</h1>
+   <h1><span class="fk">O</span>mniscience</h1>
    <div class="sub">Eyes of the Fallen God</div>
    <div class="tag">Seen. Taken. Kept. Every secret, every skill.</div>
    <p class="lede">A god betrayed and sealed fell as lightning into a slave nobody would miss, and left him his sight. Read anyone. Copy their skills. Rise from a collar to a guild of your own.</p>
-   <div class="cta"><a class="btn solid" href="#play">Play now</a><a class="btn" href="#cast">Meet the cast</a></div>
+   <div class="cta"><a class="btn solid" href="#play">Play now</a><a class="btn" href="#guide">How to play</a><a class="btn" href="#cast">Meet the cast</a></div>
   </div>
   <div class="rv" style="transition-delay:.15s">
    <div class="arch"><span class="gem"></span><div class="im"><img src="img/p_mc.webp" alt="The hero: a young slave with dark hair and a gold collar, lightning in one eye" width="600" height="800"></div>
-    <div class="readcard"><b>Read · You</b>Slave · 19 · Eyes F<br>STR 32 · INT 34 · AGI 32 · VIT 32</div>
+    <div class="readcard"><b>The Eyes open · You</b>Slave · 19 · Eyes F<br>STR 32 · INT 34 · AGI 32 · VIT 32</div>
    </div>
   </div>
  </div>
 </header>
 
-<section id="eyes">
+<section id="world">
  <div class="wrap">
-  <div class="eyes">
+  <div class="world">
    <div class="rv">
-    <div class="kick">Oculi Dei</div>
-    <h2>The Eyes</h2>
-    <p class="lead" style="margin:14px 0 22px">At nineteen everyone wakes with a Blessing. You wake with a pair of Eyes that grow from F to EX.</p>
-    <div class="sight"><span class="sic" aria-hidden="true">◉</span><div><h3>Read</h3><p>Names and stats at first; later what people feel, think and hide.</p></div></div>
-    <div class="sight"><span class="sic" aria-hidden="true">⧉</span><div><h3>Copy</h3><p>Finish a skill's Mission and the skill is yours.</p></div></div>
-    <div class="sight"><span class="sic" aria-hidden="true">✶</span><div><h3>Combine</h3><p>Two skills you hold become a new one.</p></div></div>
+    <div class="kick">De Mundo</div>
+    <h2><span class="fk">S</span>olmara, where strength is law</h2>
+    <p style="margin-top:18px">One continent and nine realms that can't stand each other. Twenty years ago a Gate opened in a wheat field. Now they open anywhere, and behind each is a dungeon. Clear it, or the monsters walk out.</p>
+    <p>At nineteen everyone wakes a Blessing. The higher it ranks, the rarer it is, and by the Law of the Blessed the high rule and the low serve. Some serve in collars. You are one of them.</p>
+    <p class="hand" style="border-left:1px solid var(--rule);padding-left:14px;margin-top:18px">above · Heaven, where a bored Goddess plays with people like toys<br>below · the Abyss, whose Empress sends the monsters</p>
    </div>
-   <div class="rv" style="transition-delay:.15s">
-    <div class="charta">
-     <div class="ct">A read, as your Eyes see it</div>
-     <div class="chead"><img src="img/f_kessa.webp" alt="Kessa" width="84" height="84"><div><div class="nm">Kessa</div><div class="rl">Famed solo raider of the Red Steppe</div></div></div>
-     <div class="crow"><span>Rank</span><span>S</span></div>
-     <div class="crow"><span>Blessing</span><span>Beast Heart · fire</span></div>
-     <div class="crow"><span>Weapon</span><span>Great saber</span></div>
-     <div class="crow"><span>Feels</span><span class="lock">opens at a higher rank</span></div>
-     <div class="crow"><span>Hides</span><span class="lock">opens at a higher rank</span></div>
+   <div class="rv" style="transition-delay:.12s">
+    <div class="pf charta">
+     <div class="ct">Charta Solmarae</div>
+     <div class="crow"><span>Continent</span><span>Solmara<small>nine realms, each with its own capital</small></span></div>
+     <div class="crow"><span>Peoples</span><span>Humans, spirits, mythical beasts</span></div>
+     <div class="crow"><span>Gates</span><span>Dungeons ranked F to EX<small>one kind of monster each, then a boss</small></span></div>
+     <div class="crow"><span>Coin</span><span>1 gold = 10 silver = 100 bronze</span></div>
+     <div class="crow"><span>A day's labour</span><span>1 silver<small>a good sword costs 2 gold</small></span></div>
+     <div class="crow"><span>Sunspire</span><span>Where Blessings are measured and raiders licensed</span></div>
+     <div class="crow"><span>Your start</span><span>The slave yard below Sunspire</span></div>
      <div class="wax" aria-hidden="true"><svg style="color:#f2d9c4"><use href="#eye"/></svg></div>
     </div>
    </div>
   </div>
-  <div class="ranks rv" aria-label="Ranks F to EX"><span style="background:#f7f0e0;color:#3a2e22">F</span><span style="background:#e1dfd2;color:#3a2e22">E</span><span style="background:#cbcfc3;color:#3a2e22">D</span><span style="background:#b4beb5;color:#3a2e22">C</span><span style="background:#9eada6;color:#3a2e22">B</span><span style="background:#889d98;color:#f7f0e0">A</span><span style="background:#728c89;color:#f7f0e0">S</span><span style="background:#5b7b7b;color:#f7f0e0">SS</span><span style="background:#456b6c;color:#f7f0e0">SSS</span><span style="background:#2f5a5e;color:#f7f0e0">EX</span></div>
-  <div class="rk-note">the Eyes rise a rank as you copy and combine skills at or above their rank</div>
+  <div class="powers"><div class="pf pw rv" style="--c:#46659c"><div class="pg">❖</div><h3>Magic</h3><p>Spells from the mind.</p><small>Mana = INT × 10</small></div><div class="pf pw rv" style="--c:#b8541f"><div class="pg">✹</div><h3>Aura</h3><p>Force drawn through the body.</p><small>Aura = STR × 10</small></div><div class="pf pw rv" style="--c:#b8924f"><div class="pg">☀</div><h3>Divine</h3><p>Points earned for the Church, spent by blessed skills.</p><small>blessed skills strike harder</small></div><div class="pf pw rv" style="--c:#6f4b86"><div class="pg">☾</div><h3>Demonic</h3><p>Points earned for the Choir, spent by cursed skills.</p><small>cursed skills curse</small></div></div>
+  <p class="myth rv">A body holds one power and one element. The Eyes hold all of them.</p>
  </div>
 </section>
 
-<div class="divider" aria-hidden="true"><i></i></div>
-
-<section id="solmara">
- <div class="wrap">
-  <div class="sec-head center rv"><div class="kick">De Mundo</div><h2>Solmara</h2><p class="lead" style="margin-top:10px">One continent, nine realms that can't stand each other.</p></div>
-  <div class="mapframe rv"><img src="img/map.webp" alt="Map of Solmara: nine realms, Heaven's Gate on a frozen peak in the north, the Abyss Gate in the ashen south" loading="lazy"></div>
-  <div class="world2 rv">
-   <p style="margin:0">Twenty years ago a Gate opened in a wheat field. Now they open anywhere. Behind each is a dungeon, and if nobody clears it the monsters walk out, so most people raid for a living.</p>
-   <p class="hand" style="margin:0">above · Heaven, where a bored Goddess plays with people like toys<br>below · the Abyss, whose Empress sends the Gates</p>
+<section class="night" id="eyes">
+ <svg class="rose-win" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#6a70b8" stroke-width="1.2"><circle cx="200" cy="200" r="196"/><circle cx="200" cy="200" r="186" stroke-dasharray="3 5"/><circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="30" stroke="#d23a6a"/><circle cx="308.0" cy="200.0" r="74"/><circle cx="293.5" cy="254.0" r="74"/><circle cx="254.0" cy="293.5" r="74"/><circle cx="200.0" cy="308.0" r="74"/><circle cx="146.0" cy="293.5" r="74"/><circle cx="106.5" cy="254.0" r="74"/><circle cx="92.0" cy="200.0" r="74"/><circle cx="106.5" cy="146.0" r="74"/><circle cx="146.0" cy="106.5" r="74"/><circle cx="200.0" cy="92.0" r="74"/><circle cx="254.0" cy="106.5" r="74"/><circle cx="293.5" cy="146.0" r="74"/><line x1="260.0" y1="200.0" x2="386.0" y2="200.0" stroke="#d23a6a" stroke-width=".6"/><line x1="258.0" y1="215.5" x2="379.7" y2="248.1" stroke="#d23a6a" stroke-width=".6"/><line x1="252.0" y1="230.0" x2="361.1" y2="293.0" stroke="#d23a6a" stroke-width=".6"/><line x1="242.4" y1="242.4" x2="331.5" y2="331.5" stroke="#d23a6a" stroke-width=".6"/><line x1="230.0" y1="252.0" x2="293.0" y2="361.1" stroke="#d23a6a" stroke-width=".6"/><line x1="215.5" y1="258.0" x2="248.1" y2="379.7" stroke="#d23a6a" stroke-width=".6"/><line x1="200.0" y1="260.0" x2="200.0" y2="386.0" stroke="#d23a6a" stroke-width=".6"/><line x1="184.5" y1="258.0" x2="151.9" y2="379.7" stroke="#d23a6a" stroke-width=".6"/><line x1="170.0" y1="252.0" x2="107.0" y2="361.1" stroke="#d23a6a" stroke-width=".6"/><line x1="157.6" y1="242.4" x2="68.5" y2="331.5" stroke="#d23a6a" stroke-width=".6"/><line x1="148.0" y1="230.0" x2="38.9" y2="293.0" stroke="#d23a6a" stroke-width=".6"/><line x1="142.0" y1="215.5" x2="20.3" y2="248.1" stroke="#d23a6a" stroke-width=".6"/><line x1="140.0" y1="200.0" x2="14.0" y2="200.0" stroke="#d23a6a" stroke-width=".6"/><line x1="142.0" y1="184.5" x2="20.3" y2="151.9" stroke="#d23a6a" stroke-width=".6"/><line x1="148.0" y1="170.0" x2="38.9" y2="107.0" stroke="#d23a6a" stroke-width=".6"/><line x1="157.6" y1="157.6" x2="68.5" y2="68.5" stroke="#d23a6a" stroke-width=".6"/><line x1="170.0" y1="148.0" x2="107.0" y2="38.9" stroke="#d23a6a" stroke-width=".6"/><line x1="184.5" y1="142.0" x2="151.9" y2="20.3" stroke="#d23a6a" stroke-width=".6"/><line x1="200.0" y1="140.0" x2="200.0" y2="14.0" stroke="#d23a6a" stroke-width=".6"/><line x1="215.5" y1="142.0" x2="248.1" y2="20.3" stroke="#d23a6a" stroke-width=".6"/><line x1="230.0" y1="148.0" x2="293.0" y2="38.9" stroke="#d23a6a" stroke-width=".6"/><line x1="242.4" y1="157.6" x2="331.5" y2="68.5" stroke="#d23a6a" stroke-width=".6"/><line x1="252.0" y1="170.0" x2="361.1" y2="107.0" stroke="#d23a6a" stroke-width=".6"/><line x1="258.0" y1="184.5" x2="379.7" y2="151.9" stroke="#d23a6a" stroke-width=".6"/></g></svg>
+ <div class="wrap" style="position:relative">
+  <div class="sec-head rv">
+   <div class="kick"><b>✠</b> Oculi Dei <b>✠</b></div>
+   <h2><span class="fk">S</span>ee. <span class="fk">T</span>ake. <span class="fk">F</span>orge.</h2>
+   <p class="lead" style="margin-top:14px">Everyone else wakes one Blessing and keeps it for life. You wake the Omniscient Eyes of a god nobody remembers. Read anyone. Take what they know. Fuse what you take into something new. This is how a slave climbs.</p>
+  </div>
+  <div class="flow rv" aria-label="How the Eyes grow"><span>Read a soul</span><i>➜</i><span>Pick a skill</span><i>➜</i><span>Do its Mission</span><i>➜</i><span class="hot">Copy it</span><i>➜</i><span class="hot">Combine two</span><i>➜</i><span>The Eyes rank up</span><i>➜</i><span>Read deeper</span></div>
+  <div class="trio">
+   <div class="gf tri rv"><div class="num">I</div><h3>See</h3><div class="cmd">/eyes</div><p>Point the Eyes at a person, a beast, a blade or a door. The read shows name, rank, stats and every skill they hold.</p></div>
+   <div class="gf tri rv"><div class="num">II</div><h3>Take</h3><div class="cmd">/copy</div><p>Finish a skill's Mission, one deed with its owner, and the skill is yours, a rank below its source. Kill a foe yourself and take one skill without a Mission.</p></div>
+   <div class="gf tri rv"><div class="num">III</div><h3>Forge</h3><div class="cmd">/combine</div><p>Join two skills you hold into a new one. Each union at or above the rank of your Eyes lifts them a rank.</p></div>
+  </div>
+  <div class="eyes">
+   <div class="depth rv">
+    <h3>Each rank of the Eyes reads deeper</h3>
+    <div class="dp"><span class="sh">F</span><p><b>Names, ranks, stats, mood, skills.</b> Enough to tell who could kill you.</p></div><div class="dp"><span class="sh">E</span><p><b>Thoughts.</b> What they think while they talk to you.</p></div><div class="dp"><span class="sh">D</span><p><b>Feelings, weak spots.</b> What moves them, and where they break.</p></div><div class="dp"><span class="sh">C</span><p><b>Lies, secrets.</b> What they hide, and from whom.</p></div><div class="dp"><span class="sh">B</span><p><b>Past, plans.</b> Where they come from, what they mean to do.</p></div><div class="dp"><span class="sh">A</span><p><b>Relics, Gates.</b> What a treasure holds, what waits behind a Gate.</p></div><div class="dp"><span class="sh">S+</span><p><b>The gods' servants.</b> Those who serve Heaven or the Abyss, unmasked.</p></div><div class="dp"><span class="sh">EX</span><p><b>The gods.</b> Even they can be read.</p></div>
+    <p class="veil">The Veil: nobody can sense your reads, skills or copies unless you show them. Someone hiding behind a ward reads as their cover until you probe it.</p>
+   </div>
+   <div class="rv" style="transition-delay:.12s">
+    <div class="gf rc">
+     <div class="rt">✠ The Eyes open · Read</div>
+     <div class="rch"><img src="img/f_kessa.webp" alt="Kessa" width="64" height="64"><div><div class="nm">Kessa</div><div class="rl">raider · Blessing: Beast Heart · fire · Aura</div></div><span class="sh">S</span></div>
+     <div class="rrow"><span>Standing</span><span>Famed solo raider of the Red Steppe</span></div>
+     <div class="rrow"><span>Weapon</span><span>Great saber</span></div>
+     <div class="rrow"><span>Ultimate</span><span>Beast Unchained</span></div>
+     <div class="rrow"><span>Active</span><span>Skyrender · Backdraft · Comet Dash · Bloodfang · Cauterize</span></div>
+     <div class="rrow"><span>Passive</span><span>Blood Heat · Rekindle · Lone Hunter</span></div>
+     <div class="beneath"><b>Beneath the surface</b>🔒 E thoughts · D feelings · C secrets. Your Eyes: F.</div>
+    </div>
+    <p class="note" style="margin-top:12px">A sample read written for this page. In play, every read, copy and union comes from the story as it stands.</p>
+   </div>
   </div>
  </div>
 </section>
 
-<div class="divider" aria-hidden="true"><i></i></div>
+<section id="guide">
+ <div class="wrap">
+  <div class="sec-head center rv"><div class="kick">Liber Ludi</div><h2><span class="fk">H</span>ow to play</h2><p class="lead" style="margin-top:10px">You control one man. The world does the rest. Nothing is preset: people have plans of their own and get on with them. You say what you do; the story weighs it and tells you what really happens.</p></div>
+  <div class="book rv">
+   <div class="tabs" role="tablist" aria-label="Guide pages"><button class="tab" type="button" role="tab" id="tb0" aria-controls="pg0" aria-selected="true"><b>I</b>Your hero</button><button class="tab" type="button" role="tab" id="tb1" aria-controls="pg1" aria-selected="false"><b>II</b>Act &amp; speak</button><button class="tab" type="button" role="tab" id="tb2" aria-controls="pg2" aria-selected="false"><b>III</b>The Last Will</button><button class="tab" type="button" role="tab" id="tb3" aria-controls="pg3" aria-selected="false"><b>IV</b>Risk it</button><button class="tab" type="button" role="tab" id="tb4" aria-controls="pg4" aria-selected="false"><b>V</b>Your status</button></div>
+   <div class="pf pages">
+    <div class="page" role="tabpanel" id="pg0">
+     <div><div class="pn">Page I</div><h3>Your hero</h3>
+      <p>Give a name alone and you play the author's hero: a slave-born prodigy of sheer will, strikingly handsome, with STR 32 · INT 34 · AGI 32 · VIT 32.</p>
+      <p>Or write your past as well, and your stats come from what you wrote. His look stays the author's.</p>
+      <div class="ledger"><div class="lt">The Slave Ledger · your first reply</div><div><span>Name</span><span>what the ledger will call you</span></div><div><span>Past</span><span>who you were before the collar, what you are good at</span></div></div>
+     </div>
+     <div class="ph" style="background-image:url(img/yard.webp)" role="img" aria-label="The slave yard below Sunspire"></div>
+    </div>
+    <div class="page" role="tabpanel" id="pg1" hidden>
+     <div><div class="pn">Page II</div><h3>Act and speak</h3>
+      <p>Write what you do in *asterisks* and what you say in "quotes". You write only yourself. What others do is theirs.</p>
+      <p>A scene lasts while you act on it. New events are woven into what you are doing, and the world keeps moving by the clock.</p></div>
+     <div>
+      <div class="ex"><b>You write</b>*I keep my head down and watch the overseer's hands while he counts.* "Two slaves woke today. You'll want the better one."</div>
+      <div class="ex"><b>The story answers</b>Brask stops counting. His eyes go to your collar, then to the guard who said you were dead.<br><span class="who">Brask</span> | "Better? You were a corpse an hour ago."</div>
+      <p class="note">A sample exchange, written for this page.</p>
+     </div>
+    </div>
+    <div class="page" role="tabpanel" id="pg2" hidden>
+     <div><div class="pn">Page III</div><h3>The Last Will</h3>
+      <p>The god left you twenty commands. Tap / and pick one. /eyes, /copy and /combine are your way up: use them often.</p>
+      <p>Coming back after a break? Start with /recap.</p></div>
+     <dl class="cmds"><dt>/eyes</dt><dd>read a person, a beast, a place or a thing</dd><dt>/copy</dt><dd>take a skill you have read</dd><dt>/combine</dt><dd>join two skills into a new one</dd><dt>/skip</dt><dd>let days pass while you train or travel</dd><dt>/remember</dt><dd>keep something the story must not forget</dd><dt>/recap</dt><dd>the story so far</dd><dt>/reset</dt><dd>start over if you die</dd><dt>/help</dt><dd>all twenty commands</dd></dl>
+    </div>
+    <div class="page" role="tabpanel" id="pg3" hidden>
+     <div><div class="pn">Page IV</div><h3>Risk it</h3>
+      <p>A fight, a bargain, a lie, a kiss: when the stake is in doubt, your whole state is weighed against theirs. Your skill or stat rank meets the target's rank or Will; equal is a Partial, and every rank of gap moves the result a step.</p>
+      <p>Every choice has consequences. At times one gain costs another. /eyes check shows the numbers.</p></div>
+     <div><div class="outc" aria-label="Results"><span style="background:#5a1430">Disaster</span><span style="background:#9e2450">Fail</span><span style="background:#9a7a3c">Partial</span><span style="background:#2f5a5e">Success</span><span style="background:#1d3b6a">Critical</span></div><p class="note">Boss fights are fought in turns, and every boss above a mini has a trick the Eyes can read.</p></div>
+    </div>
+    <div class="page" role="tabpanel" id="pg4" hidden>
+     <div><div class="pn">Page V</div><h3>Your status</h3>
+      <p>Every reply opens with your status: the arc and its goal, the step now, who you speak with, your stats, pools, skills, gear and the clock.</p>
+      <p>Changes show at once beside their cause, and every reward comes in its own panel.</p></div>
+     <pre class="status">```STATUS
+🗝 Arc 1: Break the collar, build his foundation
+🎯 find a way out of the collar
+💬 —
+📊 ??? · slave · Eyes F · stats: by your answer
+❤ HP, Mana, Aura: by stats · ☀ Divine 0 · ☾ Demonic 0
+🎴 Ulti ?/2 | Active ?/8 | Passive ?/5
+🛡 —
+🕰 Day 1 · 00:10 · Valdria, Sunspire · hungry · tired
+```</pre>
+    </div>
+    <div class="pager"><button type="button" id="prev">‹ Prev page</button><span id="pgno">I / V</span><button type="button" id="next">Next page ›</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="divider" aria-hidden="true">✠</div>
 
 <section id="cast">
  <div class="wrap">
-  <div class="sec-head center rv"><div class="kick">Album Feminarum</div><h2>Women of Solmara</h2><p class="lead" style="margin-top:10px">All grown, each with her own Blessing, will and wish. On Day 1 none of them knows you. Select a portrait to see every face she shows.</p></div>
-  <div class="chips rv" role="group" aria-label="Filter the cast"><button class="chip" type="button" data-f="all" aria-pressed="true">All · 15</button><button class="chip" type="button" data-f="key" aria-pressed="false">Key women · 10</button><button class="chip" type="button" data-f="myst" aria-pressed="false">Mystical women · 5</button></div>
+  <div class="sec-head center rv"><div class="kick">Album Feminarum</div><h2><span class="fk">W</span>omen of Solmara</h2><p class="lead" style="margin-top:10px">Ten key women you can meet on your road. All grown, each with her own Blessing, will and wish. On Day 1 none of them knows you exist. Select a portrait to open her status window.</p></div>
+  <div class="chips rv" role="group" aria-label="Filter the cast"><button class="chip" type="button" data-f="all" aria-pressed="true">All · 10</button><button class="chip" type="button" data-f="1" aria-pressed="false">Arc 1 · 4</button><button class="chip" type="button" data-f="2" aria-pressed="false">Arc 2 · 6</button></div>
   <div class="cast" id="castGrid"></div>
  </div>
 </section>
 
-<section class="adult" id="adults">
+<section class="night" id="legends">
  <div class="wrap">
-  <div class="sec-head center rv"><div class="kick">Arcana · 18+</div><h2>Romance &amp; intimacy</h2><p class="lead" style="margin-top:10px">Hearts are won, never given. Trust, rivalry, debt, love: every tie is earned in play, and when a bond runs deep the R18 versions follow it into intimacy, told in her voice.</p></div>
-  <div class="seal rv" id="lock">
+  <div class="sec-head center rv"><div class="kick"><b>✠</b> Quinque Legendae <b>✠</b></div><h2><span class="fk">T</span>he Five Legends</h2><p class="lead" style="margin-top:10px">Primordial women, rank EX, known only from records and old tales. They are met by rare chance in the last arc, and they are the hardest of all to win.</p></div>
+  <div class="legends" id="legGrid"></div>
+ </div>
+</section>
+
+<section id="bonds">
+ <div class="wrap">
+  <div class="bonds">
+   <div class="rv">
+    <div class="kick">Vincula</div>
+    <h2><span class="fk">H</span>earts are won, never given</h2>
+    <p style="margin-top:16px">Every woman starts as a stranger. What she feels grows from what you do with her: meet her need, stand by her when it costs you, beat her when she asks for a real contest. Push too hard and she turns.</p>
+    <p>A tie takes its own shape, and some are two at once:</p>
+    <div class="ties"><span>wife</span><span>lover</span><span>owner</span><span>debtor</span><span>slave and lover</span><span>ally</span><span>rival</span><span>foe</span></div>
+    <p style="margin-bottom:4px">Trust stays hidden. Only /eyes reads it.</p>
+    <div class="trust" aria-label="Trust, from none to absolute"><span style="background:#b09670">None</span><span style="background:#968a6c">Wary</span><span style="background:#7c7e69">Guarded</span><span style="background:#637265">Open</span><span style="background:#496662">Deep</span><span style="background:#2f5a5e">Absolute</span></div>
+   </div>
+   <div class="rv" style="transition-delay:.12s">
+    <div class="pf chart"><svg id="chart" viewBox="0 0 1000 700" role="group" aria-label="Relationship chart: you and the fifteen women"></svg></div>
+    <div class="legend-l"><span><i></i>Key woman: a stranger, for now</span><span><i class="m"></i>Legend: met only by rare chance</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="night" id="ranks">
+ <div class="wrap">
+  <div class="sec-head center rv"><div class="kick"><b>✠</b> Gradus <b>✠</b></div><h2><span class="fk">F</span>rom F to EX</h2><p class="lead" style="margin-top:10px">Stats, skills, Blessings, Gates, guilds and the Eyes all rank on one ladder. Rank only gauges power; the Check alone says who wins. Select a rank.</p></div>
+  <div class="path rv" id="path" role="group" aria-label="Ranks"></div>
+  <div class="gf rpanel rv" id="rpanel" aria-live="polite"></div>
+  <p class="rhint">Tap a rank, or use the arrow keys to walk the ladder</p>
+  <div class="slots">
+   <div class="gf slot rv"><div class="n">2</div><h3>Ultimate</h3><p>The great skills, each one an attack.</p></div>
+   <div class="gf slot rv"><div class="n">8</div><h3>Active</h3><p>Full? Drop one, or combine two to make room.</p></div>
+   <div class="gf slot rv"><div class="n">5</div><h3>Passive</h3><p>A skill grows with use; every rank up adds an effect.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="factions">
+ <div class="wrap">
+  <div class="sec-head center rv"><div class="kick">Domus et Regna</div><h2><span class="fk">W</span>ho holds the leash</h2><p class="lead" style="margin-top:10px">Houses, guilds, a Church, a Choir and two goddesses. Each wants something, and each will want you once you're worth wanting.</p></div>
+  <div class="facs" id="facs"></div>
+  <p class="note hatch">The hatching on the shields follows the old engravers: vertical lines for red, horizontal for blue, dots for gold, slanted lines for green and purple.</p>
+ </div>
+</section>
+
+<div class="divider" aria-hidden="true">✠</div>
+
+<section id="map">
+ <div class="wrap">
+  <div class="sec-head center rv"><div class="kick">Tabula</div><h2><span class="fk">T</span>he nine realms</h2><p class="lead" style="margin-top:10px">Every land is alive and uneasy, with its own dress, food, speech and law. Each realm has one Mythical Beast, and its raid is the realm's great event. Select a realm.</p></div>
+  <div class="mapgrid rv">
+   <div class="pf mapframe"><div class="mapbox" id="mapBox"><img src="img/map.webp" alt="Map of Solmara: nine realms, Heaven's Gate on a frozen peak in the north, the Abyss Gate in the ashen south" loading="lazy"></div></div>
+   <div class="pf realm" id="realm" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="night" id="gods">
+ <div class="wrap">
+  <div class="sec-head center rv"><div class="kick"><b>✠</b> Numina <b>✠</b></div><h2><span class="fk">H</span>eaven, the earth and the Abyss</h2><p class="lead" style="margin-top:10px">Long ago one god shaped three worlds. Heaven and the Abyss turned on their maker and sealed him in the dark. On earth nobody remembers him. Then one night below Sunspire, a slave's heart stops, and a thunderbolt drives through his chest.</p></div>
+  <div class="gods">
+   <div class="gf god rv"><div class="medal" style="--a:#e7cf8f;--b:#8e7a44"><span style="color:#f3e3a8">☀</span></div><div class="gt">Numen Caeleste</div><h3>Solenne</h3><div class="gs">Goddess-Queen of Heaven</div><p>She rules above and plays with the earth for sport. She has blinded the Dawn Church, and its canon shifts with her whims.</p><div class="traits"><span>Bored</span><span>Capricious</span><span>Beyond Heaven's Gate</span></div></div>
+   <div class="gf god mid rv"><div class="medal" style="--a:#6a70b8;--b:#2f356b"><span><svg style="color:#e7cf8f" aria-hidden="true"><use href="#eye"/></svg></span></div><div class="gt">Deus Oblitus</div><h3>The God of Creation</h3><div class="gs">The maker nobody remembers</div><p>Sealed in the dark by the two worlds he made. His last strength fell as thunder into a dying slave: your Eyes are what is left of him.</p><p>His gift has one purpose: bring the earth into balance, unite it, and make Heaven and the Abyss kneel.</p><div class="traits"><span>Sealed</span><span>In you</span></div></div>
+   <div class="gf god rv"><div class="medal" style="--a:#d23a6a;--b:#5a1430"><span style="color:#ff8fae">☾</span></div><div class="gt">Numen Abyssi</div><h3>Zerathine</h3><div class="gs">Empress of the Underworld</div><p>Her Gates count down and burst. Bargains and schemes are her Court's custom; legions, succubi and warlords serve her, each with aims of their own.</p><div class="traits"><span>Scheming</span><span>Patient</span><span>The Abyss</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="road">
+ <div class="wrap">
+  <div class="sec-head center rv"><div class="kick">Via</div><h2><span class="fk">F</span>our arcs, no forced road</h2><p class="lead" style="margin-top:10px">Events are offers, not rails. The arcs are built in play from what you do, and a great arc ends only when its goal is won.</p></div>
+  <div class="road"><div class="pf arc rv"><div class="an">I</div><h3>Survive</h3><p>Break the collar: earn it, buy it, or run. Then a license, coin, a base, allies.</p><div class="sa">up to 6 small arcs</div></div><div class="pf arc rv"><div class="an">II</div><h3>Grow</h3><p>Adventure for skills, bonds, coin and a name. Then your own guild, from rags.</p><div class="sa">up to 10 small arcs</div></div><div class="pf arc rv"><div class="an">III</div><h3>Rise</h3><p>Gates worsen. Rally the nine realms into one alliance, each ruler at a price.</p><div class="sa">up to 9 small arcs</div></div><div class="pf arc rv"><div class="an">IV</div><h3>Conquer</h3><p>Take the war to the Abyss and to Heaven, with those you won. Then peace, if you make it.</p><div class="sa">up to 4 small arcs</div></div></div>
+ </div>
+</section>
+
+<section class="night" id="adults">
+ <div class="wrap">
+  <div class="sec-head center rv"><div class="kick"><b>✠</b> Arcana · 18+ <b>✠</b></div><h2><span class="fk">R</span>omance &amp; intimacy</h2><p class="lead" style="margin-top:10px">Love, desire and loyalty grow from what happens in play. In the R18 versions, when a bond runs deep, the story follows it all the way.</p></div>
+  <div class="romance">
+   <div class="gf rv"><h3>Never on a schedule</h3><p>Intimacy comes as it would in life, when a bond is ready, and never because a counter filled up.</p></div>
+   <div class="gf rv"><h3>Her voice</h3><p>The scene is hers: her breath, her words, her feelings, true to who she is.</p></div>
+   <div class="gf rv"><h3>Part of the story</h3><p>It is part of the story, never the point of it. Every woman is grown, and the 13+ versions keep romance sweet.</p></div>
+  </div>
+  <div class="gf seal rv" id="lock">
    <div class="wax" aria-hidden="true"><svg style="color:#f2d9c4"><use href="#eye"/></svg></div>
    <h3>A sealed plate</h3>
    <p style="margin:10px auto 0;max-width:420px">Pictures from the R18 version. They show sexual content, so they stay closed until you confirm your age.</p>
-   <button class="btn rust solid" id="unlock" type="button" style="margin-top:16px">I am 18 or older · open</button>
+   <button class="btn rose solid" id="unlock" type="button" style="margin-top:16px">I am 18 or older · open</button>
   </div>
   <div class="r18" id="r18" hidden></div>
  </div>
@@ -378,45 +802,106 @@ dialog::backdrop{background:rgba(16,19,31,.82)}
 
 <section id="play">
  <div class="wrap">
-  <div class="sec-head center rv"><div class="kick">Porta</div><h2>Open your Eyes</h2><p class="lead" style="margin-top:10px">You died a slave. The god nobody remembers spent his last strength on you. Spend it well.</p></div>
-  <div class="plays rv"><div class="pcard"><h3>OoC</h3><div class="pd">Play on ooc.ai</div><div class="pbs"><a class="btn rust solid" href="https://ooc.ai/story/6add0472ffaba28541c2c8c8" target="_blank" rel="noopener">18+ · R18 version</a><a class="btn" href="https://ooc.ai/story/6b20cb48e3ca9572bd7d2f74" target="_blank" rel="noopener">13+ · R13 version</a></div></div><div class="pcard"><h3>Unplot</h3><div class="pd">Play on unplot.ai</div><div class="pbs"><a class="btn rust solid" href="https://unplot.ai/en/contents/56661949-f396-4c87-8f7b-da5fd551827b" target="_blank" rel="noopener">18+ · R18 version</a><a class="btn" href="https://unplot.ai/en/contents/3c4b3a40-9d4a-4db7-94d4-b88a862d7f23" target="_blank" rel="noopener">13+ · R13 version</a></div></div></div>
+  <div class="sec-head center rv"><div class="kick">Porta</div><h2><span class="fk">O</span>pen your Eyes</h2><p class="lead" style="margin-top:10px">You died a slave. The god nobody remembers spent his last strength on you. The rest of Solmara you will read for yourself. Spend it well.</p></div>
+  <div class="plays rv"><div class="pf pcard"><h3>OoC</h3><div class="pd">Play on ooc.ai</div><div class="pbs"><a class="btn rust solid" href="https://ooc.ai/story/6add0472ffaba28541c2c8c8" target="_blank" rel="noopener">18+ · R18 version</a><a class="btn" href="https://ooc.ai/story/6b20cb48e3ca9572bd7d2f74" target="_blank" rel="noopener">13+ · R13 version</a></div></div><div class="pf pcard"><h3>Unplot</h3><div class="pd">Play on unplot.ai</div><div class="pbs"><a class="btn rust solid" href="https://unplot.ai/en/contents/56661949-f396-4c87-8f7b-da5fd551827b" target="_blank" rel="noopener">18+ · R18 version</a><a class="btn" href="https://unplot.ai/en/contents/3c4b3a40-9d4a-4db7-94d4-b88a862d7f23" target="_blank" rel="noopener">13+ · R13 version</a></div></div></div>
+  <div class="endbar"><button type="button" id="replay">Replay intro</button><a href="#cast">Back to cast</a><a href="#top">Back to top</a></div>
  </div>
 </section>
 
 <footer>R18 versions are for adults only · the 13+ versions keep romance sweet<div class="by">Omniscience · by Leikfaz</div></footer>
 
-<dialog id="dlg" aria-label="Character"><div class="read"><div id="dlgBody"></div></div><button class="x" type="button" aria-label="Close">×</button></dialog>
+<dialog id="dlg" aria-label="Status window"><div class="read"><div id="dlgBody"></div></div><button class="x" type="button" aria-label="Close">×</button></dialog>
 
 <script>
 {
-const D={"W":[{"id":"ilse","n":"Ilse","rk":"B","role":"A talent scout at Sunspire","myst":false,"intro":"A talent scout who watches Sunspire's slave yard the way a hawk watches a field. Cold, exact, raised to be useful rather than happy. She notices the slave who should be dead long before anyone else does.","meet":"Sunspire, Valdria · Arc 1","bless":"Umbra Lotus · dark","weapon":"Twin short swords","temper":"Cold, watchful, few words","line":"Cold, precise, never seen coming."},{"id":"aveline","n":"Aveline","rk":"S","role":"Saintess of the Dawn Theocracy","myst":false,"intro":"Saintess of the Dawn Theocracy, the Church's brightest face. Gentle and formal, with a halo and a golden braid, she quietly heals the people the Church turns away.","meet":"Aurelis, Dawn Theocracy · heard of in Arc 1, her story in Arc 2","bless":"Holy · light · Divine","weapon":"Holy staff","temper":"Gentle, formal","line":"Gentle and formal; she heals the ones the Church turns away."},{"id":"cassia","n":"Cassia","rk":"S","role":"General of Drakemoor's knights","myst":false,"intro":"General of Drakemoor's knights. Stern, dry and very hard to impress, she keeps an army together on oaths in a realm where coin keeps testing them.","meet":"Drakenhall, Drakemoor · Arc 2","bless":"Iron Vanguard · earth · Aura","weapon":"Sword and shield","temper":"Stern, dry","line":"Stern, dry, building an army no coin can buy."},{"id":"liora","n":"Liora","rk":"S","role":"Sunspire's youngest archivist","myst":false,"intro":"Sunspire's youngest archivist, with mint hair and mismatched eyes. Dreamy and soft-spoken, until she says the one sharp true thing nobody else dared to.","meet":"Sunspire archives, Valdria · Arc 1","bless":"Spirit Pact · wood · Magic","weapon":"Laurel wreath","temper":"Dreamy, then a sharp truth","line":"Dreamy, drifting, then suddenly sharper than anyone in the room."},{"id":"kessa","n":"Kessa","rk":"S","role":"Famed solo raider of the Red Steppe","myst":false,"intro":"The famed solo raider of the Red Steppe. Loud, profane and fearless, she clears Gates alone because every party slowed her down.","meet":"Khar Tumen, Red Steppe · Arc 2","bless":"Beast Heart · fire · Aura","weapon":"Great saber","temper":"Loud, swears","line":"Loud, swears, wants the Gate no party dares."},{"id":"odalys","n":"Odalys","rk":"S","role":"One of the realm's richest merchants","myst":false,"intro":"One of the realm's richest merchants, in Valdris. Shrewd and playful, she thinks big, talks in prices and wagers, and quietly gives to the poor when no one is counting.","meet":"Valdris, Valdria · Arc 1","bless":"Ledger · metal · Magic","weapon":"Pen and ledger","temper":"Shrewd, playful, thinks big; talks in prices and wagers","line":"Talks in prices and wagers; small sums bore her."},{"id":"maren","n":"Maren","rk":"S","role":"Coinhaven's master smith to the great guilds","myst":false,"intro":"Coinhaven's master smith to the great guilds. Tall, blunt and better with metal than people, she hums at the anvil and forges for no one she scorns.","meet":"Coinhaven, Ashveil · Arc 1","bless":"Forge Soul · metal · Aura","weapon":"Hammer","temper":"Blunt, better with metal than people; hums at the anvil","line":"Blunt, better with metal than with people."},{"id":"nyx","n":"Nyx","rk":"S","role":"Saintess of the Obsidian Choir","myst":false,"intro":"Saintess of the Obsidian Choir, the Underworld's church above ground, in Morvane. Proud, with velvet mockery and a lullaby always on her lips. She never believed, and has nowhere else to go.","meet":"Hexmire, Morvane · heard of in Arc 1, her story in Arc 2","bless":"Eclipse · dark · Demonic","weapon":"Scythe","temper":"Proud, velvet mockery; hums a lullaby","line":"Proud, mocking; her songs call on the dark."},{"id":"eirlys","n":"Eirlys","rk":"SSS","role":"Empress of Vaelheim","myst":false,"intro":"Empress of Vaelheim, the frozen kingdom of mages, and the only one of the ten born SSS. Regal and sparing with words, she has never met anyone she considered an equal.","meet":"Frosthold, Vaelheim · Arc 2","bless":"Stillfrost · water · Magic","weapon":"Orb","temper":"Regal, few words","line":"Regal and sparing with words, still waiting for an equal."},{"id":"tamsin","n":"Tamsin","rk":"S","role":"Beast tamer, a wanderer of Wolfsreach forest","myst":false,"intro":"A beast tamer who wanders Wolfsreach forest and comes out only to trade. Tall, wry and quiet, she greets the animals before she greets you.","meet":"Wolfsreach forest · Arc 2","bless":"Wild Covenant · earth · Magic","weapon":"Bow and hunting knife","temper":"Wry; greets beasts first","line":"Wry and quiet; she greets the beasts before you."},{"id":"lilia","n":"Lilia","rk":"EX","role":"Succubus queen","myst":true,"legend":"Queen of the succubi, alive since the God of Creation's age. Irresistible and provocative, she plays with desire the way others play with coin.","look":"Crimson ponytail, amber eyes, slim; irresistible and provocative","trail":"Coinhaven"},{"id":"delphine","n":"Delphine","rk":"EX","role":"The secluded Grand Sage","myst":true,"legend":"The Grand Sage who left the world. Calm, ancient and unreadable; she has read every book and trusts none of their authors.","look":"Silver hair, willowy; calm and unreadable","trail":"Frosthold"},{"id":"yrsa","n":"Yrsa","rk":"EX","role":"The oldest witch","myst":true,"legend":"The oldest witch. Sharp-tongued and patient as a grave, she keeps a raven and older grudges.","look":"Raven hair, lithe; a witch's hat and a raven","trail":"Hexmire"},{"id":"faelyn","n":"Faelyn","rk":"EX","role":"Elf guardian of the World Tree's seed","myst":true,"legend":"Elf guardian of the World Tree's seed. Gentle with every growing thing, merciless to anyone who comes for the seed.","look":"Pale gold hair, slender, antlered crown; an elf","trail":"Thornhollow"},{"id":"astraea","n":"Astraea","rk":"EX","role":"Forgotten Saintess of the God of Creation's legion","myst":true,"legend":"Forgotten Saintess of the God of Creation's legion. She still keeps a faith the rest of the world has lost.","look":"Lavender hair, tall; the armour of a forgotten legion","trail":"Aurelis"}],"EXN":{"calm":"Calm","happy":"Happy","angry":"Angry","sad":"Sad","shy":"Shy","surprised":"Surprised","curious":"Curious","excited":"Excited","affectionate":"Affectionate","worried":"Worried","suspicious":"Suspicious","dead_inside":"Dead inside"},"EXK":["calm","happy","angry","sad","shy","surprised","curious","excited","affectionate","worried","suspicious","dead_inside"],"R18":[["ilse","Ilse","6b30617d3ff669b718510bf3"],["aveline","Aveline","6b3061978468cdbcb070c358"],["cassia","Cassia","6b2c67fd501a2fe4760ae2a8"],["liora","Liora","6b30617d3ff669b718510bf6"],["kessa","Kessa","6b3061978468cdbcb070c355"],["odalys","Odalys","6b30617d3ff669b718510bf4"],["maren","Maren","6b3069cb1ca8cd57425436d5"],["nyx","Nyx","6b3061b20f07f0fd17b8f678"],["eirlys","Eirlys","6b3061978468cdbcb070c359"],["tamsin","Tamsin","6b3061978468cdbcb070c356"],["lilia","Lilia","6b3063998468cdbcb072990a"],["delphine","Delphine","6b3061f62cd166fb2b362fe5"],["yrsa","Yrsa","6b3062283a840d42917c297d"],["faelyn","Faelyn","6b306321280b55fb9558a044"],["astraea","Astraea","6b3063592cd166fb2b3784b8"]]};
-const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const D={"W":[{"id":"ilse","n":"Ilse","rk":"B","role":"A talent scout at Sunspire","myst":false,"realm":"Met in Valdria","f":{"Blessing":"Umbra Lotus · dark","Weapon":"Twin short swords","Look":"Long jet-black hair, blue-grey eyes","Temper":"Cold, watchful, few words","Wants":"A master worth her"},"kit":["Black Lotus","Petal Step · Ninth Petal · Shadowpin · Sleeping Lotus · Night Bloom","Still Pulse · Deathsight · Forgotten Face"],"intro":"A talent scout who watches Sunspire's slave yard the way a hawk watches a field. Cold, exact, raised to be useful rather than happy. She notices the slave who should be dead long before anyone else does.","meet":"Sunspire, Valdria · Arc 1","day1":"Stranger. She is watching the strong; you are one of them now.","moves":"Skill shown without boasting. Plain truth. A man worth following, not a master who owns her.","sets":"Being used as a tool. Lies about what she is for. Wasted motion.","place":"The guild's eyes","line":"Cold, precise, never seen coming."},{"id":"aveline","n":"Aveline","rk":"S","role":"Saintess of the Dawn Theocracy","myst":false,"realm":"Aurelis, Dawn Theocracy","f":{"Blessing":"Holy · light · Divine","Weapon":"Holy staff","Look":"One long golden braid, gold eyes, a halo","Temper":"Gentle, formal","Wants":"To heal whom the Church shuns"},"kit":["Dawn Verdict","Absolution · Falling Halo · Stigmata · Penance · Sanctuary","Halo Ward · Miracle · Untainted"],"intro":"Saintess of the Dawn Theocracy, the Church's brightest face. Gentle and formal, with a halo and a golden braid, she quietly heals the people the Church turns away.","meet":"Aurelis, Dawn Theocracy · heard of in Arc 1, her story in Arc 2","day1":"Stranger. To you she is a rumour of light far to the south-east.","moves":"Mercy to the shunned. Honest doubt. Someone who sees the person under the title.","sets":"Cruelty in the name of faith. Pyres. Being worshipped instead of heard.","place":"The guild's way into Heaven","line":"Gentle and formal; she heals the ones the Church turns away."},{"id":"cassia","n":"Cassia","rk":"S","role":"General of Drakemoor's knights","myst":false,"realm":"Drakenhall, Drakemoor","f":{"Blessing":"Iron Vanguard · earth · Aura","Weapon":"Sword and shield","Look":"Chestnut braids, brown eyes","Temper":"Stern, dry","Wants":"An army no coin can buy"},"kit":["Iron Phalanx","Last Wall · Iron Duel · Shared Wound · War Oath · Aegis Crash","Unbroken · Warlord · Bedrock"],"intro":"General of Drakemoor's knights. Stern, dry and very hard to impress, she keeps an army together on oaths in a realm where coin keeps testing them.","meet":"Drakenhall, Drakemoor · Arc 2","day1":"Stranger. A general does not look at slaves.","moves":"An oath kept at cost. Courage on a held line. Dry humour under fire.","sets":"Bribes. Cowardice. Anyone who buys what should be sworn.","place":"The guild's army","line":"Stern, dry, building an army no coin can buy."},{"id":"liora","n":"Liora","rk":"S","role":"Sunspire's youngest archivist","myst":false,"realm":"Sunspire, Valdria","f":{"Blessing":"Spirit Pact · wood · Magic","Weapon":"Laurel wreath","Look":"Mint hair, one eye green, one blue-grey","Temper":"Dreamy, then a sharp truth","Wants":"Spirits held as people"},"kit":["Elder Grove","Spirit Parade · Foxfire · Amber Tomb · Laurel Oath · False Spring","Twin Sight · Old Tongue · Greenway"],"intro":"Sunspire's youngest archivist, with mint hair and mismatched eyes. Dreamy and soft-spoken, until she says the one sharp true thing nobody else dared to.","meet":"Sunspire archives, Valdria · Arc 1","day1":"Stranger. She files records of slaves like you; she has not read yours yet.","moves":"Treating spirits as people. Old tongues. Curiosity that matches hers.","sets":"Binding spirits like tools. Burning books. Being talked over.","place":"The guild's bond with the Mythical Spirits","line":"Dreamy, drifting, then suddenly sharper than anyone in the room."},{"id":"kessa","n":"Kessa","rk":"S","role":"Famed solo raider of the Red Steppe","myst":false,"realm":"Khar Tumen, Red Steppe","f":{"Blessing":"Beast Heart · fire · Aura","Weapon":"Great saber","Look":"Short red hair, amber eyes","Temper":"Loud, swears","Wants":"The Gate no party dares"},"kit":["Beast Unchained","Skyrender · Backdraft · Comet Dash · Bloodfang · Cauterize","Blood Heat · Rekindle · Lone Hunter"],"intro":"The famed solo raider of the Red Steppe. Loud, profane and fearless, she clears Gates alone because every party slowed her down.","meet":"Khar Tumen, Red Steppe · Arc 2","day1":"Stranger. She has never heard of you, and would laugh if she had.","moves":"Nerve. A fair fight. Not flinching when she swings.","sets":"Guild leashes. Pity. Anyone who calls her reckless to her face and means it.","place":"The guild's blade","line":"Loud, swears, wants the Gate no party dares."},{"id":"odalys","n":"Odalys","rk":"S","role":"One of the realm's richest merchants","myst":false,"realm":"Valdris, Valdria","f":{"Blessing":"Ledger · metal · Magic","Weapon":"Pen and ledger","Look":"Wavy pink hair over one shoulder, amber eyes","Temper":"Shrewd, playful, thinks big; talks in prices and wagers","Wants":"The old houses' grip on loot broken"},"kit":["Final Audit","Red Ink · Binding Clause · Vault Door · Compound Interest · Hostile Takeover","True Worth · Fine Print · Bottom Line"],"intro":"One of the realm's richest merchants, in Valdris. Shrewd and playful, she thinks big, talks in prices and wagers, and quietly gives to the poor when no one is counting.","meet":"Valdris, Valdria · Arc 1","day1":"Stranger. To her you are a price tag on a collar.","moves":"Big ideas. A clever wager. Someone who can keep up with her mind.","sets":"Small sums. The old houses' grip on loot. Being bored.","place":"The guild's purse","line":"Talks in prices and wagers; small sums bore her."},{"id":"maren","n":"Maren","rk":"S","role":"Coinhaven's master smith to the great guilds","myst":false,"realm":"Coinhaven, Ashveil","f":{"Blessing":"Forge Soul · metal · Aura","Weapon":"Hammer","Look":"Tall; silver-white high ponytail, ember-red eyes","Temper":"Blunt, better with metal than people; hums at the anvil","Wants":"One flawless blade"},"kit":["Soulforge","Anvilfall · Flawbreaker · Cold Weld · Living Steel · Reforge","Metal Song · Flawsight · Masterwork"],"intro":"Coinhaven's master smith to the great guilds. Tall, blunt and better with metal than people, she hums at the anvil and forges for no one she scorns.","meet":"Coinhaven, Ashveil · Arc 1","day1":"Stranger. She has no time for anyone who can't pay or can't work.","moves":"Respect for the craft. Plain words. Ore from a Gate no one else dared.","sets":"Boasters. Bad steel called good. Her late father's name in the wrong mouth.","place":"The guild's forge","line":"Blunt, better with metal than with people."},{"id":"nyx","n":"Nyx","rk":"S","role":"Saintess of the Obsidian Choir","myst":false,"realm":"Hexmire, Morvane","f":{"Blessing":"Eclipse · dark · Demonic","Weapon":"Scythe","Look":"Black hair streaked violet, violet eyes","Temper":"Proud, velvet mockery; hums a lullaby","Wants":"The Choir's leash off"},"kit":["Total Eclipse","Moonreap · Gate Hymn · Black Sun · Stolen Voice · Dirge","Lullaby · Void Gaze · Black Halo"],"intro":"Saintess of the Obsidian Choir, the Underworld's church above ground, in Morvane. Proud, with velvet mockery and a lullaby always on her lips. She never believed, and has nowhere else to go.","meet":"Hexmire, Morvane · heard of in Arc 1, her story in Arc 2","day1":"Stranger. Her name is something people lower their voices to say.","moves":"Someone who neither fears her nor worships her. A door out she chooses herself.","sets":"The Choir's leash. Pity. Being told what she is.","place":"The guild's way into the Abyss","line":"Proud, mocking; her songs call on the dark."},{"id":"eirlys","n":"Eirlys","rk":"SSS","role":"Empress of Vaelheim","myst":false,"realm":"Frosthold, Vaelheim","f":{"Blessing":"Stillfrost · water · Magic","Weapon":"Orb","Look":"Snow-white hair, ice-blue eyes","Temper":"Regal, few words","Wants":"An equal"},"kit":["Absolute Zero","Winter Edict · Stilled Spell · Mirror Prison · Snow Grave · Ice Waltz","Frostborn · Snowsight · Winter Crown"],"intro":"Empress of Vaelheim, the frozen kingdom of mages, and the only one of the ten born SSS. Regal and sparing with words, she has never met anyone she considered an equal.","meet":"Frosthold, Vaelheim · Arc 2","day1":"Stranger. An empress does not know your name, and sees no reason to.","moves":"An equal. Few words that matter. Strength that does not need to announce itself.","sets":"Flattery. Weakness dressed up as strength. Being bowed to by the wrong people.","place":"The realms' alliance","line":"Regal and sparing with words, still waiting for an equal."},{"id":"tamsin","n":"Tamsin","rk":"S","role":"Beast tamer, a wanderer of Wolfsreach forest","myst":false,"realm":"Thornhollow, Wolfsreach","f":{"Blessing":"Wild Covenant · earth · Magic","Weapon":"Bow and hunting knife","Look":"Tall, toned; short wavy deep blue hair, green eyes","Temper":"Wry; greets beasts first","Wants":"To find the Mythical Beasts before the hunters do"},"kit":["Wild Hunt","Alpha Call · Heartseeker · Pack Volley · Skinshift · Earthgrip","Beast Tongue · Packmind · Wolfstride"],"intro":"A beast tamer who wanders Wolfsreach forest and comes out only to trade. Tall, wry and quiet, she greets the animals before she greets you.","meet":"Wolfsreach forest · Arc 2","day1":"Stranger. Her wolves have smelled you before she has seen you.","moves":"Respect for beasts. Quiet. Keeping your word to an animal.","sets":"Hunters. Cages. Anyone who sees a Mythical Beast and thinks of its price.","place":"The guild's bond with the Mythical Beasts","line":"Wry and quiet; she greets the beasts before you."},{"id":"lilia","n":"Lilia","rk":"EX","role":"Succubus queen","myst":true,"f":{"Look":"Crimson ponytail, amber eyes, slim; irresistible and provocative","Meet":"Only by rare chance, in Arc 4","Known":"From records and legend","Rumoured in":"Coinhaven, where a rare trail may begin"},"legend":"Queen of the succubi, alive since the God of Creation's age. Irresistible and provocative, she plays with desire the way others play with coin."},{"id":"delphine","n":"Delphine","rk":"EX","role":"The secluded Grand Sage","myst":true,"f":{"Look":"Silver hair, willowy; calm and unreadable","Meet":"Only by rare chance, in Arc 4","Known":"From records and legend","Rumoured in":"Frosthold, where a rare trail may begin"},"legend":"The Grand Sage who left the world. Calm, ancient and unreadable; she has read every book and trusts none of their authors."},{"id":"yrsa","n":"Yrsa","rk":"EX","role":"The oldest witch","myst":true,"f":{"Look":"Raven hair, lithe; a witch's hat and a raven","Meet":"Only by rare chance, in Arc 4","Known":"From records and legend","Rumoured in":"Hexmire, where a rare trail may begin"},"legend":"The oldest witch. Sharp-tongued and patient as a grave, she keeps a raven and older grudges."},{"id":"faelyn","n":"Faelyn","rk":"EX","role":"Elf guardian of the World Tree's seed","myst":true,"f":{"Look":"Pale gold hair, slender, antlered crown; an elf","Meet":"Only by rare chance, in Arc 4","Known":"From records and legend","Rumoured in":"Thornhollow, where a rare trail may begin"},"legend":"Elf guardian of the World Tree's seed. Gentle with every growing thing, merciless to anyone who comes for the seed."},{"id":"astraea","n":"Astraea","rk":"EX","role":"Forgotten Saintess of the God of Creation's legion","myst":true,"f":{"Look":"Lavender hair, tall; the armour of a forgotten legion","Meet":"Only by rare chance, in Arc 4","Known":"From records and legend","Rumoured in":"Aurelis, where a rare trail may begin"},"legend":"Forgotten Saintess of the God of Creation's legion. She still keeps a faith the rest of the world has lost."}],"EXN":{"calm":"Calm","happy":"Happy","angry":"Angry","sad":"Sad","shy":"Shy","surprised":"Surprised","curious":"Curious","excited":"Excited","affectionate":"Affectionate","worried":"Worried","suspicious":"Suspicious","dead_inside":"Dead inside"},"EXK":["calm","happy","angry","sad","shy","surprised","curious","excited","affectionate","worried","suspicious","dead_inside"],"R18":[["ilse","Ilse","6b30617d3ff669b718510bf3"],["aveline","Aveline","6b3061978468cdbcb070c358"],["cassia","Cassia","6b2c67fd501a2fe4760ae2a8"],["liora","Liora","6b30617d3ff669b718510bf6"],["kessa","Kessa","6b3061978468cdbcb070c355"],["odalys","Odalys","6b30617d3ff669b718510bf4"],["maren","Maren","6b3069cb1ca8cd57425436d5"],["nyx","Nyx","6b3061b20f07f0fd17b8f678"],["eirlys","Eirlys","6b3061978468cdbcb070c359"],["tamsin","Tamsin","6b3061978468cdbcb070c356"],["lilia","Lilia","6b3063998468cdbcb072990a"],["delphine","Delphine","6b3061f62cd166fb2b362fe5"],["yrsa","Yrsa","6b3062283a840d42917c297d"],["faelyn","Faelyn","6b306321280b55fb9558a044"],["astraea","Astraea","6b3063592cd166fb2b3784b8"]],"K":[{"r":"F","s":"0–19","t":"The bottom of the ladder","e":"Names, ranks, stats, mood, skills","m":"A small deed","w":"You, on Day 1: a slave with Eyes F"},{"r":"E","s":"20–49","t":"First steps","e":"Thoughts","m":"A small deed","w":"The author's hero: STR 32 · INT 34 · AGI 32 · VIT 32"},{"r":"D","s":"50–99","t":"Trained","e":"Feelings, weak spots","m":"A real deed","w":"Trained guards and raiders"},{"r":"C","s":"100–199","t":"Proven","e":"Lies, secrets","m":"A real deed","w":"Veteran raiders and house knights"},{"r":"B","s":"200–399","t":"Dangerous","e":"Past, plans","m":"A risky deed","w":"Ilse"},{"r":"A","s":"400–699","t":"Elite","e":"Relics, Gates","m":"A hard deed","w":"The finest raiders of a realm"},{"r":"S","s":"700–1,099","t":"Legendary","e":"Servants of Heaven and the Abyss","m":"A hard deed","w":"Aveline, Cassia, Liora, Kessa, Odalys, Maren, Nyx, Tamsin","b":"Solmane the lion · Rimewyrm · Khuran the stallion · Fenvarg the white wolf"},{"r":"SS","s":"1,100–1,599","t":"Beyond legend","e":"Servants of Heaven and the Abyss","m":"A hard deed","w":"Few but the Mythical Beasts","b":"Mirelith the hydra · Ashkara the phoenix · Nerith the leviathan"},{"r":"SSS","s":"1,600–1,999","t":"One in an age","e":"Servants of Heaven and the Abyss","m":"A hard deed","w":"Eirlys, Empress of Vaelheim","b":"Vorthrax the drake · Seraphel the gryphon"},{"r":"EX","s":"2,000+","t":"Primordial","e":"The gods themselves","m":"A hard deed","w":"Lilia, Delphine, Yrsa, Faelyn, Astraea · Solenne · Zerathine"}],"F":[{"n":"Sunspire","t":"or","g":"☀","w":"Beside Valdris","p":"The association of the awakened. Blessings are measured here, raiders licensed, and the world's record of events and Gates kept.","who":"Liora · Selka"},{"n":"House Harrow","t":"gules","g":"♜","w":"Valdris","p":"An old house, and your first owners. They bait Gates with slaves.","who":"Gideon Harrow · Brask · Tobin"},{"n":"The Adventurers' Guild","t":"vert","g":"✦","w":"Every realm","p":"Grants guild charters: a fee, a hall, three licensed raiders. After that a guild rises only by deeds.","who":"Your guild, one day"},{"n":"The Iron Tithe","t":"tenne","g":"⚒︎","w":"Rival guild","p":"Races, robs and outbids every guild that rises. Rivals answer every step you take up.","who":"Jorund Pike"},{"n":"The Dawn Church","t":"or","g":"✠","w":"Aurelis, Dawn Theocracy","p":"Canon stands above all law; it crowns, burns and blesses the collar. Its Inquisition hunts heresy, and trial is by pyre.","who":"Aveline · Hierophant Agathe · Inquisitor Valeria"},{"n":"The Obsidian Choir","t":"purpure","g":"☾","w":"Hidden in every realm","p":"The Underworld's church above ground: masked priestesses, bought nobles, Gate wardens. Orphans are raised as choristers.","who":"Nyx"},{"n":"The Obsidian Court","t":"sable","g":"♛","w":"The Abyss","p":"Zerathine's court below: legions, succubi and warlords, each with aims of their own. The throne passes by challenge.","who":"Zerathine · Velkyra"},{"n":"Heaven","t":"argent","g":"✧","w":"Beyond Heaven's Gate","p":"Solenne, Goddess-Queen, rules above and plays with the earth for sport.","who":"Solenne · Auriel"},{"n":"The Order of Saltreach","t":"azure","g":"⚓︎","w":"Saltreach, Pearl Isles","p":"An assassin order hidden in a pirate port. It raises its blades as tools.","who":"Veyr"}],"R":[{"id":"vaelheim","n":"Vaelheim","c":"Frosthold","x":49.4,"y":15.5,"img":"frosthold","p":"Ice peaks and long nights. Crystal towers on a cliff, mage-lamps for sun. Few words, long grudges; quarrels end in a duel of spells.","ru":"Empress Eirlys","b":"Rimewyrm (S)","who":"Eirlys"},{"id":"steppe","n":"Red Steppe","c":"Khar Tumen","x":71.9,"y":24.4,"img":"khartumen","p":"Red grass to the sky. Tents round a horse market, no walls and no collars. A guest is sacred for three days.","ru":"Temura","b":"Khuran, stallion (S)","who":"Kessa"},{"id":"wolfsreach","n":"Wolfsreach","c":"Thornhollow","x":16.3,"y":27.8,"img":"thornhollow","p":"Old forest. Halls in giant trees, rope bridges, hunters' law: take what you eat. A stranger is proven by a hunt.","ru":"Thyra","b":"Fenvarg, white wolf (S)","who":"Tamsin"},{"id":"valdria","n":"Empire of Valdria","c":"Valdris","x":41.9,"y":41.1,"img":"valdris","p":"The heart: golden plains and a vast white-walled capital. Old-house banners, collared porters; rank shows in a cloak's cut. Sunspire stands beside it.","ru":"Aurelia","b":"Solmane, lion (S)","who":"Ilse · Odalys · Liora"},{"id":"drakemoor","n":"Drakemoor","c":"Drakenhall","x":18.8,"y":48.9,"img":"drakenhall","p":"Green hills and keeps. A grey castle-city of tourneys and honor duels, where an oath is law.","ru":"Ysolde","b":"Vorthrax, drake (SSS)","who":"Cassia"},{"id":"morvane","n":"Morvane","c":"Hexmire","x":58.8,"y":57.8,"img":"hexmire","p":"Fog swamp. A stilt town under green witch-lights, charms on every door, every favor priced. Eel stew and bitter tea.","ru":"Vesper","b":"Mirelith, hydra (SS)","who":"Nyx"},{"id":"dawn","n":"Dawn Theocracy","c":"Aurelis","x":81.3,"y":46.7,"img":"aurelis","p":"A golden cathedral city of bells, pilgrims, fast days and pyres. Heresy is only whispered.","ru":"Hierophant Agathe","b":"Seraphel, gryphon (SSS)","who":"Aveline"},{"id":"ashveil","n":"Ashveil","c":"Coinhaven","x":45.6,"y":77.8,"img":"coinhaven","p":"A harbour of marble banks and alchemists' domes, forges ringing all night. A contract for everything. Really, it's a bank.","ru":"Margery","b":"Ashkara, phoenix (SS)","who":"Maren"},{"id":"isles","n":"Pearl Isles","c":"Saltreach","x":84.4,"y":77.8,"img":"saltreach","p":"Whirlpools and a pirate port under captains' law. Rum, pearl divers, and an assassin order hiding in plain sight.","ru":"Nerissa","b":"Nerith, leviathan (SS)","who":"Veyr's order"}]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const bosses=el=>{if(el.querySelector(':scope>.bz'))return;['tl','tr','bl','br'].forEach(k=>{const i=document.createElement('i');i.className='bz '+k;el.appendChild(i)})};
 
-/* gate */
-const gate=$('#gate');
-const enter=()=>{if(gate.classList.contains('open'))return;gate.classList.add('open');document.body.classList.remove('locked');try{sessionStorage.setItem('omniGate','1')}catch(e){}setTimeout(()=>gate.classList.add('gone'),reduce?0:1200)};
-let seen=false;try{seen=sessionStorage.getItem('omniGate')==='1'}catch(e){}
-if(seen){gate.classList.add('open','gone');document.body.classList.remove('locked')}
-$('#openEyes').addEventListener('click',enter);$('#skip').addEventListener('click',enter);
-$('#sigil').addEventListener('click',enter);$('#sigil').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enter()}});
+/* gate, then the Last Will */
+const gate=$('#gate'),letter=$('#letter');
+const store=(k,v)=>{try{v===undefined?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch(e){}};
+const seen=()=>{try{return sessionStorage.getItem('omniGate')==='1'}catch(e){return false}};
+const closeLetter=()=>{if(letter.classList.contains('out'))return;letter.classList.add('out');document.body.classList.remove('locked');store('omniGate','1');setTimeout(()=>letter.classList.add('gone'),reduce?0:900)};
+const enter=skipLetter=>{if(gate.classList.contains('open'))return;gate.classList.add('open');
+ if(skipLetter===true){closeLetter()}else{letter.classList.remove('gone','out');letter.focus()}
+ setTimeout(()=>gate.classList.add('gone'),reduce?0:1200)};
+if(seen()){gate.classList.add('open','gone');letter.classList.add('gone');document.body.classList.remove('locked')}
+$('#openEyes').addEventListener('click',()=>enter());$('#skip').addEventListener('click',()=>enter(true));
+$('#sigil').addEventListener('click',()=>enter());$('#sigil').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enter()}});
+letter.addEventListener('click',closeLetter);letter.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '||e.key==='Escape'){e.preventDefault();closeLetter()}});
+$('#replay').addEventListener('click',()=>{store('omniGate');scrollTo(0,0);document.body.classList.add('locked');letter.classList.add('gone');letter.classList.remove('out');gate.classList.remove('gone');requestAnimationFrame(()=>gate.classList.remove('open'))});
 
-/* dialog */
+/* nav menu */
+const nav=$('#nav'),menu=$('#menu');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+$$('.links a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+
+/* status window */
 const dlg=$('#dlg'),body=$('#dlgBody');
 const show=html=>{body.innerHTML=html;dlg.showModal();dlg.querySelector('.read').scrollTop=0};
 dlg.querySelector('.x').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const faces=w=>D.EXK.map(k=>{const src=k==='calm'&&!w.myst?`img/f_${w.id}.webp`:`img/ex/${w.id}_${k}.webp`;return `<figure><img src="${src}" alt="${esc(w.n)}, ${esc(D.EXN[k])}" loading="lazy"><figcaption>${esc(D.EXN[k])}</figcaption></figure>`}).join('');
+const li=(a,b)=>b?`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`:'';
+const read=id=>{const w=D.W.find(x=>x.id===id);if(!w)return;const f=w.f||{};
+ const pic=w.myst?`<div class="lw"><div class="li"><img src="img/p_${w.id}.webp" alt="${esc(w.n)}, full portrait"></div></div>`:`<div class="arch"><span class="gem"></span><div class="im"><img src="img/p_${w.id}.webp" alt="${esc(w.n)}, full portrait"></div></div>`;
+ let right=`<div class="rmeta"><span>${w.myst?'Legend · primordial':'Key woman'}</span><span class="sh ${w.myst?'':'p'}" style="width:30px;height:36px;font-size:11px">${esc(w.rk)}</span></div><h2>${esc(w.n)}</h2><div class="rsub">${esc(w.role)}</div><p>${esc(w.myst?w.legend:w.intro)}</p>${w.line?`<p class="hand" style="margin:0 0 8px">${esc(w.line)}</p>`:''}`;
+ if(w.myst){right+=`<ul class="facts">${li('Look',f.Look)}${li('Met',f.Meet)}${li('Known',f.Known)}${li('Trail',f['Rumoured in'])}</ul>`}
+ else{right+=`<ul class="facts">${li('Blessing',f.Blessing)}${li('Weapon',f.Weapon)}${li('Look',f.Look)}${li('Temper',f.Temper)}${li('Wants',f.Wants)}${li('Met in',w.meet)}</ul>`;
+  if(w.kit)right+=`<div class="kit"><div class="kt">✠ Skills, as the Eyes read them</div><div><span>Ultimate</span><span>${esc(w.kit[0])}</span></div><div><span>Active</span><span>${esc(w.kit[1])}</span></div><div><span>Passive</span><span>${esc(w.kit[2])}</span></div></div>`}
+ const wy=w.myst?'':`<div class="withyou"><div><b>On Day 1</b>${esc(w.day1)}</div><div><b>What moves her</b>${esc(w.moves)}</div><div><b>What sets her off</b>${esc(w.sets)}</div><div><b>If she joins your guild</b>${esc(w.place)}</div></div>`;
+ show(`<div class="rtop">${pic}<div>${right}</div></div>${wy}<div class="flbl">— Every face she shows —</div><div class="faces">${faces(w)}</div>`)};
 
 /* cast */
-const card=w=>`<button class="cw rv${w.myst?' myst':''}" type="button" data-id="${w.id}" data-g="${w.myst?'myst':'key'}" aria-label="${esc(w.n)}, ${esc(w.role)}"><div class="arch"><span class="gem"></span><div class="im"><img src="img/p_${w.id}.webp" alt="" loading="lazy"></div></div><div class="it">${w.myst?'Legend':'Key woman'}</div><div class="nm">${esc(w.n)}</div><div class="bar"></div><div class="rl">${esc(w.role)}</div><span class="rk">Rank ${esc(w.rk)}</span></button>`;
-$('#castGrid').innerHTML=D.W.map(card).join('');
-document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',String(x===c)));const f=c.dataset.f;document.querySelectorAll('#castGrid .cw').forEach(b=>{b.hidden=!(f==='all'||b.dataset.g===f);if(!b.hidden)b.classList.add('in')})}));
-const faces=w=>D.EXK.map(k=>{const src=k==='calm'&&!w.myst?`img/f_${w.id}.webp`:`img/ex/${w.id}_${k}.webp`;return `<figure><img src="${src}" alt="${esc(w.n)}, ${esc(D.EXN[k])}" loading="lazy"><figcaption>${esc(D.EXN[k])}</figcaption></figure>`}).join('');
-const read=id=>{const w=D.W.find(x=>x.id===id);if(!w)return;
- const facts=w.myst?[['Rank','EX · primordial'],['Look',w.look],['Met','Only by rare chance, in Arc 4'],['Trail',w.trail?`It may begin in ${w.trail}`:'']]:[['Rank',w.rk],['Blessing',w.bless],['Weapon',w.weapon],['Met in',w.meet]];
- show(`<div class="rtop"><div class="arch"><span class="gem" style="${w.myst?'background:var(--rust)':''}"></span><div class="im"><img src="img/p_${w.id}.webp" alt="${esc(w.n)}, full portrait"></div></div><div><div class="rmeta"><span>${w.myst?'Legend':'Key woman'}</span><span>Rank ${esc(w.rk)}</span></div><h2>${esc(w.n)}</h2><div class="rsub">${esc(w.role)}</div><p>${esc(w.myst?w.legend:w.intro)}</p>${w.line?`<p class="hand" style="margin:0 0 8px">${esc(w.line)}</p>`:''}<ul class="facts">${facts.filter(f=>f[1]).map(f=>`<li><b>${esc(f[0])}</b> ${esc(f[1])}</li>`).join('')}</ul></div></div><div class="flbl">— Every face she shows —</div><div class="faces">${faces(w)}</div>`)};
-document.querySelectorAll('#castGrid .cw').forEach(b=>b.addEventListener('click',()=>read(b.dataset.id)));
+const KEY=D.W.filter(w=>!w.myst),MYS=D.W.filter(w=>w.myst);
+const arcOf=w=>/Arc 1$/.test(w.meet)?'1':'2';
+$('#castGrid').innerHTML=KEY.map(w=>`<button class="cw rv" type="button" data-id="${w.id}" data-a="${arcOf(w)}" aria-label="${esc(w.n)}, ${esc(w.role)}"><div class="arch"><span class="gem"></span><div class="im"><img src="img/p_${w.id}.webp" alt="" loading="lazy"></div></div><div class="it">${arcOf(w)==='1'?'Arc 1':'Arc 2'} · ${esc((w.meet||'').split(',')[0])}</div><div class="nm">${esc(w.n)}</div><div class="bar"></div><div class="rl">${esc(w.role)}</div><span class="rk">Rank ${esc(w.rk)}</span></button>`).join('');
+$$('.chip').forEach(c=>c.addEventListener('click',()=>{$$('.chip').forEach(x=>x.setAttribute('aria-pressed',String(x===c)));const f=c.dataset.f;$$('#castGrid .cw').forEach(b=>{b.hidden=!(f==='all'||b.dataset.a===f);if(!b.hidden)b.classList.add('in')})}));
+$('#legGrid').innerHTML=MYS.map(w=>`<button class="lc rv" type="button" data-id="${w.id}" aria-label="${esc(w.n)}, ${esc(w.role)}"><div class="lw"><div class="li"><img src="img/p_${w.id}.webp" alt="" loading="lazy"></div></div><div class="ttl">Rank EX</div><div class="nm">${esc(w.n)}</div><div class="rl">${esc(w.role)}</div><span class="os">Open status</span></button>`).join('');
+$$('#castGrid .cw,#legGrid .lc').forEach(b=>b.addEventListener('click',()=>read(b.dataset.id)));
+
+/* guide booklet */
+let pg=0;const pages=$$('.page'),tabs=$$('.tab'),ROM=['I','II','III','IV','V'];
+const goPage=i=>{pg=Math.max(0,Math.min(pages.length-1,i));pages.forEach((p,k)=>p.hidden=k!==pg);tabs.forEach((t,k)=>{t.setAttribute('aria-selected',String(k===pg));t.tabIndex=k===pg?0:-1});$('#pgno').textContent=ROM[pg]+' / V';$('#prev').disabled=pg===0;$('#next').disabled=pg===pages.length-1};
+tabs.forEach((t,k)=>{t.addEventListener('click',()=>goPage(k));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){goPage(pg+1);tabs[pg].focus()}if(e.key==='ArrowLeft'){goPage(pg-1);tabs[pg].focus()}})});
+$('#prev').addEventListener('click',()=>goPage(pg-1));$('#next').addEventListener('click',()=>goPage(pg+1));goPage(0);
+
+/* relationship chart */
+{const sv=$('#chart'),NS='http://www.w3.org/2000/svg';const C={x:500,y:350};const pos={};
+ KEY.forEach((w,i)=>{const a=(-72+36*i)*Math.PI/180;pos[w.id]=[C.x+290*Math.cos(a),C.y+225*Math.sin(a),36,'key']});
+ MYS.forEach((w,i)=>{const a=(-90+72*i)*Math.PI/180;pos[w.id]=[C.x+430*Math.cos(a),C.y+300*Math.sin(a),30,'myst']});
+ let h='<defs>';for(const [id,[x,y,r]] of Object.entries(pos))h+=`<clipPath id="cp-${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath>`;h+=`<clipPath id="cp-mc"><circle cx="${C.x}" cy="${C.y}" r="50"/></clipPath></defs>`;
+ for(const [id,[x,y,r,g]] of Object.entries(pos))h+=`<line x1="${C.x}" y1="${C.y}" x2="${x}" y2="${y}" stroke="${g==='key'?'#2f5a5e':'#8a4b32'}" stroke-width="1.6" stroke-dasharray="${g==='key'?'7 6':'2 7'}" opacity=".7"/>`;
+ h+=`<circle cx="${C.x}" cy="${C.y}" r="56" fill="#f7f0e0" stroke="#b89e72" stroke-width="2"/><image href="img/f_mc.webp" x="${C.x-50}" y="${C.y-50}" width="100" height="100" clip-path="url(#cp-mc)" preserveAspectRatio="xMidYMid slice"/><text x="${C.x}" y="${C.y+82}" font-size="19" text-anchor="middle" fill="#2f5a5e" letter-spacing="3">YOU</text>`;
+ for(const [id,[x,y,r,g]] of Object.entries(pos)){const w=D.W.find(k=>k.id===id);
+  h+=`<g class="node" tabindex="0" role="button" data-id="${id}" aria-label="${esc(w.n)}"><circle class="ring" cx="${x}" cy="${y}" r="${r+4}" fill="#f7f0e0" stroke="${g==='key'?'#2f5a5e':'#8a4b32'}" stroke-width="2"/><image href="img/f_${id}.webp" x="${x-r}" y="${y-r}" width="${r*2}" height="${r*2}" clip-path="url(#cp-${id})" preserveAspectRatio="xMidYMid slice"/><text x="${x}" y="${y+r+22}" font-size="16" text-anchor="middle" fill="${g==='key'?'#2f5a5e':'#8a4b32'}" letter-spacing="2">${esc(w.n.toUpperCase())}</text></g>`}
+ sv.innerHTML=h;
+ sv.addEventListener('click',e=>{const g=e.target.closest('.node');if(g)read(g.dataset.id)});
+ sv.addEventListener('keydown',e=>{const g=e.target.closest('.node');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();read(g.dataset.id)}});}
+
+/* ranks */
+{const path=$('#path'),rp=$('#rpanel');
+ path.innerHTML=D.K.map((k,i)=>`<button class="step" type="button" data-i="${i}" aria-pressed="false" aria-label="Rank ${k.r}"><span class="sh">${k.r}</span><small>${k.s.split('–')[0].replace('+','')}+</small></button>`).join('');
+ const steps=$$('.step');let cur=6;
+ const set=i=>{cur=(i+D.K.length)%D.K.length;const k=D.K[cur];steps.forEach((s,j)=>s.setAttribute('aria-pressed',String(j===cur)));
+  rp.innerHTML=`<div class="rh"><span class="sh">${k.r}</span><div><h3>Rank ${k.r}</h3><div class="rs">${esc(k.t)}</div></div></div><div class="rgrid"><div><b>Stat range</b><span>${esc(k.s)}</span></div><div><b>Your Eyes read</b><span>${esc(k.e)}</span></div><div><b>To copy a skill of this rank</b><span>${esc(k.m)}</span></div><div><b>Who stands here</b><span>${esc(k.w)}</span></div>${k.b?`<div style="grid-column:1/-1"><b>Mythical Beasts</b><span>${esc(k.b)}</span></div>`:''}</div>`;bosses(rp)};
+ steps.forEach((s,j)=>s.addEventListener('click',()=>set(j)));
+ path.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();set(cur+(e.key==='ArrowRight'?1:-1));steps[cur].focus()}});
+ set(cur);}
+
+/* factions */
+$('#facs').innerHTML=D.F.map(f=>`<div class="pf fac rv"><div class="crest" aria-hidden="true"><i class="${f.t}">${f.g}</i></div><div><h3>${esc(f.n)}</h3><div class="where">${esc(f.w)}</div><p>${esc(f.p)}</p><div class="who">${esc(f.who)}</div></div></div>`).join('');
+
+/* map */
+{const box=$('#mapBox'),rp=$('#realm');
+ box.insertAdjacentHTML('beforeend',D.R.map(r=>`<button class="pin" type="button" data-r="${r.id}" style="left:${r.x}%;top:${r.y}%" aria-label="${esc(r.n)}" aria-pressed="false"></button>`).join(''));
+ const showR=id=>{const r=D.R.find(x=>x.id===id);$$('.pin').forEach(p=>p.setAttribute('aria-pressed',String(p.dataset.r===id)));
+  rp.innerHTML=`<div class="ph" style="background-image:url(img/${r.img}.webp)" role="img" aria-label="${esc(r.c)}"></div><div class="tg">Regnum</div><h3>${esc(r.n)}</h3><div class="cap">Capital: ${esc(r.c)}</div><p>${esc(r.p)}</p><dl><dt>Ruler</dt><dd>${esc(r.ru)}</dd><dt>Mythical Beast</dt><dd>${esc(r.b)}</dd><dt>Who lives here</dt><dd>${esc(r.who)}</dd></dl>`;bosses(rp)};
+ box.addEventListener('click',e=>{const p=e.target.closest('.pin');if(p)showR(p.dataset.r)});
+ showR('valdria');}
 
 /* sealed plate: pictures load only after the reader confirms */
 const OOC='https://image.static.ooc.ai/situations/images/6add0472ffaba28541c2c8c8/';
@@ -428,10 +913,11 @@ $('#unlock').addEventListener('click',()=>{
  $('#lock').hidden=true;g.hidden=false;
 });
 
-/* reveal, nav state, progress */
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
-document.querySelectorAll('.rv').forEach((el,i)=>{if(el.classList.contains('cw'))el.style.transitionDelay=(i%5)*0.07+'s';io?io.observe(el):el.classList.add('in')});
-const links=[...document.querySelectorAll('.links a')],secs=links.map(a=>$(a.getAttribute('href')));
+/* frames, reveal, nav state, progress */
+$$('.pf,.gf').forEach(bosses);
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1}):null;
+$$('.rv').forEach((el,i)=>{if(el.matches('.cw,.lc,.fac,.tri,.slot,.arc,.pw,.god'))el.style.transitionDelay=(i%5)*0.07+'s';io?io.observe(el):el.classList.add('in')});
+const links=$$('.links a'),secs=links.map(a=>$(a.getAttribute('href')));
 const prog=$('#prog');
 const onScroll=()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';let on=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<140)on=i});links.forEach((a,i)=>a.classList.toggle('on',i===on))};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
