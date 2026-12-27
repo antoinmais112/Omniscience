@@ -8,7 +8,7 @@
 <meta property="og:title" content="Omniscience · Eyes of the Fallen God">
 <meta property="og:description" content="Seen. Taken. Kept. Every secret, every skill.">
 <meta property="og:image" content="img/p_mc.webp">
-<meta name="theme-color" content="#efe5cf">
+<meta name="theme-color" content="#090c18">
 <meta name="color-scheme" content="only light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -481,6 +481,91 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  .outc span{font-size:9.5px;letter-spacing:0}
  .trust span{font-size:9px;letter-spacing:0}
 }
+
+/* ===== v8: the frame in the Unplot UI tone, every section a ledger leaf ===== */
+body{background-color:var(--nv);background-image:radial-gradient(ellipse at 50% 0,rgba(59,65,120,.5),transparent 55%),linear-gradient(45deg,rgba(106,112,184,.05) 25%,transparent 25% 75%,rgba(106,112,184,.05) 75%),linear-gradient(-45deg,rgba(106,112,184,.05) 25%,transparent 25% 75%,rgba(106,112,184,.05) 75%);background-size:auto,34px 34px,34px 34px;background-attachment:fixed,scroll,scroll;color:var(--nink);counter-reset:folio}
+/* nav */
+nav{background:rgba(9,12,24,.9);border-bottom:1px solid var(--nline)}
+.logo{color:var(--ngold2)}
+.links a{color:var(--nmute)}
+.links a:hover,.links a.on{color:var(--ngold2)}
+.links a.on::after{background:var(--rose)}
+.prog{background:var(--rose)}
+.menu{border-color:var(--ngold);color:var(--ngold2)}
+/* gate */
+#gate{background-color:var(--nv);background-image:radial-gradient(ellipse at 50% 45%,rgba(59,65,120,.65),transparent 62%)}
+#gate .frame-l{border-color:rgba(201,168,92,.55)}
+#gate .frame-l::after{border-color:rgba(106,112,184,.35)}
+.g-top{color:var(--nmute)}
+.g-title{color:var(--ngold2)}
+.g-sub{color:var(--rose)}
+.g-hint,.skip{color:var(--nmute)}
+.sigil:focus-visible{outline-color:var(--ngold)}
+#openEyes{background:var(--rose);color:#fff}
+/* hero on the night */
+.hero{border-bottom:0;padding:76px 0 96px}
+.hero::before{opacity:.10;filter:saturate(.5)}
+.hero .rose-win{right:-120px;top:-40px;opacity:.18}
+.hero h1{color:var(--ngold2)}
+.hero .kick{color:var(--rose)}.hero .kick::before{background:var(--rose)}
+.hero .sub{color:var(--rose)}
+.hero .tag{color:#efe9f5}
+.hero .lede{color:var(--nmute)}
+.hero .btn{border-color:var(--ngold);color:var(--ngold2)}
+.hero .btn:hover,.hero .btn:focus-visible{background:var(--ngold);color:var(--nv)}
+.hero .btn.solid{background:var(--rose);color:#fff}
+.hero .arch{background:#141a33;border-color:var(--ngold)}
+.hero .arch::before{border-color:rgba(201,168,92,.35)}
+.hero .gem{background:var(--rose);border-color:#141a33;box-shadow:0 0 0 1px var(--ngold)}
+/* the ledger leaf */
+section.leaf{counter-increment:folio;width:min(1180px,calc(100% - 48px));margin:0 auto 46px;padding:84px 0 76px;color:var(--ink);
+ background:
+  linear-gradient(225deg,#4a1f33 0 50%,transparent 50%) right top/44px 44px no-repeat,
+  linear-gradient(315deg,#4a1f33 0 50%,transparent 50%) right bottom/44px 44px no-repeat,
+  radial-gradient(circle,rgba(58,46,34,.38) 0 2.2px,transparent 2.8px) 22px 0/10px 38px repeat-y,
+  linear-gradient(90deg,transparent 0 62px,rgba(180,80,70,.55) 62px 63px,transparent 63px 66px,rgba(180,80,70,.55) 66px 67px,transparent 67px),
+  repeating-linear-gradient(180deg,transparent 0 33px,rgba(47,90,94,.11) 33px 34px),
+  linear-gradient(90deg,rgba(58,46,34,.10),transparent 9%,transparent 94%,rgba(58,46,34,.07)),
+  #f1e7d0;
+ box-shadow:0 24px 60px rgba(0,0,0,.55),inset 0 0 60px rgba(120,90,50,.16);border:1px solid #cdb88f}
+section.leaf::before{content:"Folio " counter(folio,upper-roman) "   \2720   The Ledger of Solmara";white-space:pre;position:absolute;top:26px;left:92px;right:64px;padding-bottom:8px;border-bottom:3px double rgba(138,75,50,.45);font-family:var(--cap);font-size:11px;letter-spacing:.3em;color:var(--rust);text-transform:uppercase}
+section.leaf::after{content:"\2014   " counter(folio,lower-roman) "   \2014";white-space:pre;position:absolute;bottom:22px;left:0;right:0;text-align:center;font-family:var(--cap);font-size:12px;letter-spacing:.2em;color:var(--muted)}
+.leaf .wrap{max-width:none;padding:0 64px 0 104px}
+.leaf .flow span{background:var(--nv2)}
+.gf{color:var(--nink)}
+.gf h3{color:#eee9f3}
+.gf .note{color:var(--nmute)}
+.dp p{color:var(--ink)}
+.dp b{color:var(--teal);font-weight:500}
+.veil{color:var(--muted)}
+.leaf .note{color:var(--muted)}
+.lc .ttl{color:var(--rose)}
+.lc .nm{color:var(--teal)}
+.lc .rl{color:var(--muted)}
+.lc .os{color:var(--rust);border-color:rgba(138,75,50,.5)}
+.lc:hover .lw,.lc:focus-visible .lw{filter:drop-shadow(0 8px 16px rgba(74,31,51,.45))}
+.step small{color:var(--muted)}
+.rhint{color:var(--muted)}
+.btn.rose.solid{background:var(--rose);color:#fff;border-color:var(--rose)}
+.r18 .cw .nm{color:var(--teal)}
+.pages{background-color:#fbf6ea}
+/* letter and status window as ledger paper */
+.will,.read{background-image:linear-gradient(90deg,transparent 0 34px,rgba(180,80,70,.5) 34px 35px,transparent 35px),repeating-linear-gradient(180deg,transparent 0 31px,rgba(47,90,94,.11) 31px 32px);background-size:auto}
+.read{background-color:#f1e7d0}
+footer{color:var(--nmute);border-top:1px solid var(--nline)}
+footer .by{color:var(--ngold2)}
+@media (max-width:1060px){nav.open .links{background:var(--nv2);border-color:var(--nline)}}
+@media (max-width:760px){
+ section.leaf{width:calc(100% - 16px);margin-bottom:24px;padding:64px 0 60px;
+  background:
+   linear-gradient(225deg,#4a1f33 0 50%,transparent 50%) right top/28px 28px no-repeat,
+   linear-gradient(315deg,#4a1f33 0 50%,transparent 50%) right bottom/28px 28px no-repeat,
+   linear-gradient(90deg,transparent 0 18px,rgba(180,80,70,.55) 18px 19px,transparent 19px 21px,rgba(180,80,70,.55) 21px 22px,transparent 22px),
+   repeating-linear-gradient(180deg,transparent 0 31px,rgba(47,90,94,.11) 31px 32px),#f1e7d0}
+ section.leaf::before{left:32px;right:20px;top:20px;font-size:9.5px;letter-spacing:.2em}
+ .leaf .wrap{padding:0 14px 0 32px}
+ .hero .rose-win{right:-150px;top:-20px}
+}
 </style>
 </head>
 <body class="locked">
@@ -502,27 +587,27 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  <div class="g-sub">Eyes of the Fallen God</div>
  <svg class="sigil" id="sigil" viewBox="0 0 400 400" role="button" tabindex="0" aria-label="Open your Eyes">
   <defs><path id="ring" d="M200,200 m-150,0 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0"/></defs>
-  <g class="spin" fill="none" stroke="#b89e72">
+  <g class="spin" fill="none" stroke="#c9a85c">
    <circle cx="200" cy="200" r="190" stroke-width="1"/>
    <circle cx="200" cy="200" r="182" stroke-width="1" stroke-dasharray="2 6"/>
    <line x1="372.0" y1="200.0" x2="382.0" y2="200.0" stroke-width="1"/><line x1="376.3" y1="215.4" x2="381.3" y2="215.9" stroke-width="1"/><line x1="374.3" y1="230.7" x2="379.2" y2="231.6" stroke-width="1"/><line x1="371.0" y1="245.8" x2="375.8" y2="247.1" stroke-width="1"/><line x1="366.3" y1="260.5" x2="371.0" y2="262.2" stroke-width="1"/><line x1="360.4" y1="274.8" x2="364.9" y2="276.9" stroke-width="1"/><line x1="349.0" y1="286.0" x2="357.6" y2="291.0" stroke-width="1"/><line x1="345.0" y1="301.5" x2="349.1" y2="304.4" stroke-width="1"/><line x1="335.6" y1="313.8" x2="339.4" y2="317.0" stroke-width="1"/><line x1="325.2" y1="325.2" x2="328.7" y2="328.7" stroke-width="1"/><line x1="313.8" y1="335.6" x2="317.0" y2="339.4" stroke-width="1"/><line x1="301.5" y1="345.0" x2="304.4" y2="349.1" stroke-width="1"/><line x1="286.0" y1="349.0" x2="291.0" y2="357.6" stroke-width="1"/><line x1="274.8" y1="360.4" x2="276.9" y2="364.9" stroke-width="1"/><line x1="260.5" y1="366.3" x2="262.2" y2="371.0" stroke-width="1"/><line x1="245.8" y1="371.0" x2="247.1" y2="375.8" stroke-width="1"/><line x1="230.7" y1="374.3" x2="231.6" y2="379.2" stroke-width="1"/><line x1="215.4" y1="376.3" x2="215.9" y2="381.3" stroke-width="1"/><line x1="200.0" y1="372.0" x2="200.0" y2="382.0" stroke-width="1"/><line x1="184.6" y1="376.3" x2="184.1" y2="381.3" stroke-width="1"/><line x1="169.3" y1="374.3" x2="168.4" y2="379.2" stroke-width="1"/><line x1="154.2" y1="371.0" x2="152.9" y2="375.8" stroke-width="1"/><line x1="139.5" y1="366.3" x2="137.8" y2="371.0" stroke-width="1"/><line x1="125.2" y1="360.4" x2="123.1" y2="364.9" stroke-width="1"/><line x1="114.0" y1="349.0" x2="109.0" y2="357.6" stroke-width="1"/><line x1="98.5" y1="345.0" x2="95.6" y2="349.1" stroke-width="1"/><line x1="86.2" y1="335.6" x2="83.0" y2="339.4" stroke-width="1"/><line x1="74.8" y1="325.2" x2="71.3" y2="328.7" stroke-width="1"/><line x1="64.4" y1="313.8" x2="60.6" y2="317.0" stroke-width="1"/><line x1="55.0" y1="301.5" x2="50.9" y2="304.4" stroke-width="1"/><line x1="51.0" y1="286.0" x2="42.4" y2="291.0" stroke-width="1"/><line x1="39.6" y1="274.8" x2="35.1" y2="276.9" stroke-width="1"/><line x1="33.7" y1="260.5" x2="29.0" y2="262.2" stroke-width="1"/><line x1="29.0" y1="245.8" x2="24.2" y2="247.1" stroke-width="1"/><line x1="25.7" y1="230.7" x2="20.8" y2="231.6" stroke-width="1"/><line x1="23.7" y1="215.4" x2="18.7" y2="215.9" stroke-width="1"/><line x1="28.0" y1="200.0" x2="18.0" y2="200.0" stroke-width="1"/><line x1="23.7" y1="184.6" x2="18.7" y2="184.1" stroke-width="1"/><line x1="25.7" y1="169.3" x2="20.8" y2="168.4" stroke-width="1"/><line x1="29.0" y1="154.2" x2="24.2" y2="152.9" stroke-width="1"/><line x1="33.7" y1="139.5" x2="29.0" y2="137.8" stroke-width="1"/><line x1="39.6" y1="125.2" x2="35.1" y2="123.1" stroke-width="1"/><line x1="51.0" y1="114.0" x2="42.4" y2="109.0" stroke-width="1"/><line x1="55.0" y1="98.5" x2="50.9" y2="95.6" stroke-width="1"/><line x1="64.4" y1="86.2" x2="60.6" y2="83.0" stroke-width="1"/><line x1="74.8" y1="74.8" x2="71.3" y2="71.3" stroke-width="1"/><line x1="86.2" y1="64.4" x2="83.0" y2="60.6" stroke-width="1"/><line x1="98.5" y1="55.0" x2="95.6" y2="50.9" stroke-width="1"/><line x1="114.0" y1="51.0" x2="109.0" y2="42.4" stroke-width="1"/><line x1="125.2" y1="39.6" x2="123.1" y2="35.1" stroke-width="1"/><line x1="139.5" y1="33.7" x2="137.8" y2="29.0" stroke-width="1"/><line x1="154.2" y1="29.0" x2="152.9" y2="24.2" stroke-width="1"/><line x1="169.3" y1="25.7" x2="168.4" y2="20.8" stroke-width="1"/><line x1="184.6" y1="23.7" x2="184.1" y2="18.7" stroke-width="1"/><line x1="200.0" y1="28.0" x2="200.0" y2="18.0" stroke-width="1"/><line x1="215.4" y1="23.7" x2="215.9" y2="18.7" stroke-width="1"/><line x1="230.7" y1="25.7" x2="231.6" y2="20.8" stroke-width="1"/><line x1="245.8" y1="29.0" x2="247.1" y2="24.2" stroke-width="1"/><line x1="260.5" y1="33.7" x2="262.2" y2="29.0" stroke-width="1"/><line x1="274.8" y1="39.6" x2="276.9" y2="35.1" stroke-width="1"/><line x1="286.0" y1="51.0" x2="291.0" y2="42.4" stroke-width="1"/><line x1="301.5" y1="55.0" x2="304.4" y2="50.9" stroke-width="1"/><line x1="313.8" y1="64.4" x2="317.0" y2="60.6" stroke-width="1"/><line x1="325.2" y1="74.8" x2="328.7" y2="71.3" stroke-width="1"/><line x1="335.6" y1="86.2" x2="339.4" y2="83.0" stroke-width="1"/><line x1="345.0" y1="98.5" x2="349.1" y2="95.6" stroke-width="1"/><line x1="349.0" y1="114.0" x2="357.6" y2="109.0" stroke-width="1"/><line x1="360.4" y1="125.2" x2="364.9" y2="123.1" stroke-width="1"/><line x1="366.3" y1="139.5" x2="371.0" y2="137.8" stroke-width="1"/><line x1="371.0" y1="154.2" x2="375.8" y2="152.9" stroke-width="1"/><line x1="374.3" y1="169.3" x2="379.2" y2="168.4" stroke-width="1"/><line x1="376.3" y1="184.6" x2="381.3" y2="184.1" stroke-width="1"/>
   </g>
   <g class="spin2">
-   <circle cx="200" cy="200" r="166" fill="none" stroke="#8a4b32" stroke-width="1"/>
-   <circle cx="200" cy="200" r="134" fill="none" stroke="#8a4b32" stroke-width="1"/>
-   <text font-family="Cinzel,Georgia,serif" font-size="15" letter-spacing="6" fill="#8a4b32"><textPath href="#ring">OMNISCIENCE ✦ EYES OF THE FALLEN GOD ✦ SEEN · TAKEN · KEPT ✦ READ · COPY · COMBINE ✦</textPath></text>
+   <circle cx="200" cy="200" r="166" fill="none" stroke="#d23a6a" stroke-width="1"/>
+   <circle cx="200" cy="200" r="134" fill="none" stroke="#d23a6a" stroke-width="1"/>
+   <text font-family="Cinzel,Georgia,serif" font-size="15" letter-spacing="6" fill="#d23a6a"><textPath href="#ring">OMNISCIENCE ✦ EYES OF THE FALLEN GOD ✦ SEEN · TAKEN · KEPT ✦ READ · COPY · COMBINE ✦</textPath></text>
   </g>
-  <g fill="none" stroke="#2f5a5e" stroke-width="1" opacity=".75">
+  <g fill="none" stroke="#6a70b8" stroke-width="1" opacity=".75">
    <polygon points="200,82 302,259 98,259"/><polygon points="200,318 98,141 302,141"/>
    <circle cx="200" cy="200" r="118"/>
   </g>
-  <g fill="#b89e72"><path d="M200.0 76.0 L201.6 80.4 L206.0 82.0 L201.6 83.6 L200.0 88.0 L198.4 83.6 L194.0 82.0 L198.4 80.4 Z"/><path d="M302.2 135.0 L303.8 139.4 L308.2 141.0 L303.8 142.6 L302.2 147.0 L300.6 142.6 L296.2 141.0 L300.6 139.4 Z"/><path d="M302.2 253.0 L303.8 257.4 L308.2 259.0 L303.8 260.6 L302.2 265.0 L300.6 260.6 L296.2 259.0 L300.6 257.4 Z"/><path d="M200.0 312.0 L201.6 316.4 L206.0 318.0 L201.6 319.6 L200.0 324.0 L198.4 319.6 L194.0 318.0 L198.4 316.4 Z"/><path d="M97.8 253.0 L99.4 257.4 L103.8 259.0 L99.4 260.6 L97.8 265.0 L96.2 260.6 L91.8 259.0 L96.2 257.4 Z"/><path d="M97.8 135.0 L99.4 139.4 L103.8 141.0 L99.4 142.6 L97.8 147.0 L96.2 142.6 L91.8 141.0 L96.2 139.4 Z"/></g>
-  <circle cx="200" cy="200" r="74" fill="#f7f0e0" stroke="#b89e72" stroke-width="1.5"/>
-  <circle cx="200" cy="200" r="66" fill="none" stroke="#d8c6a0" stroke-width="1"/>
+  <g fill="#c9a85c"><path d="M200.0 76.0 L201.6 80.4 L206.0 82.0 L201.6 83.6 L200.0 88.0 L198.4 83.6 L194.0 82.0 L198.4 80.4 Z"/><path d="M302.2 135.0 L303.8 139.4 L308.2 141.0 L303.8 142.6 L302.2 147.0 L300.6 142.6 L296.2 141.0 L300.6 139.4 Z"/><path d="M302.2 253.0 L303.8 257.4 L308.2 259.0 L303.8 260.6 L302.2 265.0 L300.6 260.6 L296.2 259.0 L300.6 257.4 Z"/><path d="M200.0 312.0 L201.6 316.4 L206.0 318.0 L201.6 319.6 L200.0 324.0 L198.4 319.6 L194.0 318.0 L198.4 316.4 Z"/><path d="M97.8 253.0 L99.4 257.4 L103.8 259.0 L99.4 260.6 L97.8 265.0 L96.2 260.6 L91.8 259.0 L96.2 257.4 Z"/><path d="M97.8 135.0 L99.4 139.4 L103.8 141.0 L99.4 142.6 L97.8 147.0 L96.2 142.6 L91.8 141.0 L96.2 139.4 Z"/></g>
+  <circle cx="200" cy="200" r="74" fill="#10152b" stroke="#c9a85c" stroke-width="1.5"/>
+  <circle cx="200" cy="200" r="66" fill="none" stroke="#3b4178" stroke-width="1"/>
   <g class="lid">
-   <path d="M146 200 Q200 160 254 200 Q200 240 146 200 Z" fill="#f2e9d6" stroke="#8a4b32" stroke-width="3"/>
-   <circle cx="200" cy="200" r="17" fill="#2f5a5e" stroke="#8a4b32" stroke-width="2.5"/>
-   <circle cx="200" cy="200" r="6" fill="#efe5cf"/>
+   <path d="M146 200 Q200 160 254 200 Q200 240 146 200 Z" fill="#e9e3f1" stroke="#d23a6a" stroke-width="3"/>
+   <circle cx="200" cy="200" r="17" fill="#3b4178" stroke="#d23a6a" stroke-width="2.5"/>
+   <circle cx="200" cy="200" r="6" fill="#090c18"/>
   </g>
  </svg>
  <div class="g-hint">Touch the seal to open your Eyes</div>
@@ -545,7 +630,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
 
 <nav aria-label="Sections" id="nav">
  <div class="wrap">
-  <a class="logo" href="#top"><svg style="color:var(--rust)" aria-hidden="true"><use href="#eye"/></svg>Omniscience</a>
+  <a class="logo" href="#top"><svg style="color:var(--rose)" aria-hidden="true"><use href="#eye"/></svg>Omniscience</a>
   <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">Contents</button>
   <div class="links" id="links"><a href="#world">World</a><a href="#eyes">Eyes</a><a href="#guide">Guide</a><a href="#cast">Cast</a><a href="#legends">Legends</a><a href="#bonds">Bonds</a><a href="#ranks">Ranks</a><a href="#factions">Factions</a><a href="#map">Map</a><a href="#gods">Gods</a><a href="#adults">18+</a><a href="#play">Play</a></div>
  </div>
@@ -553,6 +638,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
 </nav>
 
 <header class="hero" id="top">
+ <svg class="rose-win" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#6a70b8" stroke-width="1.2"><circle cx="200" cy="200" r="196"/><circle cx="200" cy="200" r="186" stroke-dasharray="3 5"/><circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="30" stroke="#d23a6a"/><circle cx="308.0" cy="200.0" r="74"/><circle cx="293.5" cy="254.0" r="74"/><circle cx="254.0" cy="293.5" r="74"/><circle cx="200.0" cy="308.0" r="74"/><circle cx="146.0" cy="293.5" r="74"/><circle cx="106.5" cy="254.0" r="74"/><circle cx="92.0" cy="200.0" r="74"/><circle cx="106.5" cy="146.0" r="74"/><circle cx="146.0" cy="106.5" r="74"/><circle cx="200.0" cy="92.0" r="74"/><circle cx="254.0" cy="106.5" r="74"/><circle cx="293.5" cy="146.0" r="74"/><line x1="260.0" y1="200.0" x2="386.0" y2="200.0" stroke="#d23a6a" stroke-width=".6"/><line x1="258.0" y1="215.5" x2="379.7" y2="248.1" stroke="#d23a6a" stroke-width=".6"/><line x1="252.0" y1="230.0" x2="361.1" y2="293.0" stroke="#d23a6a" stroke-width=".6"/><line x1="242.4" y1="242.4" x2="331.5" y2="331.5" stroke="#d23a6a" stroke-width=".6"/><line x1="230.0" y1="252.0" x2="293.0" y2="361.1" stroke="#d23a6a" stroke-width=".6"/><line x1="215.5" y1="258.0" x2="248.1" y2="379.7" stroke="#d23a6a" stroke-width=".6"/><line x1="200.0" y1="260.0" x2="200.0" y2="386.0" stroke="#d23a6a" stroke-width=".6"/><line x1="184.5" y1="258.0" x2="151.9" y2="379.7" stroke="#d23a6a" stroke-width=".6"/><line x1="170.0" y1="252.0" x2="107.0" y2="361.1" stroke="#d23a6a" stroke-width=".6"/><line x1="157.6" y1="242.4" x2="68.5" y2="331.5" stroke="#d23a6a" stroke-width=".6"/><line x1="148.0" y1="230.0" x2="38.9" y2="293.0" stroke="#d23a6a" stroke-width=".6"/><line x1="142.0" y1="215.5" x2="20.3" y2="248.1" stroke="#d23a6a" stroke-width=".6"/><line x1="140.0" y1="200.0" x2="14.0" y2="200.0" stroke="#d23a6a" stroke-width=".6"/><line x1="142.0" y1="184.5" x2="20.3" y2="151.9" stroke="#d23a6a" stroke-width=".6"/><line x1="148.0" y1="170.0" x2="38.9" y2="107.0" stroke="#d23a6a" stroke-width=".6"/><line x1="157.6" y1="157.6" x2="68.5" y2="68.5" stroke="#d23a6a" stroke-width=".6"/><line x1="170.0" y1="148.0" x2="107.0" y2="38.9" stroke="#d23a6a" stroke-width=".6"/><line x1="184.5" y1="142.0" x2="151.9" y2="20.3" stroke="#d23a6a" stroke-width=".6"/><line x1="200.0" y1="140.0" x2="200.0" y2="14.0" stroke="#d23a6a" stroke-width=".6"/><line x1="215.5" y1="142.0" x2="248.1" y2="20.3" stroke="#d23a6a" stroke-width=".6"/><line x1="230.0" y1="148.0" x2="293.0" y2="38.9" stroke="#d23a6a" stroke-width=".6"/><line x1="242.4" y1="157.6" x2="331.5" y2="68.5" stroke="#d23a6a" stroke-width=".6"/><line x1="252.0" y1="170.0" x2="361.1" y2="107.0" stroke="#d23a6a" stroke-width=".6"/><line x1="258.0" y1="184.5" x2="379.7" y2="151.9" stroke="#d23a6a" stroke-width=".6"/></g></svg>
  <div class="wrap">
   <div class="rv">
    <div class="kick">An interactive story with a system</div>
@@ -570,7 +656,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </header>
 
-<section id="world">
+<section class="leaf" id="world">
  <div class="wrap">
   <div class="world">
    <div class="rv">
@@ -599,9 +685,8 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section class="night" id="eyes">
- <svg class="rose-win" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#6a70b8" stroke-width="1.2"><circle cx="200" cy="200" r="196"/><circle cx="200" cy="200" r="186" stroke-dasharray="3 5"/><circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="30" stroke="#d23a6a"/><circle cx="308.0" cy="200.0" r="74"/><circle cx="293.5" cy="254.0" r="74"/><circle cx="254.0" cy="293.5" r="74"/><circle cx="200.0" cy="308.0" r="74"/><circle cx="146.0" cy="293.5" r="74"/><circle cx="106.5" cy="254.0" r="74"/><circle cx="92.0" cy="200.0" r="74"/><circle cx="106.5" cy="146.0" r="74"/><circle cx="146.0" cy="106.5" r="74"/><circle cx="200.0" cy="92.0" r="74"/><circle cx="254.0" cy="106.5" r="74"/><circle cx="293.5" cy="146.0" r="74"/><line x1="260.0" y1="200.0" x2="386.0" y2="200.0" stroke="#d23a6a" stroke-width=".6"/><line x1="258.0" y1="215.5" x2="379.7" y2="248.1" stroke="#d23a6a" stroke-width=".6"/><line x1="252.0" y1="230.0" x2="361.1" y2="293.0" stroke="#d23a6a" stroke-width=".6"/><line x1="242.4" y1="242.4" x2="331.5" y2="331.5" stroke="#d23a6a" stroke-width=".6"/><line x1="230.0" y1="252.0" x2="293.0" y2="361.1" stroke="#d23a6a" stroke-width=".6"/><line x1="215.5" y1="258.0" x2="248.1" y2="379.7" stroke="#d23a6a" stroke-width=".6"/><line x1="200.0" y1="260.0" x2="200.0" y2="386.0" stroke="#d23a6a" stroke-width=".6"/><line x1="184.5" y1="258.0" x2="151.9" y2="379.7" stroke="#d23a6a" stroke-width=".6"/><line x1="170.0" y1="252.0" x2="107.0" y2="361.1" stroke="#d23a6a" stroke-width=".6"/><line x1="157.6" y1="242.4" x2="68.5" y2="331.5" stroke="#d23a6a" stroke-width=".6"/><line x1="148.0" y1="230.0" x2="38.9" y2="293.0" stroke="#d23a6a" stroke-width=".6"/><line x1="142.0" y1="215.5" x2="20.3" y2="248.1" stroke="#d23a6a" stroke-width=".6"/><line x1="140.0" y1="200.0" x2="14.0" y2="200.0" stroke="#d23a6a" stroke-width=".6"/><line x1="142.0" y1="184.5" x2="20.3" y2="151.9" stroke="#d23a6a" stroke-width=".6"/><line x1="148.0" y1="170.0" x2="38.9" y2="107.0" stroke="#d23a6a" stroke-width=".6"/><line x1="157.6" y1="157.6" x2="68.5" y2="68.5" stroke="#d23a6a" stroke-width=".6"/><line x1="170.0" y1="148.0" x2="107.0" y2="38.9" stroke="#d23a6a" stroke-width=".6"/><line x1="184.5" y1="142.0" x2="151.9" y2="20.3" stroke="#d23a6a" stroke-width=".6"/><line x1="200.0" y1="140.0" x2="200.0" y2="14.0" stroke="#d23a6a" stroke-width=".6"/><line x1="215.5" y1="142.0" x2="248.1" y2="20.3" stroke="#d23a6a" stroke-width=".6"/><line x1="230.0" y1="148.0" x2="293.0" y2="38.9" stroke="#d23a6a" stroke-width=".6"/><line x1="242.4" y1="157.6" x2="331.5" y2="68.5" stroke="#d23a6a" stroke-width=".6"/><line x1="252.0" y1="170.0" x2="361.1" y2="107.0" stroke="#d23a6a" stroke-width=".6"/><line x1="258.0" y1="184.5" x2="379.7" y2="151.9" stroke="#d23a6a" stroke-width=".6"/></g></svg>
- <div class="wrap" style="position:relative">
+<section class="leaf" id="eyes">
+ <div class="wrap">
   <div class="sec-head rv">
    <div class="kick"><b>✠</b> Oculi Dei <b>✠</b></div>
    <h2><span class="fk">S</span>ee. <span class="fk">T</span>ake. <span class="fk">F</span>orge.</h2>
@@ -636,7 +721,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section id="guide">
+<section class="leaf" id="guide">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick">Liber Ludi</div><h2><span class="fk">H</span>ow to play</h2><p class="lead" style="margin-top:10px">You control one man. The world does the rest. Nothing is preset: people have plans of their own and get on with them. You say what you do; the story weighs it and tells you what really happens.</p></div>
   <div class="book rv">
@@ -693,9 +778,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<div class="divider" aria-hidden="true">✠</div>
-
-<section id="cast">
+<section class="leaf" id="cast">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick">Album Feminarum</div><h2><span class="fk">W</span>omen of Solmara</h2><p class="lead" style="margin-top:10px">Ten key women you can meet on your road. All grown, each with her own Blessing, will and wish. On Day 1 none of them knows you exist. Select a portrait to open her status window.</p></div>
   <div class="chips rv" role="group" aria-label="Filter the cast"><button class="chip" type="button" data-f="all" aria-pressed="true">All · 10</button><button class="chip" type="button" data-f="1" aria-pressed="false">Arc 1 · 4</button><button class="chip" type="button" data-f="2" aria-pressed="false">Arc 2 · 6</button></div>
@@ -703,14 +786,14 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section class="night" id="legends">
+<section class="leaf" id="legends">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick"><b>✠</b> Quinque Legendae <b>✠</b></div><h2><span class="fk">T</span>he Five Legends</h2><p class="lead" style="margin-top:10px">Primordial women, rank EX, known only from records and old tales. They are met by rare chance in the last arc, and they are the hardest of all to win.</p></div>
   <div class="legends" id="legGrid"></div>
  </div>
 </section>
 
-<section id="bonds">
+<section class="leaf" id="bonds">
  <div class="wrap">
   <div class="bonds">
    <div class="rv">
@@ -730,7 +813,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section class="night" id="ranks">
+<section class="leaf" id="ranks">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick"><b>✠</b> Gradus <b>✠</b></div><h2><span class="fk">F</span>rom F to EX</h2><p class="lead" style="margin-top:10px">Stats, skills, Blessings, Gates, guilds and the Eyes all rank on one ladder. Rank only gauges power; the Check alone says who wins. Select a rank.</p></div>
   <div class="path rv" id="path" role="group" aria-label="Ranks"></div>
@@ -744,7 +827,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section id="factions">
+<section class="leaf" id="factions">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick">Domus et Regna</div><h2><span class="fk">W</span>ho holds the leash</h2><p class="lead" style="margin-top:10px">Houses, guilds, a Church, a Choir and two goddesses. Each wants something, and each will want you once you're worth wanting.</p></div>
   <div class="facs" id="facs"></div>
@@ -752,9 +835,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<div class="divider" aria-hidden="true">✠</div>
-
-<section id="map">
+<section class="leaf" id="map">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick">Tabula</div><h2><span class="fk">T</span>he nine realms</h2><p class="lead" style="margin-top:10px">Every land is alive and uneasy, with its own dress, food, speech and law. Each realm has one Mythical Beast, and its raid is the realm's great event. Select a realm.</p></div>
   <div class="mapgrid rv">
@@ -764,7 +845,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section class="night" id="gods">
+<section class="leaf" id="gods">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick"><b>✠</b> Numina <b>✠</b></div><h2><span class="fk">H</span>eaven, the earth and the Abyss</h2><p class="lead" style="margin-top:10px">Long ago one god shaped three worlds. Heaven and the Abyss turned on their maker and sealed him in the dark. On earth nobody remembers him. Then one night below Sunspire, a slave's heart stops, and a thunderbolt drives through his chest.</p></div>
   <div class="gods">
@@ -775,14 +856,14 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section id="road">
+<section class="leaf" id="road">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick">Via</div><h2><span class="fk">F</span>our arcs, no forced road</h2><p class="lead" style="margin-top:10px">Events are offers, not rails. The arcs are built in play from what you do, and a great arc ends only when its goal is won.</p></div>
   <div class="road"><div class="pf arc rv"><div class="an">I</div><h3>Survive</h3><p>Break the collar: earn it, buy it, or run. Then a license, coin, a base, allies.</p><div class="sa">up to 6 small arcs</div></div><div class="pf arc rv"><div class="an">II</div><h3>Grow</h3><p>Adventure for skills, bonds, coin and a name. Then your own guild, from rags.</p><div class="sa">up to 10 small arcs</div></div><div class="pf arc rv"><div class="an">III</div><h3>Rise</h3><p>Gates worsen. Rally the nine realms into one alliance, each ruler at a price.</p><div class="sa">up to 9 small arcs</div></div><div class="pf arc rv"><div class="an">IV</div><h3>Conquer</h3><p>Take the war to the Abyss and to Heaven, with those you won. Then peace, if you make it.</p><div class="sa">up to 4 small arcs</div></div></div>
  </div>
 </section>
 
-<section class="night" id="adults">
+<section class="leaf" id="adults">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick"><b>✠</b> Arcana · 18+ <b>✠</b></div><h2><span class="fk">R</span>omance &amp; intimacy</h2><p class="lead" style="margin-top:10px">Love, desire and loyalty grow from what happens in play. In the R18 versions, when a bond runs deep, the story follows it all the way.</p></div>
   <div class="romance">
@@ -800,7 +881,7 @@ dialog::backdrop{background:rgba(9,12,24,.85)}
  </div>
 </section>
 
-<section id="play">
+<section class="leaf" id="play">
  <div class="wrap">
   <div class="sec-head center rv"><div class="kick">Porta</div><h2><span class="fk">O</span>pen your Eyes</h2><p class="lead" style="margin-top:10px">You died a slave. The god nobody remembers spent his last strength on you. The rest of Solmara you will read for yourself. Spend it well.</p></div>
   <div class="plays rv"><div class="pf pcard"><h3>OoC</h3><div class="pd">Play on ooc.ai</div><div class="pbs"><a class="btn rust solid" href="https://ooc.ai/story/6add0472ffaba28541c2c8c8" target="_blank" rel="noopener">18+ · R18 version</a><a class="btn" href="https://ooc.ai/story/6b20cb48e3ca9572bd7d2f74" target="_blank" rel="noopener">13+ · R13 version</a></div></div><div class="pf pcard"><h3>Unplot</h3><div class="pd">Play on unplot.ai</div><div class="pbs"><a class="btn rust solid" href="https://unplot.ai/en/contents/56661949-f396-4c87-8f7b-da5fd551827b" target="_blank" rel="noopener">18+ · R18 version</a><a class="btn" href="https://unplot.ai/en/contents/3c4b3a40-9d4a-4db7-94d4-b88a862d7f23" target="_blank" rel="noopener">13+ · R13 version</a></div></div></div>
