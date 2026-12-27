@@ -410,6 +410,27 @@ footer{font-family:var(--ser);font-variant:small-caps;letter-spacing:.18em;borde
 @media(max-width:900px){.stp,.dos,.playpair,.read{grid-template-columns:minmax(0,1fr)}.tens{grid-template-columns:repeat(5,minmax(0,1fr))}.read .pic{max-height:none;width:min(100%,340px);justify-self:center}.dos .big{max-width:360px}}
 @media(max-width:560px){.steps button span{font-size:18px}.pts{grid-template-columns:repeat(5,minmax(0,1fr));font-size:13px}.bond dl{grid-template-columns:minmax(0,1fr)}.bond dt{border-bottom:0;padding-bottom:0}.exgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.loop i{display:none}}
 </style>
+<style>
+/* v4: full poster read window with every expression */
+dialog{max-width:min(1100px,96vw)}
+.read{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);max-height:92vh;overflow:auto;align-items:start}
+.read .pic{aspect-ratio:auto;min-height:0;background:#090c18}
+.read .pic img{width:100%;height:auto;display:block}
+.read .body{max-height:none;overflow:visible}
+.read .exs{grid-column:1/-1;padding:0 28px 28px}
+.read .intro{font-size:17px;margin:6px 0 10px}
+.read .tie{color:var(--rose);font-weight:600}
+.read .exgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:10px}
+.read .ex{margin:0;background:#0e1226;border:1px solid var(--vio)}
+.read .ex img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.read .ex .et{padding:8px 10px 0;font-variant:small-caps;letter-spacing:.14em;color:var(--rose);font-weight:600;font-size:15px}
+.read .ex p{padding:2px 10px 10px;margin:0;font-size:14px;line-height:1.4}
+.read .ex figcaption{padding-bottom:6px}
+.card .ph{background-size:contain;background-repeat:no-repeat;background-color:#090c18;aspect-ratio:3/4}
+#romance .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+@media(max-width:900px){.read{grid-template-columns:minmax(0,1fr)}.read .pic{position:static;width:min(100%,420px);justify-self:center}.read .exs{padding:0 18px 22px}#romance .grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.read .exgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body class="locked">
 
@@ -433,7 +454,7 @@ footer{font-family:var(--ser);font-variant:small-caps;letter-spacing:.18em;borde
    </svg>
   </button>
   <div class="sub">Eyes of the Fallen God</div>
-  <div class="hint">Touch the eye to wake</div>
+  <div class="hint">Touch the eye to wake</div><div class="hint" style="opacity:.7;margin-top:4px">18+ · adults only</div>
   <button id="skip">Skip intro</button>
  </div>
 </div>
@@ -442,7 +463,7 @@ footer{font-family:var(--ser);font-variant:small-caps;letter-spacing:.18em;borde
  <div class="wrap">
   <a class="logo" href="#top"><span class="medal" aria-hidden="true"></span>Omniscience</a>
   <div class="links">
-   <a href="#eyes">The Eyes</a><a href="#world">World</a><a href="#play">How to play</a><a href="#cast">Cast</a><a href="#ten">The Ten</a><a href="#bonds-sec">Bonds</a><a href="#factions">Factions</a><a href="#map">Map</a><a href="#ranks">Ranks</a>
+   <a href="#eyes">The Eyes</a><a href="#world">World</a><a href="#play">How to play</a><a href="#cast">Cast</a><a href="#romance">Romance</a><a href="#bonds-sec">Bonds</a><a href="#factions">Factions</a><a href="#map">Map</a><a href="#ranks">Ranks</a>
   </div>
  </div>
 </nav>
@@ -622,20 +643,29 @@ footer{font-family:var(--ser);font-variant:small-caps;letter-spacing:.18em;borde
  <div class="wrap">
   <div class="kicker">The cast</div>
   <h2>Those the Eyes can read</h2>
-  <p class="lead">Ten key women, all grown, each with her own Blessing, temper and wish. How much they help depends on how you treat them. Select a portrait to open its read window.</p>
+  <p class="lead">Ten key women you can meet on your road, and five mystical women out of legend. All grown, each with her own Blessing, temper and wish. Select a portrait to read her: who she is, where she stands with you, and every face she shows.</p>
   <div class="filters" id="filters" role="group" aria-label="Filter the cast"></div>
   <div class="cards" id="cards"></div>
  </div>
 </section>
 
 
-<section id="ten">
+
+<section id="romance">
  <div class="wrap">
-  <div class="kicker">The ten, up close</div>
-  <h2>Her face, her ways, her tie to you</h2>
-  <p class="lead">How each key woman shows what she feels, and where she stands with you. Every tie starts at stranger. Where it goes is decided by her story and what you do in it: wife, lover, ally, friend, rival, foe, or gone.</p>
-  <div class="tens" id="tens" role="tablist" aria-label="Choose a woman"></div>
-  <div id="dos" aria-live="polite"></div>
+  <div class="kicker">Romance &amp; intimacy</div>
+  <h2>Hearts are won, never given</h2>
+  <div class="grid2">
+   <div>
+    <p class="lead">Every woman starts as a stranger. What she feels grows from what you do with her: meet her need, stand by her when it costs you, beat her when she asks for a real contest. Push too hard and she turns.</p>
+    <p>A tie takes its own shape: wife, lover, ally, friend, rival, foe, or gone. Some are two at once, like owner and lover. Trust and feelings stay hidden; only <code>/eyes</code> reads them.</p>
+   </div>
+   <div class="win"><div class="tag">WHEN A BOND IS READY</div>
+    <p>Intimacy comes as it would in life, never on a schedule. When it does, the scene is hers: her voice, her breath, her feelings, true to who she is.</p>
+    <p>It is part of the story, never the point of it. The five mystical women are the hardest of all to win: their devotion is earned over a whole life of deeds.</p>
+    <p class="note" style="margin:0">18+ · adults only · every woman is grown.</p>
+   </div>
+  </div>
  </div>
 </section>
 
@@ -645,13 +675,11 @@ footer{font-family:var(--ser);font-variant:small-caps;letter-spacing:.18em;borde
  <div class="wrap">
   <div class="kicker">Relationships</div>
   <h2>Where every tie begins</h2>
-  <p class="lead">At the start the key women don't know you exist. Trust is hidden; only /eyes reads it. Every tie below is how things stand on Day 1, and none of it has to stay that way.</p>
+  <p class="lead">On Day 1 none of them knows you exist. The five mystical women live only in records and legend. Select a face to read her.</p>
   <div class="bondbox"><svg id="bonds" viewBox="0 0 1000 640" role="img" aria-label="Relationship chart of the cast"></svg></div>
   <div class="legend">
-   <span><i style="--c:#d23a6a"></i>Holds power over you</span>
-   <span><i style="--c:#c9a85c"></i>Bound to an order or a master</span>
-   <span><i class="d" style="--c:#6a70b8"></i>Stranger to you, for now</span>
-   <span><i style="--c:#7fb2ff"></i>Rival</span>
+   <span><i class="d" style="--c:#6a70b8"></i>Key woman: a stranger to you, for now</span>
+   <span><i style="--c:#b680ff"></i>Mystical woman: met only by rare chance</span>
   </div>
  </div>
 </section>
@@ -714,7 +742,6 @@ footer{font-family:var(--ser);font-variant:small-caps;letter-spacing:.18em;borde
   <p class="lead" style="margin:14px auto 0">You died a slave. The god nobody remembers spent his last strength on you. Spend it well.</p>
   <div class="cta">
    <a class="btn solid" href="https://ooc.ai/story/6add0472ffaba28541c2c8c8">Play Omniscience (18+)</a>
-   <a class="btn" href="https://ooc.ai/story/6b20cb48e3ca9572bd7d2f74">Play Omniscience R13</a>
   </div>
  </div>
 </section>
@@ -730,6 +757,37 @@ const intro=$('#intro');
 const enter=()=>{intro.classList.add('open');setTimeout(()=>{intro.classList.add('gone');document.body.classList.remove('locked')},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1300)};
 $('#eyeBtn').addEventListener('click',enter);
 $('#skip').addEventListener('click',()=>{intro.classList.add('gone');document.body.classList.remove('locked')});
+
+/* v3: the ten */
+const EXN={calm:'Calm',happy:'Happy',angry:'Angry',sad:'Sad',shy:'Shy',surprised:'Surprised',curious:'Curious',excited:'Excited',affectionate:'Affectionate',worried:'Worried',suspicious:'Suspicious',dead_inside:'Dead inside'};
+const T={
+ilse:{intro:'A talent scout who watches Sunspire\'s slave yard the way a hawk watches a field. Cold, exact, raised to be useful rather than happy. She notices the slave who should be dead long before anyone else does.',meet:'Sunspire, Valdria · Arc 1',day1:'Stranger. She is watching the strong; you are one of them now.',moves:'Skill shown without boasting. Plain truth. A man worth following, not a master who owns her.',sets:'Being used as a tool. Lies about what she is for. Wasted motion.',place:'The guild\'s eyes',
+ex:{calm:'Watching, never staring. Her face gives nothing away, and she has counted the exits before she counts the people.',happy:'Rare. A small, real smile she hides a moment too late, as if she broke a rule.',angry:'Her voice drops instead of rising. She goes very still, and her hand finds where a blade would be.',sad:'She looks away and talks about the job. Only her shoulders say it landed.',shy:'Praise she was never trained for. She answers too fast, then cannot meet your eyes.',surprised:'One blink, one held breath. Then the mask is back, and she pretends it never slipped.',curious:'Head tilted a fraction, grey eyes narrowed. One question, and it is the right one.',excited:'Before a hard task: a thin smile, a quick pulse, words clipped down to nothing.',affectionate:'She stands closer than she needs to and says nothing about it. She checks your wounds before her own.',worried:'Her eyes keep going to the door. "It\'s nothing," she says, already planning for the worst.',suspicious:'A flat look that weighs every word. She answers your question with one of her own.',dead_inside:'Orders, obeyed. Her eyes are somewhere else entirely, and her voice sounds like someone reading a list.'}},
+aveline:{intro:'Saintess of the Dawn Theocracy, the Church\'s brightest face. Gentle and formal, with a halo and a golden braid, she quietly heals the people the Church turns away.',meet:'Aurelis, Dawn Theocracy · heard of in Arc 1, her story in Arc 2',day1:'Stranger. To you she is a rumour of light far to the south-east.',moves:'Mercy to the shunned. Honest doubt. Someone who sees the person under the title.',sets:'Cruelty in the name of faith. Pyres. Being worshipped instead of heard.',place:'The guild\'s way into Heaven',
+ex:{calm:'Hands folded, voice soft and formal. She listens to the end before she answers.',happy:'Her whole face warms, and she laughs once before she remembers she is a Saintess.',angry:'Quiet, precise anger. She quotes scripture back at whoever twisted it.',sad:'She prays with her eyes open, looking at the one she could not save.',shy:'Unused to being spoken to as a girl, she fumbles a formal reply and blushes to the ears.',surprised:'A hand to her lips, the halo flaring brighter for a heartbeat.',curious:'She leans in, earnest as a novice, and asks you why you believe what you do.',excited:'A miracle about to work. Her eyes shine and her words come quicker than her vows allow.',affectionate:'A blessing that is not in any rite: her palm on your brow, lingering.',worried:'She counts the wounded twice and still thinks she missed one.',suspicious:'She studies you as she would a heresy: calmly, and all the way through.',dead_inside:'The Church\'s voice, not hers. A perfect smile and nothing behind it.'}},
+cassia:{intro:'General of Drakemoor\'s knights. Stern, dry and very hard to impress, she keeps an army together on oaths in a realm where coin keeps testing them.',meet:'Drakenhall, Drakemoor · Arc 2',day1:'Stranger. A general does not look at slaves.',moves:'An oath kept at cost. Courage on a held line. Dry humour under fire.',sets:'Bribes. Cowardice. Anyone who buys what should be sworn.',place:'The guild\'s army',
+ex:{calm:'Arms crossed, weight even. She reads you like a field before a battle.',happy:'A short laugh, surprised out of her, and a clap on your shoulder that nearly knocks you over.',angry:'Jaw set, voice like a drill yard. She does not repeat an order twice.',sad:'She reads the names of the fallen aloud herself, every one.',shy:'Complimented on anything but tactics, she clears her throat and changes the subject to drills.',surprised:'One eyebrow up. "Well," she says, which from her is a shout.',curious:'She circles you once, as if inspecting a recruit, and asks where you learned that.',excited:'The eve of a fight she can win. Her stance loosens and her eyes go bright.',affectionate:'She adjusts your armour without asking, then tells you it was crooked.',worried:'She checks the line again, and again, and pretends it is routine.',suspicious:'Narrowed eyes, hand on the hilt. "Explain," she says. Only that.',dead_inside:'A general after a lost field: standing straight, seeing nothing.'}},
+liora:{intro:'Sunspire\'s youngest archivist, with mint hair and mismatched eyes. Dreamy and soft-spoken, until she says the one sharp true thing nobody else dared to.',meet:'Sunspire archives, Valdria · Arc 1',day1:'Stranger. She files records of slaves like you; she has not read yours yet.',moves:'Treating spirits as people. Old tongues. Curiosity that matches hers.',sets:'Binding spirits like tools. Burning books. Being talked over.',place:'The guild\'s bond with the Mythical Spirits',
+ex:{calm:'Half in a dream, humming to something only she can hear.',happy:'A delighted little laugh, hands clasped, as if you just found a lost page.',angry:'She stops drifting. Her voice goes clear and cold, and the spirits around her go quiet.',sad:'She presses an old book to her chest and doesn\'t say why.',shy:'She hides behind her hair and answers the floor instead of you.',surprised:'Both eyes wide, the green and the blue, and a hand already reaching for a quill.',curious:'"Oh. Oh, say that again?" She is writing before you finish.',excited:'Spirits flicker around her like fireflies when she finds something new.',affectionate:'She tucks a pressed flower into your pocket and pretends it fell there.',worried:'She talks faster and faster about something else, which is how you know.',suspicious:'A long, unblinking look through her lashes. The spirits are not sure of you either.',dead_inside:'Spirit-quiet. She looks through you as if you were a shelf.'}},
+kessa:{intro:'The famed solo raider of the Red Steppe. Loud, profane and fearless, she clears Gates alone because every party slowed her down.',meet:'Khar Tumen, Red Steppe · Arc 2',day1:'Stranger. She has never heard of you, and would laugh if she had.',moves:'Nerve. A fair fight. Not flinching when she swings.',sets:'Guild leashes. Pity. Anyone who calls her reckless to her face and means it.',place:'The guild\'s blade',
+ex:{calm:'Boots on the table, saber across her knees, half a grin always ready.',happy:'A full-throated laugh and a slap on the back that could crack ribs.',angry:'She swears in three languages and the air around her starts to shimmer with heat.',sad:'She drinks alone and talks about the dead like they owe her money.',shy:'Caught off guard by real kindness, she growls something rude and turns red.',surprised:'"Huh." The grin drops for one second, then comes back wider.',curious:'She squints at you like a new Gate: dangerous, interesting, worth a try.',excited:'The Gate no party dares. Her eyes light up like embers.',affectionate:'She throws you her last ration without looking and calls you an idiot.',worried:'She paces, and for once she is quiet.',suspicious:'Arms folded, chin up. "You want something. Spit it out."',dead_inside:'No jokes, no swearing. Just the saber and the next kill.'}},
+odalys:{intro:'One of the realm\'s richest merchants, in Valdris. Shrewd and playful, she thinks big, talks in prices and wagers, and quietly gives to the poor when no one is counting.',meet:'Valdris, Valdria · Arc 1',day1:'Stranger. To her you are a price tag on a collar.',moves:'Big ideas. A clever wager. Someone who can keep up with her mind.',sets:'Small sums. The old houses\' grip on loot. Being bored.',place:'The guild\'s purse',
+ex:{calm:'A ledger open, a pen turning in her fingers, a faint smile that already knows the price.',happy:'She laughs behind her glove and tips her hat, pleased with the deal and with you.',angry:'She smiles wider. Then she names a number that will ruin someone.',sad:'She closes the ledger, which she never does, and looks out of the window.',shy:'Flattered sincerely, she fans herself with a contract and loses her place in it.',surprised:'Her pen stops mid-word. "Well. That changes the odds."',curious:'"Go on," she purrs, leaning in, already working out what you are worth.',excited:'A deal big enough to bore no one. She taps the table in quick little beats.',affectionate:'She teases more, not less. And she picks up your tab without a word.',worried:'Numbers that won\'t add up. She checks them three times, lips pressed tight.',suspicious:'Hat tipped low, eyes over the brim. "And what is that costing me?"',dead_inside:'Polite, cool, perfectly priced. The merchant without the woman.'}},
+maren:{intro:'Coinhaven\'s master smith to the great guilds. Tall, blunt and better with metal than people, she hums at the anvil and forges for no one she scorns.',meet:'Coinhaven, Ashveil · Arc 1',day1:'Stranger. She has no time for anyone who can\'t pay or can\'t work.',moves:'Respect for the craft. Plain words. Ore from a Gate no one else dared.',sets:'Boasters. Bad steel called good. Her late father\'s name in the wrong mouth.',place:'The guild\'s forge',
+ex:{calm:'Goggles up, sleeves rolled, humming a tune to the steel.',happy:'A big crooked grin and a thumbs up with a soot-black glove.',angry:'She drops the hammer on the anvil hard enough to ring the whole street.',sad:'She works through the night and won\'t say whose blade it is.',shy:'She mends your gear without asking, then denies it was her.',surprised:'Goggles slide down her nose. "That\'s not possible. Do it again."',curious:'She turns your blade in the light, frowning, already thinking how to make it better.',excited:'A perfect pour. Her eyes burn like the forge and she forgets to breathe.',affectionate:'She tells you your grip is wrong and fixes it with her own hands.',worried:'A crack she can\'t see but can hear. She taps the steel again and again.',suspicious:'Arms folded over her apron. "Who sent you, and what do they want forged?"',dead_inside:'The hammer keeps time. She doesn\'t.'}},
+nyx:{intro:'Saintess of the Obsidian Choir, the Underworld\'s church above ground, in Morvane. Proud, with velvet mockery and a lullaby always on her lips. She never believed, and has nowhere else to go.',meet:'Hexmire, Morvane · heard of in Arc 1, her story in Arc 2',day1:'Stranger. Her name is something people lower their voices to say.',moves:'Someone who neither fears her nor worships her. A door out she chooses herself.',sets:'The Choir\'s leash. Pity. Being told what she is.',place:'The guild\'s way into the Abyss',
+ex:{calm:'A slow smile and a soft hum, as if the whole room were already hers.',happy:'A real laugh, startled and low, that she covers with mockery a second later.',angry:'The lullaby stops. Nobody near her wants to know what comes after.',sad:'She hums the same three notes over and over, very quietly.',shy:'Praised without fear, she has no mocking answer ready, and it shows.',surprised:'Violet eyes wide for a heartbeat. Then, sweetly: "How bold."',curious:'She circles you, head tilted, the way a cat watches a new sound.',excited:'Before a Gate opens to her song: a fierce, bright, dangerous smile.',affectionate:'She hums only for you, and pretends it is for herself.',worried:'She looks over her shoulder for the Choir\'s masks. More often than she admits.',suspicious:'Velvet voice, steel eyes. "And who taught you to say that?"',dead_inside:'The Choir\'s Saintess at work: flawless, singing, gone.'}},
+eirlys:{intro:'Empress of Vaelheim, the frozen kingdom of mages, and the only one of the ten born SSS. Regal and sparing with words, she has never met anyone she considered an equal.',meet:'Frosthold, Vaelheim · Arc 2',day1:'Stranger. An empress does not know your name, and sees no reason to.',moves:'An equal. Few words that matter. Strength that does not need to announce itself.',sets:'Flattery. Weakness dressed up as strength. Being bowed to by the wrong people.',place:'The realms\' alliance',
+ex:{calm:'Still as snowfall. She lets the silence ask her questions for her.',happy:'The faintest curve of the lips, and frost blooms like flowers around her.',angry:'The temperature falls. Breath turns to mist. She has not raised her voice.',sad:'She looks north, toward the long night, and says nothing at all.',shy:'Met as an equal for the first time, she forgets her next word.',surprised:'One slow blink. Snow stops falling mid-air for a moment.',curious:'Ice-blue eyes fix on you, and stay. That alone is rare.',excited:'A worthy opponent. Her magic hums, and she almost smiles.',affectionate:'She warms the air around you with her own power and tells no one.',worried:'Her orb clouds over. She asks one question, very carefully.',suspicious:'"Who sent you?" A courtesy, before the cold.',dead_inside:'The Empress on her throne: perfect, distant, and very alone.'}},
+tamsin:{intro:'A beast tamer who wanders Wolfsreach forest and comes out only to trade. Tall, wry and quiet, she greets the animals before she greets you.',meet:'Wolfsreach forest · Arc 2',day1:'Stranger. Her wolves have smelled you before she has seen you.',moves:'Respect for beasts. Quiet. Keeping your word to an animal.',sets:'Hunters. Cages. Anyone who sees a Mythical Beast and thinks of its price.',place:'The guild\'s bond with the Mythical Beasts',
+ex:{calm:'Leaning on her bow, half listening to you and half to the forest.',happy:'A low, easy laugh, and her wolves wag before she does.',angry:'She goes silent, and every beast within earshot goes silent with her.',sad:'She buries what the hunters left and doesn\'t come out of the forest for days.',shy:'She scratches a wolf\'s ears instead of answering you.',surprised:'Hood pushed back, green eyes wide. "Huh. They like you."',curious:'She crouches to look at your tracks before she looks at your face.',excited:'Fresh signs of a Mythical Beast. She is already running.',affectionate:'She brings you something she foraged and won\'t tell you what it is until you\'ve eaten it.',worried:'The forest is too quiet. So is she.',suspicious:'An arrow nocked, not drawn. "Hunters always smile first."',dead_inside:'She looks at a cage and sees nothing else.'}}
+};
+const EXK=['calm','happy','angry','sad','shy','surprised','curious','excited','affectionate','worried','suspicious','dead_inside'];
+const MI={lilia:'Queen of the succubi, alive since the God of Creation\'s age. Irresistible and provocative, she plays with desire the way others play with coin.',
+delphine:'The Grand Sage who left the world. Calm, ancient and unreadable; she has read every book and trusts none of their authors.',
+yrsa:'The oldest witch. Sharp-tongued and patient as a grave, she keeps a raven and older grudges.',
+faelyn:'Elf guardian of the World Tree\'s seed. Gentle with every growing thing, merciless to anyone who comes for the seed.',
+astraea:'Forgotten Saintess of the God of Creation\'s legion. She still keeps a faith the rest of the world has lost.'};
 
 /* cast */
 const C=[
@@ -752,17 +810,18 @@ const C=[
  {id:'jorund',g:'foe',n:'Jorund Pike',rk:'?',img:'jorund',role:'Master of the Iron Tithe',realm:'Rival guild',f:{Stand:'The Iron Tithe races, robs and outbids every guild that rises.'}},
  {id:'zerathine',g:'god',n:'Zerathine',rk:'EX',sig:'☾',role:'Empress of the Underworld',realm:'The Obsidian Court, the Abyss',f:{Stand:'Her Gates count down and burst. Bargains and schemes are her Court\'s custom.'}},
  {id:'solenne',g:'god',n:'Solenne',rk:'EX',sig:'☀',role:'Goddess-Queen of Heaven',realm:'Heaven',f:{Stand:'Bored. She has blinded the Dawn Church; its canon shifts with her whims.'}},
- {id:'lilia',g:'legend',n:'Lilia',rk:'EX',sig:'🔮',role:'Succubus queen',f:{Known:'From records and legend','Rumoured in':'Coinhaven, where a rare trail may begin'},seal:'Primordial, alive since the age of the God of Creation. They shun the world.'},
- {id:'delphine',g:'legend',n:'Delphine',rk:'EX',sig:'🔮',role:'The secluded Grand Sage',f:{Known:'From records and legend','Rumoured in':'Frosthold, where a rare trail may begin'}},
- {id:'yrsa',g:'legend',n:'Yrsa',rk:'EX',sig:'🔮',role:'The oldest witch',f:{Known:'From records and legend','Rumoured in':'Hexmire, where a rare trail may begin'}},
- {id:'faelyn',g:'legend',n:'Faelyn',rk:'EX',sig:'🔮',role:'Elf guardian of the World Tree\'s seed',f:{Known:'From records and legend','Rumoured in':'Thornhollow, where a rare trail may begin'}},
- {id:'astraea',g:'legend',n:'Astraea',rk:'EX',sig:'🔮',role:'Forgotten Saintess of the God of Creation\'s legion',f:{Known:'From records and legend','Rumoured in':'Aurelis, where a rare trail may begin'}}
+ {id:'lilia',myst:1,g:'legend',n:'Lilia',rk:'EX',img:'lilia',role:'Succubus queen',f:{Look:'Crimson ponytail, amber eyes, slim; irresistible and provocative',Meet:'Only by rare chance, in Arc 4',Known:'From records and legend'},seal:'Primordial, alive since the age of the God of Creation. They shun the world, fearing the God\'s fate. Won to devotion, one may walk with you.'},
+ {id:'delphine',myst:1,g:'legend',n:'Delphine',rk:'EX',img:'delphine',role:'The secluded Grand Sage',f:{Look:'Silver hair, willowy; calm and unreadable',Meet:'Only by rare chance, in Arc 4',Known:'From records and legend'}},
+ {id:'yrsa',myst:1,g:'legend',n:'Yrsa',rk:'EX',img:'yrsa',role:'The oldest witch',f:{Look:'Raven hair, lithe; a witch\'s hat and a raven',Meet:'Only by rare chance, in Arc 4',Known:'From records and legend'}},
+ {id:'faelyn',myst:1,g:'legend',n:'Faelyn',rk:'EX',img:'faelyn',role:'Elf guardian of the World Tree\'s seed',f:{Look:'Pale gold hair, slender, antlered crown; an elf',Meet:'Only by rare chance, in Arc 4',Known:'From records and legend'}},
+ {id:'astraea',myst:1,g:'legend',n:'Astraea',rk:'EX',img:'astraea',role:'Forgotten Saintess of the God of Creation\'s legion',f:{Look:'Lavender hair, tall; the armour of a forgotten legion',Meet:'Only by rare chance, in Arc 4',Known:'From records and legend'}}
 ];
-const G=[['all','All'],['key','Key women'],['yard','Slave yard & Sunspire'],['foe','Rivals'],['god','Goddesses'],['legend','Legends']];
+const G=[['all','All'],['key','Key women'],['legend','Mystical women']];
+const CAST=C.filter(c=>c.g==='key'||c.g==='legend');
 let cur='all';
 const fl=$('#filters');
-fl.innerHTML=G.map(([k,l])=>`<button data-g="${k}" aria-pressed="${k==='all'}">${l}<em>${k==='all'?C.length:C.filter(c=>c.g===k).length}</em></button>`).join('');
-$('#cards').innerHTML=C.map(c=>`<button class="card" data-id="${c.id}" data-g="${c.g}" aria-label="${esc(c.n)}, ${esc(c.role)}">
+fl.innerHTML=G.map(([k,l])=>`<button data-g="${k}" aria-pressed="${k==='all'}">${l}<em>${k==='all'?CAST.length:CAST.filter(c=>c.g===k).length}</em></button>`).join('');
+$('#cards').innerHTML=CAST.map(c=>`<button class="card" data-id="${c.id}" data-g="${c.g}" aria-label="${esc(c.n)}, ${esc(c.role)}">
  ${c.img?`<div class="ph" style="background-image:url(img/p_${c.img}.webp)"></div>`:`<div class="ph sig">${c.sig}</div>`}
  <span class="rk">${c.rk}</span>
  <div class="meta"><div class="nm">${esc(c.n)}</div><div class="rl">${esc(c.role)}</div></div></button>`).join('');
@@ -775,34 +834,40 @@ try{const s=localStorage.getItem('omni-filter');if(s)fl.querySelector(`[data-g="
 const dlg=$('#dlg');
 const open=id=>{const c=C.find(x=>x.id===id);if(!c)return;
  const f=Object.entries(c.f||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
- $('#dlgIn').innerHTML=`${c.img?`<div class="pic" style="background-image:url(img/p_${c.img}.webp)" role="img" aria-label="Portrait of ${esc(c.n)}"></div>`:`<div class="pic sig">${c.sig}</div>`}
+ const d=T[id];
+ const bond=d?`<div class="tag" style="margin-top:18px">YOU AND HER</div><p class="intro">${esc(d.intro)}</p><dl class="bondl">
+ <dt>Where you meet</dt><dd>${esc(d.meet)}</dd><dt>Day 1</dt><dd><span class="tie">${esc(d.day1.split('.')[0])}.</span>${esc(d.day1.slice(d.day1.indexOf('.')+1))}</dd>
+ <dt>What moves her</dt><dd>${esc(d.moves)}</dd><dt>What turns her</dt><dd>${esc(d.sets)}</dd><dt>If she joins you</dt><dd>${esc(d.place)}</dd></dl>`:(MI[id]?`<div class="tag" style="margin-top:18px">IN LEGEND</div><p class="intro">${esc(MI[id])}</p>`:'');
+ const exs=EXK.map(k=>{const src=k==='calm'&&!c.myst?`img/f_${id}.webp`:`img/ex/${id}_${k}.webp`;const txt=d&&d.ex[k]?d.ex[k]:'';
+  return `<figure class="ex"><img src="${src}" alt="${esc(c.n)}, ${EXN[k].toLowerCase()}" width="360" height="360" loading="lazy"><figcaption><div class="et">${EXN[k]}</div>${txt?`<p>${esc(txt)}</p>`:''}</figcaption></figure>`}).join('');
+ $('#dlgIn').innerHTML=`<div class="pic"><img src="img/p_${c.img}.webp" alt="Portrait of ${esc(c.n)}" width="720" height="960"></div>
  <div class="body"><div class="head"><div><div class="tag">READ · RANK ${c.rk}</div><h3 id="dlgName">${esc(c.n)}</h3></div><button class="x" id="dlgX" aria-label="Close">×</button></div>
  <div class="role">${esc(c.role)}${c.realm?` · ${esc(c.realm)}`:''}</div>
  <dl>${f}</dl>
  ${c.kit?`<div class="tag">SKILLS</div><div class="kit"><div><b>ULTIMATE</b>${esc(c.kit[0])}</div><div><b>ACTIVE</b>${esc(c.kit[1])}</div><div><b>PASSIVE</b>${esc(c.kit[2])}</div></div>`:''}
- ${c.seal?`<div class="sealed">${esc(c.seal)}</div>`:''}${c.g==='key'?`<p style="margin-top:14px"><a class="btn" href="#ten" id="toTen">Her face and her tie to you</a></p>`:''}</div>`;
- dlg.showModal();$('#dlgX').addEventListener('click',()=>dlg.close());const tt=$('#toTen');if(tt)tt.addEventListener('click',()=>{dlg.close();showT(c.id)})};
+ ${c.seal?`<div class="sealed">${esc(c.seal)}</div>`:''}${bond}</div>
+ <div class="exs"><div class="tag">EVERY FACE SHE SHOWS</div><div class="exgrid">${exs}</div></div>`;
+ dlg.showModal();$('#dlgIn').scrollTop=0;$('#dlgX').addEventListener('click',()=>dlg.close())};
 $('#cards').addEventListener('click',e=>{const b=e.target.closest('.card');if(b)open(b.dataset.id)});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
 /* bonds */
-const N={mc:[500,320],ilse:[500,74],liora:[712,118],odalys:[846,243],maren:[846,400],kessa:[712,524],tamsin:[500,570],cassia:[288,524],aveline:[154,400],nyx:[154,243],eirlys:[288,118],brask:[650,262],gideon:[350,262],tobin:[372,420],selka:[628,420],veyr:[612,34],jorund:[935,560],zerathine:[50,160],solenne:[50,480]};
-const E=[['brask','mc','r','overseer'],['gideon','mc','r','owners\' heir'],['tobin','mc','m','yard mate'],['selka','mc','m','records merit'],['veyr','ilse','g','?'],['zerathine','nyx','g','her Choir'],['solenne','aveline','g','her Church'],['jorund','kessa','b','bids for her'],['jorund','mc','b',''],
- ...['ilse','liora','odalys','maren','kessa','tamsin','cassia','aveline','nyx','eirlys'].map(w=>[w,'mc','s',''])];
+const N={mc:[500,320],ilse:[500,74],liora:[712,118],odalys:[846,243],maren:[846,400],kessa:[712,524],tamsin:[500,570],cassia:[288,524],aveline:[154,400],nyx:[154,243],eirlys:[288,118],lilia:[60,60],delphine:[940,60],yrsa:[60,580],faelyn:[940,580],astraea:[940,320]};
+const E=[...['ilse','liora','odalys','maren','kessa','tamsin','cassia','aveline','nyx','eirlys'].map(w=>[w,'mc','s',''])];
 const col={r:'#d23a6a',g:'#c9a85c',s:'#6a70b8',b:'#7fb2ff',m:'#cfd3e6'};
 const sv=$('#bonds');
 let h='';
 for(const [a,b,t,l] of E){const [x1,y1]=N[a],[x2,y2]=N[b];
  h+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col[t]}" stroke-width="${t==='s'?1.5:2.5}" ${t==='s'?'stroke-dasharray="6 6"':''} opacity=".85"/>`;
  if(l)h+=`<text x="${(x1+x2)/2}" y="${(y1+y2)/2-6}" font-size="13" text-anchor="middle" fill="${col[t]}" style="fill:${col[t]}">${esc(l)}</text>`}
-for(const [id,[x,y]] of Object.entries(N)){const c=C.find(k=>k.id===id);const r=id==='mc'?46:c.g==='key'?36:28;
+for(const [id,[x,y]] of Object.entries(N)){const c=C.find(k=>k.id===id);const r=id==='mc'?46:c.g==='key'?36:30;
  h+=`<g class="node" tabindex="0" role="button" data-id="${id}" aria-label="${esc(c.n)}">
  <defs><clipPath id="cp-${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath></defs>
- <circle cx="${x}" cy="${y}" r="${r+3}" fill="#0e0a15" stroke="${c.g==='key'?'#d23a6a':c.g==='god'?'#c9a85c':'#6a70b8'}" stroke-width="2"/>
+ <circle cx="${x}" cy="${y}" r="${r+3}" fill="#0e0a15" stroke="${c.g==='key'?'#d23a6a':c.g==='legend'?'#b680ff':'#6a70b8'}" stroke-width="2"/>
  ${c.img?`<image href="img/f_${c.img}.webp" x="${x-r}" y="${y-r}" width="${r*2}" height="${r*2}" clip-path="url(#cp-${id})" preserveAspectRatio="xMidYMid slice"/>`:`<text x="${x}" y="${y+12}" font-size="34" text-anchor="middle" style="fill:#e0414f">${c.sig}</text>`}
  <text x="${x}" y="${y+r+20}" font-size="15" text-anchor="middle">${esc(c.n)}</text></g>`}
 sv.innerHTML=h;
-sv.addEventListener('click',e=>{const g=e.target.closest('.node');if(g)open(g.dataset.id)});
+sv.addEventListener('click',e=>{const g=e.target.closest('.node');if(g&&g.dataset.id!=='mc')open(g.dataset.id)});
 sv.addEventListener('keydown',e=>{const g=e.target.closest('.node');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(g.dataset.id)}});
 
 /* factions */
@@ -844,52 +909,7 @@ const tabs=[...document.querySelectorAll('.steps [role=tab]')];
 tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}));
 $('#pts').innerHTML=[['F',5],['E',10],['D',15],['C',20],['B',30],['A',40],['S',60],['SS',100],['SSS',150],['EX',200]].map(([r,v])=>`<div><b>${r}</b>${v}</div>`).join('');
 
-/* v3: the ten */
-const EXN={calm:'Calm',happy:'Happy',angry:'Angry',sad:'Sad',shy:'Shy',surprised:'Surprised',curious:'Curious',excited:'Excited',affectionate:'Affectionate',worried:'Worried',suspicious:'Suspicious',dead_inside:'Dead inside'};
-const HASIMG={ilse:1,liora:1,maren:1,odalys:1,cassia:1};
-const T={
-ilse:{intro:'A talent scout who watches Sunspire\'s slave yard the way a hawk watches a field. Cold, exact, raised to be useful rather than happy. She notices the slave who should be dead long before anyone else does.',meet:'Sunspire, Valdria · Arc 1',day1:'Stranger. She is watching the strong; you are one of them now.',moves:'Skill shown without boasting. Plain truth. A man worth following, not a master who owns her.',sets:'Being used as a tool. Lies about what she is for. Wasted motion.',place:'The guild\'s eyes',
-ex:{calm:'Watching, never staring. Her face gives nothing away, and she has counted the exits before she counts the people.',happy:'Rare. A small, real smile she hides a moment too late, as if she broke a rule.',angry:'Her voice drops instead of rising. She goes very still, and her hand finds where a blade would be.',sad:'She looks away and talks about the job. Only her shoulders say it landed.',shy:'Praise she was never trained for. She answers too fast, then cannot meet your eyes.',surprised:'One blink, one held breath. Then the mask is back, and she pretends it never slipped.',curious:'Head tilted a fraction, grey eyes narrowed. One question, and it is the right one.',excited:'Before a hard task: a thin smile, a quick pulse, words clipped down to nothing.',affectionate:'She stands closer than she needs to and says nothing about it. She checks your wounds before her own.',worried:'Her eyes keep going to the door. "It\'s nothing," she says, already planning for the worst.',suspicious:'A flat look that weighs every word. She answers your question with one of her own.',dead_inside:'Orders, obeyed. Her eyes are somewhere else entirely, and her voice sounds like someone reading a list.'}},
-aveline:{intro:'Saintess of the Dawn Theocracy, the Church\'s brightest face. Gentle and formal, with a halo and a golden braid, she quietly heals the people the Church turns away.',meet:'Aurelis, Dawn Theocracy · heard of in Arc 1, her story in Arc 2',day1:'Stranger. To you she is a rumour of light far to the south-east.',moves:'Mercy to the shunned. Honest doubt. Someone who sees the person under the title.',sets:'Cruelty in the name of faith. Pyres. Being worshipped instead of heard.',place:'The guild\'s way into Heaven',
-ex:{calm:'Hands folded, voice soft and formal. She listens to the end before she answers.',happy:'Her whole face warms, and she laughs once before she remembers she is a Saintess.',angry:'Quiet, precise anger. She quotes scripture back at whoever twisted it.',sad:'She prays with her eyes open, looking at the one she could not save.',shy:'Unused to being spoken to as a girl, she fumbles a formal reply and blushes to the ears.',surprised:'A hand to her lips, the halo flaring brighter for a heartbeat.',curious:'She leans in, earnest as a novice, and asks you why you believe what you do.',excited:'A miracle about to work. Her eyes shine and her words come quicker than her vows allow.',affectionate:'A blessing that is not in any rite: her palm on your brow, lingering.',worried:'She counts the wounded twice and still thinks she missed one.',suspicious:'She studies you as she would a heresy: calmly, and all the way through.',dead_inside:'The Church\'s voice, not hers. A perfect smile and nothing behind it.'}},
-cassia:{intro:'General of Drakemoor\'s knights. Stern, dry and very hard to impress, she keeps an army together on oaths in a realm where coin keeps testing them.',meet:'Drakenhall, Drakemoor · Arc 2',day1:'Stranger. A general does not look at slaves.',moves:'An oath kept at cost. Courage on a held line. Dry humour under fire.',sets:'Bribes. Cowardice. Anyone who buys what should be sworn.',place:'The guild\'s army',
-ex:{calm:'Arms crossed, weight even. She reads you like a field before a battle.',happy:'A short laugh, surprised out of her, and a clap on your shoulder that nearly knocks you over.',angry:'Jaw set, voice like a drill yard. She does not repeat an order twice.',sad:'She reads the names of the fallen aloud herself, every one.',shy:'Complimented on anything but tactics, she clears her throat and changes the subject to drills.',surprised:'One eyebrow up. "Well," she says, which from her is a shout.',curious:'She circles you once, as if inspecting a recruit, and asks where you learned that.',excited:'The eve of a fight she can win. Her stance loosens and her eyes go bright.',affectionate:'She adjusts your armour without asking, then tells you it was crooked.',worried:'She checks the line again, and again, and pretends it is routine.',suspicious:'Narrowed eyes, hand on the hilt. "Explain," she says. Only that.',dead_inside:'A general after a lost field: standing straight, seeing nothing.'}},
-liora:{intro:'Sunspire\'s youngest archivist, with mint hair and mismatched eyes. Dreamy and soft-spoken, until she says the one sharp true thing nobody else dared to.',meet:'Sunspire archives, Valdria · Arc 1',day1:'Stranger. She files records of slaves like you; she has not read yours yet.',moves:'Treating spirits as people. Old tongues. Curiosity that matches hers.',sets:'Binding spirits like tools. Burning books. Being talked over.',place:'The guild\'s bond with the Mythical Spirits',
-ex:{calm:'Half in a dream, humming to something only she can hear.',happy:'A delighted little laugh, hands clasped, as if you just found a lost page.',angry:'She stops drifting. Her voice goes clear and cold, and the spirits around her go quiet.',sad:'She presses an old book to her chest and doesn\'t say why.',shy:'She hides behind her hair and answers the floor instead of you.',surprised:'Both eyes wide, the green and the blue, and a hand already reaching for a quill.',curious:'"Oh. Oh, say that again?" She is writing before you finish.',excited:'Spirits flicker around her like fireflies when she finds something new.',affectionate:'She tucks a pressed flower into your pocket and pretends it fell there.',worried:'She talks faster and faster about something else, which is how you know.',suspicious:'A long, unblinking look through her lashes. The spirits are not sure of you either.',dead_inside:'Spirit-quiet. She looks through you as if you were a shelf.'}},
-kessa:{intro:'The famed solo raider of the Red Steppe. Loud, profane and fearless, she clears Gates alone because every party slowed her down.',meet:'Khar Tumen, Red Steppe · Arc 2',day1:'Stranger. She has never heard of you, and would laugh if she had.',moves:'Nerve. A fair fight. Not flinching when she swings.',sets:'Guild leashes. Pity. Anyone who calls her reckless to her face and means it.',place:'The guild\'s blade',
-ex:{calm:'Boots on the table, saber across her knees, half a grin always ready.',happy:'A full-throated laugh and a slap on the back that could crack ribs.',angry:'She swears in three languages and the air around her starts to shimmer with heat.',sad:'She drinks alone and talks about the dead like they owe her money.',shy:'Caught off guard by real kindness, she growls something rude and turns red.',surprised:'"Huh." The grin drops for one second, then comes back wider.',curious:'She squints at you like a new Gate: dangerous, interesting, worth a try.',excited:'The Gate no party dares. Her eyes light up like embers.',affectionate:'She throws you her last ration without looking and calls you an idiot.',worried:'She paces, and for once she is quiet.',suspicious:'Arms folded, chin up. "You want something. Spit it out."',dead_inside:'No jokes, no swearing. Just the saber and the next kill.'}},
-odalys:{intro:'One of the realm\'s richest merchants, in Valdris. Shrewd and playful, she thinks big, talks in prices and wagers, and quietly gives to the poor when no one is counting.',meet:'Valdris, Valdria · Arc 1',day1:'Stranger. To her you are a price tag on a collar.',moves:'Big ideas. A clever wager. Someone who can keep up with her mind.',sets:'Small sums. The old houses\' grip on loot. Being bored.',place:'The guild\'s purse',
-ex:{calm:'A ledger open, a pen turning in her fingers, a faint smile that already knows the price.',happy:'She laughs behind her glove and tips her hat, pleased with the deal and with you.',angry:'She smiles wider. Then she names a number that will ruin someone.',sad:'She closes the ledger, which she never does, and looks out of the window.',shy:'Flattered sincerely, she fans herself with a contract and loses her place in it.',surprised:'Her pen stops mid-word. "Well. That changes the odds."',curious:'"Go on," she purrs, leaning in, already working out what you are worth.',excited:'A deal big enough to bore no one. She taps the table in quick little beats.',affectionate:'She teases more, not less. And she picks up your tab without a word.',worried:'Numbers that won\'t add up. She checks them three times, lips pressed tight.',suspicious:'Hat tipped low, eyes over the brim. "And what is that costing me?"',dead_inside:'Polite, cool, perfectly priced. The merchant without the woman.'}},
-maren:{intro:'Coinhaven\'s master smith to the great guilds. Tall, blunt and better with metal than people, she hums at the anvil and forges for no one she scorns.',meet:'Coinhaven, Ashveil · Arc 1',day1:'Stranger. She has no time for anyone who can\'t pay or can\'t work.',moves:'Respect for the craft. Plain words. Ore from a Gate no one else dared.',sets:'Boasters. Bad steel called good. Her late father\'s name in the wrong mouth.',place:'The guild\'s forge',
-ex:{calm:'Goggles up, sleeves rolled, humming a tune to the steel.',happy:'A big crooked grin and a thumbs up with a soot-black glove.',angry:'She drops the hammer on the anvil hard enough to ring the whole street.',sad:'She works through the night and won\'t say whose blade it is.',shy:'She mends your gear without asking, then denies it was her.',surprised:'Goggles slide down her nose. "That\'s not possible. Do it again."',curious:'She turns your blade in the light, frowning, already thinking how to make it better.',excited:'A perfect pour. Her eyes burn like the forge and she forgets to breathe.',affectionate:'She tells you your grip is wrong and fixes it with her own hands.',worried:'A crack she can\'t see but can hear. She taps the steel again and again.',suspicious:'Arms folded over her apron. "Who sent you, and what do they want forged?"',dead_inside:'The hammer keeps time. She doesn\'t.'}},
-nyx:{intro:'Saintess of the Obsidian Choir, the Underworld\'s church above ground, in Morvane. Proud, with velvet mockery and a lullaby always on her lips. She never believed, and has nowhere else to go.',meet:'Hexmire, Morvane · heard of in Arc 1, her story in Arc 2',day1:'Stranger. Her name is something people lower their voices to say.',moves:'Someone who neither fears her nor worships her. A door out she chooses herself.',sets:'The Choir\'s leash. Pity. Being told what she is.',place:'The guild\'s way into the Abyss',
-ex:{calm:'A slow smile and a soft hum, as if the whole room were already hers.',happy:'A real laugh, startled and low, that she covers with mockery a second later.',angry:'The lullaby stops. Nobody near her wants to know what comes after.',sad:'She hums the same three notes over and over, very quietly.',shy:'Praised without fear, she has no mocking answer ready, and it shows.',surprised:'Violet eyes wide for a heartbeat. Then, sweetly: "How bold."',curious:'She circles you, head tilted, the way a cat watches a new sound.',excited:'Before a Gate opens to her song: a fierce, bright, dangerous smile.',affectionate:'She hums only for you, and pretends it is for herself.',worried:'She looks over her shoulder for the Choir\'s masks. More often than she admits.',suspicious:'Velvet voice, steel eyes. "And who taught you to say that?"',dead_inside:'The Choir\'s Saintess at work: flawless, singing, gone.'}},
-eirlys:{intro:'Empress of Vaelheim, the frozen kingdom of mages, and the only one of the ten born SSS. Regal and sparing with words, she has never met anyone she considered an equal.',meet:'Frosthold, Vaelheim · Arc 2',day1:'Stranger. An empress does not know your name, and sees no reason to.',moves:'An equal. Few words that matter. Strength that does not need to announce itself.',sets:'Flattery. Weakness dressed up as strength. Being bowed to by the wrong people.',place:'The realms\' alliance',
-ex:{calm:'Still as snowfall. She lets the silence ask her questions for her.',happy:'The faintest curve of the lips, and frost blooms like flowers around her.',angry:'The temperature falls. Breath turns to mist. She has not raised her voice.',sad:'She looks north, toward the long night, and says nothing at all.',shy:'Met as an equal for the first time, she forgets her next word.',surprised:'One slow blink. Snow stops falling mid-air for a moment.',curious:'Ice-blue eyes fix on you, and stay. That alone is rare.',excited:'A worthy opponent. Her magic hums, and she almost smiles.',affectionate:'She warms the air around you with her own power and tells no one.',worried:'Her orb clouds over. She asks one question, very carefully.',suspicious:'"Who sent you?" A courtesy, before the cold.',dead_inside:'The Empress on her throne: perfect, distant, and very alone.'}},
-tamsin:{intro:'A beast tamer who wanders Wolfsreach forest and comes out only to trade. Tall, wry and quiet, she greets the animals before she greets you.',meet:'Wolfsreach forest · Arc 2',day1:'Stranger. Her wolves have smelled you before she has seen you.',moves:'Respect for beasts. Quiet. Keeping your word to an animal.',sets:'Hunters. Cages. Anyone who sees a Mythical Beast and thinks of its price.',place:'The guild\'s bond with the Mythical Beasts',
-ex:{calm:'Leaning on her bow, half listening to you and half to the forest.',happy:'A low, easy laugh, and her wolves wag before she does.',angry:'She goes silent, and every beast within earshot goes silent with her.',sad:'She buries what the hunters left and doesn\'t come out of the forest for days.',shy:'She scratches a wolf\'s ears instead of answering you.',surprised:'Hood pushed back, green eyes wide. "Huh. They like you."',curious:'She crouches to look at your tracks before she looks at your face.',excited:'Fresh signs of a Mythical Beast. She is already running.',affectionate:'She brings you something she foraged and won\'t tell you what it is until you\'ve eaten it.',worried:'The forest is too quiet. So is she.',suspicious:'An arrow nocked, not drawn. "Hunters always smile first."',dead_inside:'She looks at a cage and sees nothing else.'}}
-};
-const ORDER=['ilse','aveline','cassia','liora','kessa','odalys','maren','nyx','eirlys','tamsin'];
-const tl=$('#tens');
-tl.innerHTML=ORDER.map(id=>{const c=C.find(x=>x.id===id);return `<button role="tab" data-t="${id}" aria-selected="false"><img src="img/f_${id}.webp" alt="" width="240" height="240" loading="lazy">${esc(c.n)}</button>`}).join('');
-const showT=id=>{const c=C.find(x=>x.id===id),d=T[id];
- tl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===id));
- const ex=Object.entries(d.ex).map(([k,v])=>{const src=k==='calm'?`img/f_${id}.webp`:(HASIMG[id]&&!(id==='ilse'&&k==='dead_inside'))?`img/ex/${id}_${k}.webp`:'';
-  return `<div class="ex">${src?`<img src="${src}" alt="${esc(c.n)}, ${EXN[k].toLowerCase()}" width="360" height="360" loading="lazy">`:`<div class="noimg" aria-hidden="true">${esc(c.n[0])}</div>`}<div class="et">${EXN[k]}</div><p>${esc(v)}</p></div>`}).join('');
- $('#dos').innerHTML=`<div class="dos"><img class="big" src="img/p_${id}.webp" alt="Portrait of ${esc(c.n)}" width="600" height="800">
- <div><div class="tag" style="font-variant:small-caps;letter-spacing:.2em;color:var(--rose)">✠ ${esc(c.role)}</div><h3>${esc(c.n)}</h3><div class="sub">${esc(c.f.Blessing)} · ${esc(c.f.Weapon)} · rank ${c.rk}</div>
- <p class="intro">${esc(d.intro)}</p>
- <div class="win bond"><div class="tag">YOU AND HER</div><dl>
- <dt>Where you meet</dt><dd>${esc(d.meet)}</dd>
- <dt>Day 1</dt><dd><span class="tie">${esc(d.day1.split('.')[0])}.</span>${esc(d.day1.slice(d.day1.indexOf('.')+1))}</dd>
- <dt>What moves her</dt><dd>${esc(d.moves)}</dd>
- <dt>What turns her</dt><dd>${esc(d.sets)}</dd>
- <dt>If she joins you</dt><dd>${esc(d.place)}</dd></dl></div></div></div>
- <div class="exgrid">${ex}</div>`;
- try{localStorage.setItem('omni-ten',id)}catch(_){}};
-tl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showT(b.dataset.t)});
-let t0='ilse';try{t0=localStorage.getItem('omni-ten')||'ilse'}catch(_){}
-showT(T[t0]?t0:'ilse');
+
 
 /* ranks */
 const S=[['F',0],['E',20],['D',50],['C',100],['B',200],['A',400],['S',700],['SS',1100],['SSS',1600],['EX',2000]];
